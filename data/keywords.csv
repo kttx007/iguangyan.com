@@ -1,0 +1,48 @@
+keyword,cluster,intent,primary_url,secondary_url,priority,search_volume,difficulty,notes
+GUANGYAN,brand,navigational,https://www.iguangyan.com/,,P0,,,品牌主词
+iguangyan,brand,navigational,https://www.iguangyan.com/,,P0,,,域名品牌词
+GUANGYAN fusion splicer,brand+category,transactional,https://www.iguangyan.com/products/fusion-splicer,,P0,,,品牌+品类
+fiber optic fusion splicer,fusion-splicer,transactional,https://www.iguangyan.com/products/fusion-splicer,https://www.iguangyan.com/blog/how-to-choose-fiber-optic-fusion-splicer,P0,,,核心品类词
+core alignment fusion splicer,fusion-splicer,transactional,https://www.iguangyan.com/products/fusion-splicer,,P0,,,核心品类词
+K5 fiber optic fusion splicer,fusion-splicer,transactional,https://www.iguangyan.com/products/fusion-splicer/k5-fiber-optic-fusion-splicer,,P0,,,型号词
+M5 fiber optic fusion splicer,fusion-splicer,transactional,https://www.iguangyan.com/products/fusion-splicer/m5-fiber-optic-fusion-splicer,,P1,,,型号词
+K3S fiber optic fusion splicer,fusion-splicer,transactional,https://www.iguangyan.com/products/fusion-splicer/k3s-fiber-optic-fusion-splicer,,P1,,,型号词
+K6 K6A fusion splicer,fusion-splicer,transactional,https://www.iguangyan.com/products/fusion-splicer/k6-k6a-fiber-optic-fusion-splicer,,P1,,,型号词
+M6 M6A fusion splicer,fusion-splicer,transactional,https://www.iguangyan.com/products/fusion-splicer/m6-m6a-fiber-optic-fusion-splicer,,P1,,,型号词
+optical power meter,opm,transactional,https://www.iguangyan.com/products/opm,,P0,,,核心品类词
+fiber optic power meter,opm,transactional,https://www.iguangyan.com/products/opm,,P0,,,核心品类词
+G7 optical power meter,opm,transactional,https://www.iguangyan.com/products/opm/g7-optical-power-meter,,P1,,,型号词
+visual fault locator,vfl,transactional,https://www.iguangyan.com/products/vfl,,P0,,,核心品类词
+VFL fiber tester,vfl,transactional,https://www.iguangyan.com/products/vfl,,P0,,,核心品类词
+B3 visual fault locator,vfl,transactional,https://www.iguangyan.com/products/vfl/b3-visual-fault-locator,,P1,,,型号词
+OTDR,otdr,transactional,https://www.iguangyan.com/products/otdr,,P0,,,品类页仅168词需扩容
+optical time domain reflectometer,otdr,transactional,https://www.iguangyan.com/products/otdr,,P1,,,品类页需扩容
+all-in-one fiber multimeter,multimeter,transactional,https://www.iguangyan.com/products/multimeter,,P1,,,
+PON optical power meter,pon-opm,transactional,https://www.iguangyan.com/products/pon-opm,,P1,,,
+GPON power meter,pon-opm,transactional,https://www.iguangyan.com/products/pon-opm,,P1,,,
+stabilized light source,light-source,transactional,https://www.iguangyan.com/products/light-source,,P1,,,
+fiber optic cleaver,cleaver,transactional,https://www.iguangyan.com/products/cleaver,,P1,,,品类页仅188词需扩容
+optical fiber identifier,fiber-identifier,transactional,https://www.iguangyan.com/products/fiber-identifier,,P2,,,品类页仅194词
+fiber optic transceiver,transceiver,transactional,https://www.iguangyan.com/products/transceiver,,P2,,,品类页仅174词
+network cable tester,network-tester,transactional,https://www.iguangyan.com/products/network-tester,,P2,,,
+laser range finder,laser-rangefinder,transactional,https://www.iguangyan.com/products/laser-rangefinder,,P2,,,
+rangefinder telescope,rangefinder-telescope,transactional,https://www.iguangyan.com/products/rangefinder-telescope,,P2,,,
+fiber optic equipment manufacturer,commercial,commercial,https://www.iguangyan.com/about,,P0,,,
+fiber optic test equipment supplier China,commercial,commercial,https://www.iguangyan.com/about,,P1,,,
+OEM fusion splicer,commercial,commercial,https://www.iguangyan.com/solutions,https://www.iguangyan.com/faq,P1,,,
+private label fiber optic instruments,commercial,commercial,https://www.iguangyan.com/solutions,,P1,,,
+fusion splicer MOQ,commercial,commercial,https://www.iguangyan.com/faq,,P2,,,
+how to choose a fiber optic fusion splicer,fusion-splicer,informational,https://www.iguangyan.com/blog/how-to-choose-fiber-optic-fusion-splicer,,P0,,,博客W1
+fusion splicer vs mechanical splice,fusion-splicer,informational,https://www.iguangyan.com/blog/fusion-splicer-vs-mechanical-splice,,P0,,,博客W1
+FTTH installation tools checklist,ftth,informational,https://www.iguangyan.com/blog/ftth-installation-tools-checklist,,P0,,,博客W2
+optical power meter vs PON power meter,testing,informational,https://www.iguangyan.com/blog/opm-vs-pon-power-meter,,P0,,,博客W2
+how to use a visual fault locator,vfl,informational,https://www.iguangyan.com/blog/how-to-use-visual-fault-locator,,P1,,,博客W3
+how to read an OTDR trace,otdr,informational,https://www.iguangyan.com/blog/how-to-read-otdr-trace,,P1,,,博客W4
+causes of high splice loss,fusion-splicer,informational,https://www.iguangyan.com/blog/causes-of-high-splice-loss,,P1,,,博客W5
+fiber cleaver blade replacement,cleaver,informational,https://www.iguangyan.com/blog/fiber-cleaver-blade-replacement,,P2,,,博客W6
+OTDR vs VFL,testing,informational,https://www.iguangyan.com/blog/otdr-vs-vfl-fiber-testing,,P1,,,博客W7
+GPON vs XGS-PON testing,pon-opm,informational,https://www.iguangyan.com/blog/gpon-vs-xgs-pon-testing,,P2,,,博客W8
+laser rangefinder vs rangefinder telescope,laser-rangefinder,informational,https://www.iguangyan.com/blog/laser-rangefinder-vs-rangefinder-telescope,,P2,,,博客W9
+fusion splicer electrode maintenance,fusion-splicer,informational,https://www.iguangyan.com/blog/fusion-splicer-electrode-maintenance,,P2,,,博客W10
+fiber optic loss budget,testing,informational,https://www.iguangyan.com/blog/fiber-optic-loss-budget-basics,,P2,,,博客W11
+OEM custom fiber optic instruments,commercial,commercial,https://www.iguangyan.com/blog/oem-custom-fiber-optic-instruments,,P2,,,博客W12

@@ -1,0 +1,26 @@
+name: 关键词机会
+description: 记录 GSC 低悬果实或新发现的关键词机会
+title: "[Keyword] "
+labels: ["keyword"]
+body:
+  - type: input
+    id: keyword
+    attributes:
+      label: 关键词
+    validations:
+      required: true
+  - type: input
+    id: position
+    attributes:
+      label: 当前平均位置 / 展示 / 点击
+      placeholder: "位置 12, 展示 340, 点击 4"
+  - type: input
+    id: target_url
+    attributes:
+      label: 建议承接 URL
+      placeholder: "参考 docs/03-keyword-map.md"
+  - type: textarea
+    id: action
+    attributes:
+      label: 建议动作
+      placeholder: "扩容内容 / 加内链 / 调整 title / 补 FAQ"

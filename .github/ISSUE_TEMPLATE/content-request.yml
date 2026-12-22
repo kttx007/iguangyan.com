@@ -1,0 +1,40 @@
+name: 博客内容与页面更新
+description: 提出新文章、页面扩容或现有内容改写需求
+title: "[Content] "
+labels: ["content"]
+body:
+  - type: input
+    id: keyword
+    attributes:
+      label: 主关键词 / 搜索意图
+      placeholder: "how to choose a fiber optic fusion splicer"
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: 目标 URL 或 slug
+      placeholder: "/blog/..."
+  - type: dropdown
+    id: cluster
+    attributes:
+      label: 内容支柱
+      options:
+        - Fusion Splicing
+        - Fiber Testing
+        - FTTH & Field Work
+        - PON Maintenance
+        - Laser Measurement
+        - Commercial / OEM
+    validations:
+      required: true
+  - type: textarea
+    id: facts
+    attributes:
+      label: 需核实的产品/参数来源
+      placeholder: "对应官网规格页或 docs/10-site-facts.md"
+  - type: textarea
+    id: outline
+    attributes:
+      label: 要点 / 内链目标
+      placeholder: "要回答的问题、对比表、FAQ、内链 URL"

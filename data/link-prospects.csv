@@ -1,0 +1,17 @@
+name,channel,category,priority,landing_url,status,contact_date,followup_date,verified_url,notes
+Google Business Profile,Google,Directory,P0,https://www.iguangyan.com/,to_contact,,,,核实主体名称与NAP
+Bing Places,Bing,Directory,P0,https://www.iguangyan.com/,to_contact,,,,与GSC同步
+LinkedIn Company Page,LinkedIn,Social,P0,https://www.iguangyan.com/,to_contact,,,,完善简介与官网链接
+Crunchbase,Crunchbase,Directory,P1,https://www.iguangyan.com/about,to_contact,,,,核实实体条目
+Wikidata,Wikidata,Directory,P1,https://www.iguangyan.com/about,to_contact,,,,需符合收录标准
+Alibaba Supplier,Alibaba,B2B,P0,https://www.iguangyan.com/products,to_contact,,,,店铺资料链回官网
+Made-in-China,Made-in-China,B2B,P0,https://www.iguangyan.com/products,to_contact,,,,制造商资料
+Global Sources,Global Sources,B2B,P1,https://www.iguangyan.com/products,to_contact,,,,制造商资料
+Europages,Europages,B2B,P1,https://www.iguangyan.com/about,to_contact,,,,欧洲B2B目录
+Kompass,Kompass,B2B,P2,https://www.iguangyan.com/about,to_contact,,,,全球企业目录
+ThomasNet,ThomasNet,B2B,P2,https://www.iguangyan.com/about,to_contact,,,,北美工业目录
+YouTube Channel,YouTube,Video,P1,https://www.iguangyan.com/products,to_contact,,,,产品演示与教程，描述链产品页
+Fiber Optics Industry Media,Editorial,Media,P1,https://www.iguangyan.com/blog/,to_contact,,,,技术文章投稿
+Reddit r/FiberOptics,Community,Community,P2,https://www.iguangyan.com/,to_contact,,,,专家身份答疑，避免硬广
+Distributor Partner Sites,Partner,Partner,P1,https://www.iguangyan.com/products,to_contact,,,,经销商伙伴页，标注商业关系
+Trade Show Exhibitor Lists,Association,Directory,P2,https://www.iguangyan.com/about,to_contact,,,,展会参展商名录

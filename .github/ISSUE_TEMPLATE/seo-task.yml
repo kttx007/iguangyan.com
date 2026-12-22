@@ -1,0 +1,51 @@
+name: SEO / 技术修复任务
+description: 记录 iguangyan.com 的技术 SEO、GEO、收录或内链问题
+title: "[SEO] "
+labels: ["seo", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        请附审计快照或 GSC/GA4 截图依据（不要粘贴密钥/凭据）。
+  - type: dropdown
+    id: priority
+    attributes:
+      label: 优先级
+      options:
+        - P0 — 阻塞收录/转化
+        - P1 — 明确收益
+        - P2 — 长期建设
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: 领域
+      options:
+        - 技术 SEO / Schema
+        - 收录 / IndexNow
+        - GEO / AI 搜索
+        - 内链
+        - 外链
+        - 性能 / CWV
+        - 数据埋点
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: 受影响 URL
+      placeholder: "https://www.iguangyan.com/..."
+  - type: textarea
+    id: evidence
+    attributes:
+      label: 证据 / 审计结果
+      placeholder: "粘贴审计行、GSC 报错或实测状态"
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: 期望结果与验收标准
+    validations:
+      required: true
