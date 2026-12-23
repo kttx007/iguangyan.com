@@ -1,0 +1,94 @@
+{
+  "guangyan-home": {
+    "url": "https://www.iguangyan.com/",
+    "scores": {
+      "visual": 83.0,
+      "ux": 65.0,
+      "conversion": 82.5,
+      "brand_trust": 90.0,
+      "seo_geo": 77.0
+    },
+    "overall": 79.4,
+    "metrics": {
+      "words": 992,
+      "h1_count": 1,
+      "h2_count": 8,
+      "h3_count": 17,
+      "content_imgs": 15,
+      "content_imgs_with_alt": 15,
+      "tables": 0,
+      "forms": 1,
+      "whatsapp_links": 1,
+      "anchor_links": 0
+    }
+  },
+  "guangyan-category": {
+    "url": "https://www.iguangyan.com/products/fusion-splicer",
+    "scores": {
+      "visual": 69.0,
+      "ux": 68.0,
+      "conversion": 85.0,
+      "brand_trust": 100.0,
+      "seo_geo": 100.0
+    },
+    "overall": 82.1,
+    "metrics": {
+      "words": 1334,
+      "h1_count": 1,
+      "h2_count": 13,
+      "h3_count": 0,
+      "content_imgs": 4,
+      "content_imgs_with_alt": 4,
+      "tables": 1,
+      "forms": 1,
+      "whatsapp_links": 1,
+      "anchor_links": 1
+    }
+  },
+  "guangyan-blog-index": {
+    "url": "https://www.iguangyan.com/blog",
+    "scores": {
+      "visual": 83.0,
+      "ux": 60.0,
+      "conversion": 62.5,
+      "brand_trust": 90.0,
+      "seo_geo": 64.0
+    },
+    "overall": 71.5,
+    "metrics": {
+      "words": 751,
+      "h1_count": 1,
+      "h2_count": 15,
+      "h3_count": 0,
+      "content_imgs": 15,
+      "content_imgs_with_alt": 15,
+      "tables": 0,
+      "forms": 0,
+      "whatsapp_links": 1,
+      "anchor_links": 0
+    }
+  },
+  "guangyan-blog-post": {
+    "url": "https://www.iguangyan.com/blog/how-to-choose-fiber-optic-fusion-splicer",
+    "scores": {
+      "visual": 65.0,
+      "ux": 75.0,
+      "conversion": 100.0,
+      "brand_trust": 100.0,
+      "seo_geo": 100.0
+    },
+    "overall": 86.2,
+    "metrics": {
+      "words": 1804,
+      "h1_count": 1,
+      "h2_count": 12,
+      "h3_count": 1,
+      "content_imgs": 2,
+      "content_imgs_with_alt": 2,
+      "tables": 3,
+      "forms": 1,
+      "whatsapp_links": 3,
+      "anchor_links": 11
+    }
+  }
+}
