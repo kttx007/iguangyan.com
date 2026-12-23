@@ -212,6 +212,19 @@ class BuildAssetsTest(unittest.TestCase):
         errs = verify_dist.verify(self.out, self.audit)
         self.assertTrue(any("feed" in e for e in errs), errs)
 
+    def test_meta_unescapes_html_entities(self):
+        rw = self.root / "rw.csv"
+        with rw.open("w", encoding="utf-8", newline="") as f:
+            w = csv.writer(f)
+            w.writerow(["url", "title", "description"])
+            w.writerow(["https://www.iguangyan.com/faq", "Fiber Tools &amp; Kits", "Loss &amp; bend testing."])
+        self.build(rw)
+        rows = list(csv.DictReader((self.out / "meta-rewrite.csv").open(encoding="utf-8")))
+        for r in rows:
+            self.assertNotIn("&amp;", r["new_title"])
+            self.assertNotIn("&amp;", r["new_desc"])
+        self.assertEqual(rows[-1]["new_title"], "Fiber Tools & Kits")
+
     def test_verify_flags_missing_route(self):
         self.build()
         p = self.out / "routes.txt"

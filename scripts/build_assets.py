@@ -18,6 +18,7 @@ from __future__ import annotations
 import argparse
 import csv
 import glob
+import html
 import json
 import re
 import sys
@@ -155,10 +156,13 @@ def build_meta(audit_pages: list[dict], overrides: dict[str, dict]) -> list[dict
     rows = []
     for pg in audit_pages:
         url = pg["url"]
-        ot, od = pg.get("title", ""), pg.get("description", "")
+        ot = html.unescape(pg.get("title", ""))
+        od = html.unescape(pg.get("description", ""))
         ov = overrides.get(url)
         if ov and ov.get("title"):
-            nt, nd, src = ov["title"], ov.get("description") or auto_desc(od), "manual"
+            nt = html.unescape(ov["title"])
+            nd = html.unescape(ov.get("description", "")) if ov.get("description") else auto_desc(od)
+            src = "manual"
         else:
             nt = auto_title(ot)
             nd = auto_desc(od)

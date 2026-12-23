@@ -7,50 +7,10 @@
 <language>en</language>
 <atom:link href="https://www.iguangyan.com/feed.xml" rel="self" type="application/rss+xml"/>
 <item>
-<title>Optical Power Meter vs PON Power Meter</title>
-<link>https://www.iguangyan.com/blog/opm-vs-pon-power-meter</link>
-<guid isPermaLink="true">https://www.iguangyan.com/blog/opm-vs-pon-power-meter</guid>
-<pubDate>Tue, 22 Dec 2026 00:00:00 -0000</pubDate>
-<description>Compare optical power meters and pass-through PON power meters: wavelengths, live GPON testing and when each instrument fits your FTTH toolkit.</description>
-<category>fiber-testing</category>
-</item>
-<item>
-<title>How to Choose a Fiber Optic Fusion Splicer for FTTH</title>
-<link>https://www.iguangyan.com/blog/how-to-choose-fiber-optic-fusion-splicer</link>
-<guid isPermaLink="true">https://www.iguangyan.com/blog/how-to-choose-fiber-optic-fusion-splicer</guid>
-<pubDate>Tue, 22 Dec 2026 00:00:00 -0000</pubDate>
-<description>Choose a fiber optic fusion splicer by alignment, splice time and integrated tools. Compare GUANGYAN core-alignment models and request a quote.</description>
-<category>fusion-splicer</category>
-</item>
-<item>
-<title>Fusion Splicer vs Mechanical Splice for FTTH</title>
-<link>https://www.iguangyan.com/blog/fusion-splicer-vs-mechanical-splice</link>
-<guid isPermaLink="true">https://www.iguangyan.com/blog/fusion-splicer-vs-mechanical-splice</guid>
-<pubDate>Tue, 22 Dec 2026 00:00:00 -0000</pubDate>
-<description>Compare fusion splicing and mechanical splicing for FTTH loss, durability, speed and cost. Learn when each method fits and what tools each requires.</description>
-<category>fusion-splicer</category>
-</item>
-<item>
-<title>FTTH Installation Tools Checklist for Field Crews</title>
-<link>https://www.iguangyan.com/blog/ftth-installation-tools-checklist</link>
-<guid isPermaLink="true">https://www.iguangyan.com/blog/ftth-installation-tools-checklist</guid>
-<pubDate>Tue, 22 Dec 2026 00:00:00 -0000</pubDate>
-<description>A practical FTTH installation tools checklist covering splicers, cleavers, power meters, VFL, PON testers and cabling tools, with selection tips.</description>
-<category>ftth</category>
-</item>
-<item>
-<title>OTDR vs VFL: Which Fiber Fault Locator Do You Need?</title>
-<link>https://www.iguangyan.com/blog/otdr-vs-vfl-fiber-testing</link>
-<guid isPermaLink="true">https://www.iguangyan.com/blog/otdr-vs-vfl-fiber-testing</guid>
-<pubDate>Mon, 21 Dec 2026 00:00:00 -0000</pubDate>
-<description>Compare OTDR and VFL for fiber fault location: how each works, what they measure, speed and cost trade-offs, and which tool fits each field job.</description>
-<category>fiber-testing</category>
-</item>
-<item>
 <title>OEM Fiber Optic Instruments: Process, MOQ and Options</title>
 <link>https://www.iguangyan.com/blog/oem-custom-fiber-optic-instruments</link>
 <guid isPermaLink="true">https://www.iguangyan.com/blog/oem-custom-fiber-optic-instruments</guid>
-<pubDate>Fri, 18 Dec 2026 00:00:00 -0000</pubDate>
+<pubDate>Mon, 21 Dec 2026 00:00:00 -0000</pubDate>
 <description>OEM fiber optic instruments from GUANGYAN start at 10 units with custom logo, boot screen and housing color. See the process, MOQ, options and payments.</description>
 <category>commercial</category>
 </item>
@@ -58,40 +18,56 @@
 <title>Laser Rangefinder vs Rangefinder Telescope: Key Differences</title>
 <link>https://www.iguangyan.com/blog/laser-rangefinder-vs-rangefinder-telescope</link>
 <guid isPermaLink="true">https://www.iguangyan.com/blog/laser-rangefinder-vs-rangefinder-telescope</guid>
-<pubDate>Tue, 15 Dec 2026 00:00:00 -0000</pubDate>
+<pubDate>Fri, 18 Dec 2026 00:00:00 -0000</pubDate>
 <description>Laser rangefinders give ±2mm accuracy for short-range layout work; rangefinder telescopes add 6X optics for up to 2000m. Compare specs and use cases.</description>
 <category>laser-measurement</category>
-</item>
-<item>
-<title>How to Use a Visual Fault Locator (VFL) Step by Step</title>
-<link>https://www.iguangyan.com/blog/how-to-use-visual-fault-locator</link>
-<guid isPermaLink="true">https://www.iguangyan.com/blog/how-to-use-visual-fault-locator</guid>
-<pubDate>Sat, 12 Dec 2026 00:00:00 -0000</pubDate>
-<description>Learn how to use a visual fault locator step by step: safety checks, connecting to fiber, pulse vs continuous mode, reading the glow and fixing faults.</description>
-<category>fiber-testing</category>
-</item>
-<item>
-<title>How to Read an OTDR Trace: Events, Loss &amp; Reflections</title>
-<link>https://www.iguangyan.com/blog/how-to-read-otdr-trace</link>
-<guid isPermaLink="true">https://www.iguangyan.com/blog/how-to-read-otdr-trace</guid>
-<pubDate>Wed, 09 Dec 2026 00:00:00 -0000</pubDate>
-<description>Learn how to read an OTDR trace: event maps, reflective vs non-reflective events, loss, reflectance, dead zones, ghosts and gainers explained.</description>
-<category>fiber-testing</category>
 </item>
 <item>
 <title>GPON vs XGS-PON Testing: Power Levels and PON Meters</title>
 <link>https://www.iguangyan.com/blog/gpon-vs-xgs-pon-testing</link>
 <guid isPermaLink="true">https://www.iguangyan.com/blog/gpon-vs-xgs-pon-testing</guid>
-<pubDate>Sun, 06 Dec 2026 00:00:00 -0000</pubDate>
+<pubDate>Mon, 14 Dec 2026 00:00:00 -0000</pubDate>
 <description>GPON vs XGS-PON testing compared: wavelength bands, power level checks, pass-through PON power meter setup, and live-network troubleshooting steps.</description>
 <category>pon-maintenance</category>
+</item>
+<item>
+<title>How to Read an OTDR Trace: Events, Loss &amp; Reflections</title>
+<link>https://www.iguangyan.com/blog/how-to-read-otdr-trace</link>
+<guid isPermaLink="true">https://www.iguangyan.com/blog/how-to-read-otdr-trace</guid>
+<pubDate>Fri, 11 Dec 2026 00:00:00 -0000</pubDate>
+<description>Learn how to read an OTDR trace: event maps, reflective vs non-reflective events, loss, reflectance, dead zones, ghosts and gainers explained.</description>
+<category>fiber-testing</category>
+</item>
+<item>
+<title>How to Use a Visual Fault Locator (VFL) Step by Step</title>
+<link>https://www.iguangyan.com/blog/how-to-use-visual-fault-locator</link>
+<guid isPermaLink="true">https://www.iguangyan.com/blog/how-to-use-visual-fault-locator</guid>
+<pubDate>Wed, 09 Dec 2026 00:00:00 -0000</pubDate>
+<description>Learn how to use a visual fault locator step by step: safety checks, connecting to fiber, pulse vs continuous mode, reading the glow and fixing faults.</description>
+<category>fiber-testing</category>
 </item>
 <item>
 <title>Fusion Splicer Electrode Maintenance and Replacement</title>
 <link>https://www.iguangyan.com/blog/fusion-splicer-electrode-maintenance</link>
 <guid isPermaLink="true">https://www.iguangyan.com/blog/fusion-splicer-electrode-maintenance</guid>
-<pubDate>Thu, 03 Dec 2026 00:00:00 -0000</pubDate>
+<pubDate>Mon, 07 Dec 2026 00:00:00 -0000</pubDate>
 <description>Keep splice quality stable with an electrode maintenance routine: cleaning, arc calibration, replacement signs, and a step-by-step electrode change.</description>
+<category>fusion-splicing</category>
+</item>
+<item>
+<title>Fiber Cleaver Blade Replacement: When and How</title>
+<link>https://www.iguangyan.com/blog/fiber-cleaver-blade-replacement</link>
+<guid isPermaLink="true">https://www.iguangyan.com/blog/fiber-cleaver-blade-replacement</guid>
+<pubDate>Fri, 04 Dec 2026 00:00:00 -0000</pubDate>
+<description>Learn when to rotate or replace a fiber cleaver blade, how to spot a worn edge, and the step-by-step replacement and re-check process for clean cleaves.</description>
+<category>fusion-splicing</category>
+</item>
+<item>
+<title>Causes of High Splice Loss in Fiber Fusion Splicing</title>
+<link>https://www.iguangyan.com/blog/causes-of-high-splice-loss</link>
+<guid isPermaLink="true">https://www.iguangyan.com/blog/causes-of-high-splice-loss</guid>
+<pubDate>Wed, 02 Dec 2026 00:00:00 -0000</pubDate>
+<description>High splice loss usually comes from poor cleaves, dirty fiber, misalignment, worn electrodes or arc settings. Learn how to diagnose and fix each cause.</description>
 <category>fusion-splicing</category>
 </item>
 <item>
@@ -103,20 +79,44 @@
 <category>fiber-testing</category>
 </item>
 <item>
-<title>Fiber Cleaver Blade Replacement: When and How</title>
-<link>https://www.iguangyan.com/blog/fiber-cleaver-blade-replacement</link>
-<guid isPermaLink="true">https://www.iguangyan.com/blog/fiber-cleaver-blade-replacement</guid>
+<title>FTTH Installation Tools Checklist for Field Crews</title>
+<link>https://www.iguangyan.com/blog/ftth-installation-tools-checklist</link>
+<guid isPermaLink="true">https://www.iguangyan.com/blog/ftth-installation-tools-checklist</guid>
 <pubDate>Fri, 27 Nov 2026 00:00:00 -0000</pubDate>
-<description>Learn when to rotate or replace a fiber cleaver blade, how to spot a worn edge, and the step-by-step replacement and re-check process for clean cleaves.</description>
-<category>fusion-splicing</category>
+<description>A practical FTTH installation tools checklist covering splicers, cleavers, power meters, VFL, PON testers and cabling tools, with selection tips.</description>
+<category>ftth</category>
 </item>
 <item>
-<title>Causes of High Splice Loss in Fiber Fusion Splicing</title>
-<link>https://www.iguangyan.com/blog/causes-of-high-splice-loss</link>
-<guid isPermaLink="true">https://www.iguangyan.com/blog/causes-of-high-splice-loss</guid>
-<pubDate>Tue, 24 Nov 2026 00:00:00 -0000</pubDate>
-<description>High splice loss usually comes from poor cleaves, dirty fiber, misalignment, worn electrodes or arc settings. Learn how to diagnose and fix each cause.</description>
-<category>fusion-splicing</category>
+<title>OTDR vs VFL: Which Fiber Fault Locator Do You Need?</title>
+<link>https://www.iguangyan.com/blog/otdr-vs-vfl-fiber-testing</link>
+<guid isPermaLink="true">https://www.iguangyan.com/blog/otdr-vs-vfl-fiber-testing</guid>
+<pubDate>Wed, 25 Nov 2026 00:00:00 -0000</pubDate>
+<description>Compare OTDR and VFL for fiber fault location: how each works, what they measure, speed and cost trade-offs, and which tool fits each field job.</description>
+<category>fiber-testing</category>
+</item>
+<item>
+<title>Optical Power Meter vs PON Power Meter</title>
+<link>https://www.iguangyan.com/blog/opm-vs-pon-power-meter</link>
+<guid isPermaLink="true">https://www.iguangyan.com/blog/opm-vs-pon-power-meter</guid>
+<pubDate>Mon, 23 Nov 2026 00:00:00 -0000</pubDate>
+<description>Compare optical power meters and pass-through PON power meters: wavelengths, live GPON testing and when each instrument fits your FTTH toolkit.</description>
+<category>fiber-testing</category>
+</item>
+<item>
+<title>Fusion Splicer vs Mechanical Splice for FTTH</title>
+<link>https://www.iguangyan.com/blog/fusion-splicer-vs-mechanical-splice</link>
+<guid isPermaLink="true">https://www.iguangyan.com/blog/fusion-splicer-vs-mechanical-splice</guid>
+<pubDate>Thu, 19 Nov 2026 00:00:00 -0000</pubDate>
+<description>Compare fusion splicing and mechanical splicing for FTTH loss, durability, speed and cost. Learn when each method fits and what tools each requires.</description>
+<category>fusion-splicer</category>
+</item>
+<item>
+<title>How to Choose a Fiber Optic Fusion Splicer for FTTH</title>
+<link>https://www.iguangyan.com/blog/how-to-choose-fiber-optic-fusion-splicer</link>
+<guid isPermaLink="true">https://www.iguangyan.com/blog/how-to-choose-fiber-optic-fusion-splicer</guid>
+<pubDate>Tue, 17 Nov 2026 00:00:00 -0000</pubDate>
+<description>Choose a fiber optic fusion splicer by alignment, splice time and integrated tools. Compare GUANGYAN core-alignment models and request a quote.</description>
+<category>fusion-splicer</category>
 </item>
 </channel>
 </rss>
