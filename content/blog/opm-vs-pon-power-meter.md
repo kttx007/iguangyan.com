@@ -2,14 +2,14 @@
 title: "Optical Power Meter vs PON Power Meter"
 slug: "opm-vs-pon-power-meter"
 description: "Compare optical power meters and pass-through PON power meters: wavelengths, live GPON testing and when each instrument fits your FTTH toolkit."
-date: "2026-12-22"
-updated: "2026-12-22"
+date: "2026-11-23"
+updated: "2026-11-23"
 author: "GUANGYAN Technical Team"
 cluster: "fiber-testing"
 primary_keyword: "optical power meter vs PON power meter"
 secondary_keywords: ["PON power meter", "pass-through PON testing", "GPON power meter"]
 schema: ["BlogPosting", "BreadcrumbList", "FAQPage"]
-status: "draft"
+status: "published"
 canonical: "https://www.iguangyan.com/blog/opm-vs-pon-power-meter"
 ---
 
@@ -78,6 +78,18 @@ For a complete field kit, see [FTTH Installation Tools Checklist](https://www.ig
 - **Dirty connectors** — clean test cords and ports before every measurement; a contaminated end face is a common source of false loss.
 - **Ignoring upstream burst behavior** — PON upstream is bursty; interpret readings using the instrument's measurement mode and the operator's specification.
 - **Skipping a reference measurement** — insertion-loss results mean little without a documented reference.
+
+## 7. Reading results: pass or fail checks
+
+Whichever meter is used, the result only helps if it is compared with the right reference. Record the wavelength and the measured power together, then compare against the link's expected level or loss budget rather than against a single number from another job.
+
+1. **Confirm the wavelength** — a reading taken at 1310 nm is not interchangeable with one at 1550 nm; state the wavelength next to every recorded value.
+2. **Measure a reference first** — for insertion-loss testing, take a reference reading through a short patch cord before measuring the link, then subtract it from the link reading.
+3. **Compare with the budget** — total link loss should stay within the loss budget calculated for the span; if it does not, split the link at patch panels and measure section by section with an OTDR or by re-testing shorter segments.
+4. **Check PON readings against the technology** — on a live PON, use a PON power meter and compare the measured levels with the operating window for that PON type; a standard OPM cannot separate the downstream and upstream wavelengths.
+5. **Write it down** — record the reading, wavelength, port and time so a later test can be compared against the same baseline.
+
+Consistent recording turns a meter reading into evidence: it shows whether a link met its budget at handover and makes later degradation easy to spot.
 
 ## Frequently asked questions
 

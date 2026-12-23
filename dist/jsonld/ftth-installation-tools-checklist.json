@@ -1,0 +1,85 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": "https://www.iguangyan.com/blog/ftth-installation-tools-checklist#article",
+      "headline": "FTTH Installation Tools Checklist for Field Crews",
+      "description": "A practical FTTH installation tools checklist covering splicers, cleavers, power meters, VFL, PON testers and cabling tools, with selection tips.",
+      "datePublished": "2026-12-22",
+      "dateModified": "2026-12-22",
+      "author": {
+        "@type": "Organization",
+        "name": "GUANGYAN",
+        "url": "https://www.iguangyan.com"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "GUANGYAN",
+        "url": "https://www.iguangyan.com",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://www.iguangyan.com/logo.png"
+        }
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://www.iguangyan.com/blog/ftth-installation-tools-checklist"
+      },
+      "inLanguage": "en"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.iguangyan.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://www.iguangyan.com/blog"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "FTTH Installation Tools Checklist for Field Crews",
+          "item": "https://www.iguangyan.com/blog/ftth-installation-tools-checklist"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.iguangyan.com/blog/ftth-installation-tools-checklist#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is the minimum tool set for FTTH fiber splicing?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "At minimum you need a fiber stripper, cleaning supplies, a precision fiber cleaver, a fusion splicer with splice protection sleeves, and verification tools — an optical power meter and a visual fault locator. Many field crews use a core-alignment splicer with integrated OPM and VFL, plus a PON power meter for live GPON/XGS-PON work."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I need an OTDR for every FTTH installation?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Not necessarily for every subscriber drop. An OTDR is essential for acceptance testing, long runs and locating the distance to a fault, while an OPM and VFL handle many routine installation checks. Network operators often require OTDR traces for final acceptance, so confirm the contract requirements before the job."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can one handheld replace my separate power meter and VFL?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. An [all-in-one fiber multimeter](https://www.iguangyan.com/products/multimeter) integrates OPM, VFL and network test functions in one handheld, which is useful for verification and troubleshooting teams. Technicians who also splice often prefer a fusion splicer with built-in OPM and VFL."
+          }
+        }
+      ]
+    }
+  ]
+}

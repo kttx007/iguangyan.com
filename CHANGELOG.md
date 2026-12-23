@@ -6,6 +6,21 @@
 
 格式参考 Keep a Changelog；日期为北京时间（UTC+8）。
 
+## 2026-12-23 — 仓库维护日志（麋鹿 / claude）
+
+### Added
+- 上线资产管线：`scripts/build_assets.py` 从审计 JSON + `content/` 生成 `dist/llms-full.txt`、`dist/feed.xml`、`dist/jsonld/*.json`（BlogPosting + BreadcrumbList + FAQPage）、`dist/meta-rewrite.csv`（64 页 title ≤60 / description ≤155）、`dist/sitemap.xml`（79 URL，含 `/blog` 与 14 篇文章 lastmod）、`dist/routes.txt`。
+- 校验与测试：`scripts/verify_dist.py`（含 `--live` 探测）、`scripts/check_pages.py`、`tests/`（19 项 unittest）；CI `content-check.yml` 增加测试、品类页校验与资产包构建校验。
+- 内容交付：新增 W3–W12 共 10 篇博客（1452–2246 词），4 篇既有草稿补足至 ≥1200 词；新增 13 个品类页扩写稿（780–1100 词，含表格与 FAQ）。
+- `data/meta-rewrites.csv`：64 页人工审校 meta 重写稿。
+- `docs/11-deploy-handoff.md`：建站侧上线步骤与验收清单。
+
+### Verification
+- `python3 -m unittest discover tests` → 19 项通过。
+- `python3 scripts/check_content.py` → 14 篇 0 问题；`check_pages.py` → 13 页 0 问题。
+- `python3 scripts/build_assets.py && python3 scripts/verify_dist.py` → 通过。
+- `verify_dist.py --live` → `/blog`、`/llms-full.txt`、`/feed.xml` 仍为 404（待建站侧部署）。
+
 ## 2026-12-22 — 站点发布日志
 
 ### 新增

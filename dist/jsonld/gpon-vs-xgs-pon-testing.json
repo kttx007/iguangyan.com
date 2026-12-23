@@ -1,0 +1,101 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": "https://www.iguangyan.com/blog/gpon-vs-xgs-pon-testing#article",
+      "headline": "GPON vs XGS-PON Testing: Power Levels and PON Meters",
+      "description": "GPON vs XGS-PON testing compared: wavelength bands, power level checks, pass-through PON power meter setup, and live-network troubleshooting steps.",
+      "datePublished": "2026-12-06",
+      "dateModified": "2026-12-06",
+      "author": {
+        "@type": "Organization",
+        "name": "GUANGYAN",
+        "url": "https://www.iguangyan.com"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "GUANGYAN",
+        "url": "https://www.iguangyan.com",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://www.iguangyan.com/logo.png"
+        }
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://www.iguangyan.com/blog/gpon-vs-xgs-pon-testing"
+      },
+      "inLanguage": "en"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.iguangyan.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://www.iguangyan.com/blog"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "GPON vs XGS-PON Testing: Power Levels and PON Meters",
+          "item": "https://www.iguangyan.com/blog/gpon-vs-xgs-pon-testing"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.iguangyan.com/blog/gpon-vs-xgs-pon-testing#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What wavelengths do GPON and XGS-PON use?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "GPON uses the 1490 nm band for downstream and the 1310 nm band for upstream. XGS-PON uses the 1577 nm band for downstream and the 1270 nm band for upstream. A PON power meter must cover the channels of the technology you are testing; check the model specification page for its wavelength channels."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can one PON power meter test both GPON and XGS-PON?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, if the meter supports both channel groups: 1490/1310 nm for GPON and 1577/1270 nm for XGS-PON. GUANGYAN's P1 and P2 pass-through PON power meters are designed for GPON, EPON and XGS-PON live networks. Check each model's specification page for its exact channels and measurement range."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What power levels should I see on a GPON or XGS-PON link?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "There is no universal value: the reading depends on OLT launch power, splitter ratio, fiber length, splice and connector losses, and the ODN class. Compare each reading with the OLT output minus the allowed ODN loss for the class, and with the operator's design values for that test point. Measure across sections to isolate excess loss."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why is the upstream reading unstable on my PON meter?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "PON upstream is bursty: the ONU transmits only during its assigned time slots, so the upstream channel shows power intermittently. Read the upstream channel in the meter's upstream mode and let the reading settle. A very low or absent upstream reading can also mean the ONU is not transmitting, so check the ONU status as well."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I test XGS-PON with a standard optical power meter?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A standard optical power meter can read power at a wavelength it supports, but it is a terminal instrument: you normally have to disconnect the fiber, which interrupts service on a live PON. For live XGS-PON or GPON testing, use a pass-through PON power meter inserted inline. Check the standard meter's wavelength coverage before using it on 1577 nm."
+          }
+        }
+      ]
+    }
+  ]
+}

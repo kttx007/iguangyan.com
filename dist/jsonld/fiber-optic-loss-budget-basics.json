@@ -1,0 +1,93 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": "https://www.iguangyan.com/blog/fiber-optic-loss-budget-basics#article",
+      "headline": "Fiber Optic Loss Budget Basics: How to Calculate It",
+      "description": "A fiber optic loss budget sums fiber, splice, connector, splitter and margin losses and compares the total with the link budget. See a worked example.",
+      "datePublished": "2026-11-30",
+      "dateModified": "2026-11-30",
+      "author": {
+        "@type": "Organization",
+        "name": "GUANGYAN",
+        "url": "https://www.iguangyan.com"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "GUANGYAN",
+        "url": "https://www.iguangyan.com",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://www.iguangyan.com/logo.png"
+        }
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://www.iguangyan.com/blog/fiber-optic-loss-budget-basics"
+      },
+      "inLanguage": "en"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.iguangyan.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://www.iguangyan.com/blog"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Fiber Optic Loss Budget Basics: How to Calculate It",
+          "item": "https://www.iguangyan.com/blog/fiber-optic-loss-budget-basics"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.iguangyan.com/blog/fiber-optic-loss-budget-basics#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is the formula for a fiber optic loss budget?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Link budget is transmitter output power minus receiver sensitivity, both in dBm, giving a value in dB. Estimated link loss is fiber attenuation times length, plus splice loss, connector loss, splitter loss and a design margin. The link passes when estimated loss is lower than the link budget."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What margin should I add to a fiber optic loss budget?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A common planning allowance is about 3 dB, which covers aging, future repairs, temperature changes and measurement uncertainty. The right value depends on the network owner's design rules, so check the project specification."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I measure actual loss after installation?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Use a stabilized light source and an optical power meter for insertion loss, or an OTDR to measure loss per event and locate faults. For live PON links, use a pass-through PON optical power meter so subscribers are not disconnected."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why is my measured loss higher than my calculated budget?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Common causes are dirty or damaged connectors, high-loss splices, tight bends, a splitter with more excess loss than expected, or a wrong wavelength. Measure section by section with an OTDR to find where the extra loss is."
+          }
+        }
+      ]
+    }
+  ]
+}

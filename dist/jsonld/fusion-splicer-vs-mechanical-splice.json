@@ -1,0 +1,85 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": "https://www.iguangyan.com/blog/fusion-splicer-vs-mechanical-splice#article",
+      "headline": "Fusion Splicer vs Mechanical Splice for FTTH",
+      "description": "Compare fusion splicing and mechanical splicing for FTTH loss, durability, speed and cost. Learn when each method fits and what tools each requires.",
+      "datePublished": "2026-12-22",
+      "dateModified": "2026-12-22",
+      "author": {
+        "@type": "Organization",
+        "name": "GUANGYAN",
+        "url": "https://www.iguangyan.com"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "GUANGYAN",
+        "url": "https://www.iguangyan.com",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://www.iguangyan.com/logo.png"
+        }
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://www.iguangyan.com/blog/fusion-splicer-vs-mechanical-splice"
+      },
+      "inLanguage": "en"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.iguangyan.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://www.iguangyan.com/blog"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Fusion Splicer vs Mechanical Splice for FTTH",
+          "item": "https://www.iguangyan.com/blog/fusion-splicer-vs-mechanical-splice"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.iguangyan.com/blog/fusion-splicer-vs-mechanical-splice#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is a fusion splice always lower loss than a mechanical splice?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Fusion splicing generally produces lower and more stable loss because the fiber ends are melted into one continuous glass path, while mechanical splices rely on alignment and index-matching gel. Actual loss still depends on cleave quality, cleanliness and fiber type, so measure finished links with an optical power meter or OTDR."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I still need a power meter if my fusion splicer has a built-in OPM?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A built-in OPM on a core-alignment splicer gives a quick field power check during installation, but you still need a dedicated [optical power meter](https://www.iguangyan.com/products/opm) with a [stabilized light source](https://www.iguangyan.com/products/light-source) for formal end-to-end insertion-loss testing, and an [OTDR](https://www.iguangyan.com/products/otdr) for fault distance and trace documentation."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What cleaver angle should I use for FTTH splicing?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A high-precision fiber cleaver with a ≤0.5° cutting angle is a practical specification for FTTH fusion work. GUANGYAN offers two cleaver models in the [fiber optic cleaver](https://www.iguangyan.com/products/cleaver) range; check each model's specification page for exact details."
+          }
+        }
+      ]
+    }
+  ]
+}

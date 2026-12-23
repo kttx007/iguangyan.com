@@ -1,0 +1,472 @@
+# GUANGYAN (iguangyan.com) — Full Site Reference for LLMs
+
+> Canonical: https://www.iguangyan.com | Manufacturer: Shenzhen Kaiteng Communication Co., Ltd. | Brand: GUANGYAN | Since 2013 | Shenzhen, China
+> Generated: 2026-12-22T17:31:55+00:00 from sitemap crawl (64 pages) + 14 guides.
+
+## Company facts
+- Factory-direct manufacturer (not a trading company), 2,600 m², 3 production lines.
+- Certifications listed on site: ISO9001, CE, FCC, RoHS, LVD, EMC, BIS, MSDS, UN38.3 (model applicability per certificate).
+- Low-MOQ OEM from 10 units (custom logo, boot screen, housing color); retail MOQ 1 piece; warranty 3 years.
+- Contact: liaoanping8@gmail.com | WhatsApp +86-18922841050 | response within 24 hours.
+
+## Core pages
+### GUANGYAN | Fiber Optic Fusion Splicers, OTDR &amp; Test Equipment Manufacturer
+URL: https://www.iguangyan.com/
+Summary: Factory-direct manufacturer of fiber optic fusion splicers, OTDR, optical power meters and VFL since 2013. ISO9001/CE/FCC, low-MOQ OEM, worldwide export.
+
+### Products — Fiber Optic Fusion Splicers, OTDR, OPM, VFL &amp; Test Instruments | GUANGYAN
+URL: https://www.iguangyan.com/products
+Summary: Full GUANGYAN product range: 45 models across fusion splicers, OTDR, optical power meters, visual fault locators, all-in-one multimeters, PON meters, light sources, cleavers and laser range finders. Full specifications for every model.
+
+### Solutions — FTTH, Backbone, Field Testing &amp; OEM | GUANGYAN
+URL: https://www.iguangyan.com/solutions
+Summary: GUANGYAN fiber optic equipment solutions for FTTH access networks, backbone &amp; long-haul splicing, field testing &amp; maintenance, and OEM / private-label projects. Matched product recommendations for each scenario.
+
+### FAQ — Ordering, MOQ, OEM, Certifications &amp; Warranty | GUANGYAN
+URL: https://www.iguangyan.com/faq
+Summary: Frequently asked questions about GUANGYAN fiber optic equipment: MOQ, OEM customization, certifications, payment terms, warranty, shipping, samples and after-sales support. Straight answers from the factory.
+
+### About — Shenzhen Fiber Optic Equipment Manufacturer Since 2013 | GUANGYAN
+URL: https://www.iguangyan.com/about
+Summary: Shenzhen Kaiteng Communication Co., Ltd. (GUANGYAN brand) is a Shenzhen fiber optic communication equipment manufacturer since 2013, 2,600 m² factory, in-house R&amp;D, ISO9001/CE/FCC certified, exporting to five continents.
+
+### Contact — Request a Quote | GUANGYAN
+URL: https://www.iguangyan.com/contact
+Summary: Contact Shenzhen Kaiteng Communication Co., Ltd. (GUANGYAN) for fiber optic equipment quotes, OEM projects and technical support. Response within 24 hours. Email liaoanping8@gmail.com, WhatsApp +86-18922841050.
+
+
+## Categories
+### Fiber Optic Fusion Splicers — 5 Models | GUANGYAN
+URL: https://www.iguangyan.com/products/fusion-splicer
+Summary: Six-motor core-alignment fusion splicers for FTTH &amp; backbone, 6–8s splicing, integrated OPM+VFL. 5 Fiber Optic Fusion Splicers models from GUANGYAN (Shenzhen Kaiteng Communication Co., Ltd.) with full specifications: K5 Fiber Optic Fusion Splicer, M5 Fiber Optic Fusion Splicer, K3S Fiber Optic Fusion Splicer, K6/K6A Fiber Optic Fusion Splicer, M6/M6A Fiber Optic Fusion Splicer.
+
+### Visual Fault Locators (VFL) — 8 Models | GUANGYAN
+URL: https://www.iguangyan.com/products/vfl
+Summary: Strong red/green laser fault locators for fast fiber break &amp; bend detection. 8 Visual Fault Locators (VFL) models from GUANGYAN (Shenzhen Kaiteng Communication Co., Ltd.) with full specifications: B1 Visual Fault Locator, B2 Visual Fault Locator, B3 Visual Fault Locator, B3A Visual Fault Locator, B3S Visual Fault Locator, B4 Visual Fault Locator, B5 Visual Fault Locator, B5S Visual Fault Locator.
+
+### Optical Power Meters — 8 Models | GUANGYAN
+URL: https://www.iguangyan.com/products/opm
+Summary: 850–1625nm optical power meters, ±5% accuracy, from pocket to lab-grade. 8 Optical Power Meters models from GUANGYAN (Shenzhen Kaiteng Communication Co., Ltd.) with full specifications: G1 Optical Power Meter, G2 Optical Power Meter, G5 Optical Power Meter, G7 Optical Power Meter, G9 Optical Power Meter, G10 Optical Power Meter, G11 Optical Power Meter, G12 Optical Power Meter.
+
+### All-in-One Fiber Multimeters — 5 Models | GUANGYAN
+URL: https://www.iguangyan.com/products/multimeter
+Summary: OPM + VFL + network test + more in one handheld, fewer tools per technician. 5 All-in-One Fiber Multimeters models from GUANGYAN (Shenzhen Kaiteng Communication Co., Ltd.) with full specifications: Y1 All-in-One Fiber Multimeter, Y3 All-in-One Fiber Multimeter, Y8 All-in-One Fiber Multimeter, Y9 All-in-One Fiber Multimeter, Y12 All-in-One Fiber Multimeter.
+
+### PON Optical Power Meters — 2 Models | GUANGYAN
+URL: https://www.iguangyan.com/products/pon-opm
+Summary: Pass-through PON power meters for GPON/EPON/XGS-PON live-network maintenance. 2 PON Optical Power Meters models from GUANGYAN (Shenzhen Kaiteng Communication Co., Ltd.) with full specifications: P1 PON Optical Power Meter, P2 PON Optical Power Meter.
+
+### Stabilized Light Sources — 4 Models | GUANGYAN
+URL: https://www.iguangyan.com/products/light-source
+Summary: 1310/1550nm stabilized sources for insertion-loss testing with an OPM. 4 Stabilized Light Sources models from GUANGYAN (Shenzhen Kaiteng Communication Co., Ltd.) with full specifications: W1S Stabilized Light Source, W1 Stabilized Light Source, W2 Stabilized Light Source, W2S Stabilized Light Source.
+
+### Fiber Optic Cleavers — 2 Models | GUANGYAN
+URL: https://www.iguangyan.com/products/cleaver
+Summary: Tungsten-steel high-precision cleavers, ≤0.5° cutting angle. 2 Fiber Optic Cleavers models from GUANGYAN (Shenzhen Kaiteng Communication Co., Ltd.) with full specifications: Q1 Fiber Optic Cleaver, Q1S Fiber Optic Cleaver.
+
+### OTDR — 1 Models | GUANGYAN
+URL: https://www.iguangyan.com/products/otdr
+Summary: Optical time-domain reflectometer for fiber length, faults &amp; event location. 1 OTDR models from GUANGYAN (Shenzhen Kaiteng Communication Co., Ltd.) with full specifications: OTDR OT.
+
+### Optical Fiber Identifiers — 1 Models | GUANGYAN
+URL: https://www.iguangyan.com/products/fiber-identifier
+Summary: Live-fiber identification with direction &amp; frequency detection. 1 Optical Fiber Identifiers models from GUANGYAN (Shenzhen Kaiteng Communication Co., Ltd.) with full specifications: Optical Fiber Identifier S2.
+
+### Fiber Optic Transceivers — 1 Models | GUANGYAN
+URL: https://www.iguangyan.com/products/transceiver
+Summary: Media converters bridging RJ45 copper and SC fiber, up to 1000Mbps. 1 Fiber Optic Transceivers models from GUANGYAN (Shenzhen Kaiteng Communication Co., Ltd.) with full specifications: Fiber Optic Transceiver SFQ.
+
+### Network Testers — 2 Models | GUANGYAN
+URL: https://www.iguangyan.com/products/network-tester
+Summary: Cable tracing, wire-map &amp; PoE live testing tools. 2 Network Testers models from GUANGYAN (Shenzhen Kaiteng Communication Co., Ltd.) with full specifications: X1 Network Tester, X2 Network Tester.
+
+### Laser Range Finders — 4 Models | GUANGYAN
+URL: https://www.iguangyan.com/products/laser-rangefinder
+Summary: Handheld ±2mm laser distance meters for measurement &amp; construction. 4 Laser Range Finders models from GUANGYAN (Shenzhen Kaiteng Communication Co., Ltd.) with full specifications: J1 Laser Range Finder, J12 Laser Range Finder, J1S Laser Range Finder, J13 Laser Range Finder.
+
+### Rangefinder Telescopes — 2 Models | GUANGYAN
+URL: https://www.iguangyan.com/products/rangefinder-telescope
+Summary: 6X HD rangefinder monoculars, IP65, up to 2000m. 2 Rangefinder Telescopes models from GUANGYAN (Shenzhen Kaiteng Communication Co., Ltd.) with full specifications: C01 Rangefinder Telescope, C02 Rangefinder Telescope.
+
+
+## Products
+### K5 Fiber Optic Fusion Splicer — Specifications | GUANGYAN
+URL: https://www.iguangyan.com/products/fusion-splicer/k5-fiber-optic-fusion-splicer
+Summary: K5 Fiber Optic Fusion Splicer by GUANGYAN (Shenzhen Kaiteng Communication Co., Ltd.). Fiber Optic Fusion Splicers. Alignment method: fiber core and cladding; Focusing method: Six motor autofocus; Splicing mode: automatic/manual; Splicing time: 8s (typical SMF value). Factory-direct, OEM available. Contact for pricing.
+
+### M5 Fiber Optic Fusion Splicer — Specifications | GUANGYAN
+URL: https://www.iguangyan.com/products/fusion-splicer/m5-fiber-optic-fusion-splicer
+Summary: M5 Fiber Optic Fusion Splicer by GUANGYAN (Shenzhen Kaiteng Communication Co., Ltd.). Fiber Optic Fusion Splicers. Alignment method: fiber core and cladding; Focusing method: Six motor autofocus; Splicing mode: automatic/manual; Splicing time: 8s (typical SMF value). Factory-direct, OEM available. Contact for pricing.
+
+### K3S Fiber Optic Fusion Splicer — Specifications | GUANGYAN
+URL: https://www.iguangyan.com/products/fusion-splicer/k3s-fiber-optic-fusion-splicer
+Summary: K3S Fiber Optic Fusion Splicer by GUANGYAN (Shenzhen Kaiteng Communication Co., Ltd.). Fiber Optic Fusion Splicers. Alignment method: fiber core and cladding; Focusing method: Six motor autofocus; Splicing mode: automatic/manual; Splicing time: 8 s (typical SMF value). Factory-direct, OEM available. Contact for pricing.
+
+### K6/K6A Fiber Optic Fusion Splicer — Specifications | GUANGYAN
+URL: https://www.iguangyan.com/products/fusion-splicer/k6-k6a-fiber-optic-fusion-splicer
+Summary: K6/K6A Fiber Optic Fusion Splicer by GUANGYAN (Shenzhen Kaiteng Communication Co., Ltd.). Fiber Optic Fusion Splicers. Alignment method: fiber core and cladding; Focusing method: Six motor autofocus; Splicing mode: automatic/manual; Splicing time: 6s (typical SMF value). Factory-direct, OEM available. Contact for pricing.
+
+### M6/M6A Fiber Optic Fusion Splicer — Specifications | GUANGYAN
+URL: https://www.iguangyan.com/products/fusion-splicer/m6-m6a-fiber-optic-fusion-splicer
+Summary: M6/M6A Fiber Optic Fusion Splicer by GUANGYAN (Shenzhen Kaiteng Communication Co., Ltd.). Fiber Optic Fusion Splicers. Alignment method: fiber core and cladding; Focusing method: Six motor autofocus; Splicing mode: automatic/manual; Splicing time: 6s (typical SMF value). Factory-direct, OEM available. Contact for pricing.
+
+### B1 Visual Fault Locator — Specifications | GUANGYAN
+URL: https://www.iguangyan.com/products/vfl/b1-visual-fault-locator
+Summary: B1 Visual Fault Locator by GUANGYAN (Shenzhen Kaiteng Communication Co., Ltd.). Visual Fault Locators (VFL). Output wavelength: 650nm; VFL: 5/15/20/30/40/50mW optional; Power supply mode: AA*2; Interface type: 2.5mm universal adapter. Factory-direct, OEM available. Contact for pricing.
+
+### B2 Visual Fault Locator — Specifications | GUANGYAN
+URL: https://www.iguangyan.com/products/vfl/b2-visual-fault-locator
+Summary: B2 Visual Fault Locator by GUANGYAN (Shenzhen Kaiteng Communication Co., Ltd.). Visual Fault Locators (VFL). Output wavelength: 650nm; VFL: 5/15/20/30/40/50mW optional; Power supply mode: AA*2; Interface type: 2.5mm universal adapter. Factory-direct, OEM available. Contact for pricing.
+
+### B3 Visual Fault Locator — Specifications | GUANGYAN
+URL: https://www.iguangyan.com/products/vfl/b3-visual-fault-locator
+Summary: B3 Visual Fault Locator by GUANGYAN (Shenzhen Kaiteng Communication Co., Ltd.). Visual Fault Locators (VFL). Output wavelength: 650nm(red laser), 510nm(green laser); VFL: 5/15/20/30/40/50mW optional; Power supply mode: AAA*2, LIB(600/900mAh); Interface type: 2.5mm universal adapter. Factory-direct, OEM available. Contact for pricing.
+
+### B3A Visual Fault Locator — Specifications | GUANGYAN
+URL: https://www.iguangyan.com/products/vfl/b3a-visual-fault-locator
+Summary: B3A Visual Fault Locator by GUANGYAN (Shenzhen Kaiteng Communication Co., Ltd.). Visual Fault Locators (VFL). Output wavelength: 650nm; VFL: 5/15/20/30/40/50mW optional; Power supply mode: AAA*2, LIB(600/900mAh); Interface type: 2.5mm universal adapter. Factory-direct, OEM available. Contact for pricing.
+
+### B3S Visual Fault Locator — Specifications | GUANGYAN
+URL: https://www.iguangyan.com/products/vfl/b3s-visual-fault-locator
+Summary: B3S Visual Fault Locator by GUANGYAN (Shenzhen Kaiteng Communication Co., Ltd.). Visual Fault Locators (VFL). Output wavelength: 650nm; VFL: 5/15/20/30mW optional; Power supply mode: AAA*2, LIB(600/900mAh); Interface type: 2.5mm universal adapter. Factory-direct, OEM available. Contact for pricing.
+
+### B4 Visual Fault Locator — Specifications | GUANGYAN
+URL: https://www.iguangyan.com/products/vfl/b4-visual-fault-locator
+Summary: B4 Visual Fault Locator by GUANGYAN (Shenzhen Kaiteng Communication Co., Ltd.). Visual Fault Locators (VFL). Output wavelength: 650nm; VFL: 5/15/20/30mW optional; Power supply mode: LIB(600/900mAh); Interface type: 2.5mm universal adapter. Factory-direct, OEM available. Contact for pricing.
+
+### B5 Visual Fault Locator — Specifications | GUANGYAN
+URL: https://www.iguangyan.com/products/vfl/b5-visual-fault-locator
+Summary: B5 Visual Fault Locator by GUANGYAN (Shenzhen Kaiteng Communication Co., Ltd.). Visual Fault Locators (VFL). Output wavelength: 650nm(red laser), 510nm(green laser); VFL: 5/15/20/30/40/50mW optional; Power supply mode: LIB (1800mAh); Interface type: 2.5mm universal adapter. Factory-direct, OEM available. Contact for pricing.
+
+### B5S Visual Fault Locator — Specifications | GUANGYAN
+URL: https://www.iguangyan.com/products/vfl/b5s-visual-fault-locator
+Summary: B5S Visual Fault Locator by GUANGYAN (Shenzhen Kaiteng Communication Co., Ltd.). Visual Fault Locators (VFL). Output wavelength: 650nm; VFL: 5/15/20/30mW optional; Power supply mode: LIB (1800mAh); Interface type: 2.5mm universal adapter. Factory-direct, OEM available. Contact for pricing.
+
+### G1 Optical Power Meter — Specifications | GUANGYAN
+URL: https://www.iguangyan.com/products/opm/g1-optical-power-meter
+Summary: G1 Optical Power Meter by GUANGYAN (Shenzhen Kaiteng Communication Co., Ltd.). Optical Power Meters. Standard wavelength: 850~1625nm; Measurement range: -70~+6 / -70~+10 / -50~+26 (dBm); Measurement accuracy: ± 5%; Frequency recognition: 0/270/1000/2000Hz. Factory-direct, OEM available. Contact for pricing.
+
+### G2 Optical Power Meter — Specifications | GUANGYAN
+URL: https://www.iguangyan.com/products/opm/g2-optical-power-meter
+Summary: G2 Optical Power Meter by GUANGYAN (Shenzhen Kaiteng Communication Co., Ltd.). Optical Power Meters. Standard wavelength: 850~1625nm; Measurement range: -70~+6 / -70~+10 / -50~+26 (dBm); Measurement accuracy: ± 5%; Frequency recognition: 0/270/1000/2000Hz. Factory-direct, OEM available. Contact for pricing.
+
+### G5 Optical Power Meter — Specifications | GUANGYAN
+URL: https://www.iguangyan.com/products/opm/g5-optical-power-meter
+Summary: G5 Optical Power Meter by GUANGYAN (Shenzhen Kaiteng Communication Co., Ltd.). Optical Power Meters. Standard wavelength: 850~1625nm; Measurement range: -70~+6 / -70~+10 / -50~+26 (dBm); Measurement accuracy: ± 5%; Frequency recognition: 0/270/1000/2000Hz. Factory-direct, OEM available. Contact for pricing.
+
+### G7 Optical Power Meter — Specifications | GUANGYAN
+URL: https://www.iguangyan.com/products/opm/g7-optical-power-meter
+Summary: G7 Optical Power Meter by GUANGYAN (Shenzhen Kaiteng Communication Co., Ltd.). Optical Power Meters. Standard wavelength: 850~1625nm; Measurement range: -70~+6 / -70~+10 / -50~+26 (dBm); Measurement accuracy: ± 5%; Frequency recognition: 0/270/1000/2000Hz. Factory-direct, OEM available. Contact for pricing.
+
+### G9 Optical Power Meter — Specifications | GUANGYAN
+URL: https://www.iguangyan.com/products/opm/g9-optical-power-meter
+Summary: G9 Optical Power Meter by GUANGYAN (Shenzhen Kaiteng Communication Co., Ltd.). Optical Power Meters. Standard wavelength: 850~1625nm; Measurement range: -70~+6 / -70~+10 / -50~+26 (dBm); Measurement accuracy: ± 5%; Frequency recognition: 0/270/1000/2000Hz. Factory-direct, OEM available. Contact for pricing.
+
+### G10 Optical Power Meter — Specifications | GUANGYAN
+URL: https://www.iguangyan.com/products/opm/g10-optical-power-meter
+Summary: G10 Optical Power Meter by GUANGYAN (Shenzhen Kaiteng Communication Co., Ltd.). Optical Power Meters. Standard wavelength: 850~1625nm; Measurement range: -70~+6 / -70~+10 / -50~+26 (dBm); Measurement accuracy: ± 5%; Frequency recognition: 0/270/1000/2000Hz. Factory-direct, OEM available. Contact for pricing.
+
+### G11 Optical Power Meter — Specifications | GUANGYAN
+URL: https://www.iguangyan.com/products/opm/g11-optical-power-meter
+Summary: G11 Optical Power Meter by GUANGYAN (Shenzhen Kaiteng Communication Co., Ltd.). Optical Power Meters. Standard wavelength: 850~1625nm; Measurement range: -70~+6 / -70~+10 / -50~+26 (dBm); Measurement accuracy: ± 5%; Frequency recognition: 0/270/1000/2000Hz. Factory-direct, OEM available. Contact for pricing.
+
+### G12 Optical Power Meter — Specifications | GUANGYAN
+URL: https://www.iguangyan.com/products/opm/g12-optical-power-meter
+Summary: G12 Optical Power Meter by GUANGYAN (Shenzhen Kaiteng Communication Co., Ltd.). Optical Power Meters. Standard wavelength: 850~1625nm; Measurement range: -70~+6 / -70~+10 / -50~+26 (dBm); Measurement accuracy: ± 5%; Frequency recognition: 0/270/1000/2000Hz. Factory-direct, OEM available. Contact for pricing.
+
+### Y1 All-in-One Fiber Multimeter — Specifications | GUANGYAN
+URL: https://www.iguangyan.com/products/multimeter/y1-all-in-one-fiber-multimeter
+Summary: Y1 All-in-One Fiber Multimeter by GUANGYAN (Shenzhen Kaiteng Communication Co., Ltd.). All-in-One Fiber Multimeters. Standard wavelength: 850~1625nm; VFL: 5/15mW optional; Measurement range: -70~+6 / -70~+10 / -50~+26 (dBm); Power supply mode: AA*3. Factory-direct, OEM available. Contact for pricing.
+
+### Y3 All-in-One Fiber Multimeter — Specifications | GUANGYAN
+URL: https://www.iguangyan.com/products/multimeter/y3-all-in-one-fiber-multimeter
+Summary: Y3 All-in-One Fiber Multimeter by GUANGYAN (Shenzhen Kaiteng Communication Co., Ltd.). All-in-One Fiber Multimeters. Standard wavelength: 850~1625nm; VFL: 5/15/20/30mW optional; Measurement range: -70~+6 / -70~+10 / -50~+26 (dBm); Power supply mode: AAA*2, LIB (600/900mAh). Factory-direct, OEM available. Contact for pricing.
+
+### Y8 All-in-One Fiber Multimeter — Specifications | GUANGYAN
+URL: https://www.iguangyan.com/products/multimeter/y8-all-in-one-fiber-multimeter
+Summary: Y8 All-in-One Fiber Multimeter by GUANGYAN (Shenzhen Kaiteng Communication Co., Ltd.). All-in-One Fiber Multimeters. Standard wavelength: 850~1625nm; VFL: 5/15/20/30mW optional; Measurement range: -70~+6 / -70~+10 / -50~+26 (dBm); Searching distance: 200m. Factory-direct, OEM available. Contact for pricing.
+
+### Y9 All-in-One Fiber Multimeter — Specifications | GUANGYAN
+URL: https://www.iguangyan.com/products/multimeter/y9-all-in-one-fiber-multimeter
+Summary: Y9 All-in-One Fiber Multimeter by GUANGYAN (Shenzhen Kaiteng Communication Co., Ltd.). All-in-One Fiber Multimeters. Standard wavelength: 850~1625nm; VFL: 5/15/20/30mW optional; Measurement range: -70~+6 / -70~+10 / -50~+26 (dBm); Power supply mode: AA*2, LIB(1500mAh). Factory-direct, OEM available. Contact for pricing.
+
+### Y12 All-in-One Fiber Multimeter — Specifications | GUANGYAN
+URL: https://www.iguangyan.com/products/multimeter/y12-all-in-one-fiber-multimeter
+Summary: Y12 All-in-One Fiber Multimeter by GUANGYAN (Shenzhen Kaiteng Communication Co., Ltd.). All-in-One Fiber Multimeters. Standard wavelength: 850~1625nm; VFL: 5/15mW optional; Measurement range: -70~+6 / -70~+10 / -50~+26 (dBm); Power supply mode: LIB (1500mAh). Factory-direct, OEM available. Contact for pricing.
+
+### P1 PON Optical Power Meter — Specifications | GUANGYAN
+URL: https://www.iguangyan.com/products/pon-opm/p1-pon-optical-power-meter
+Summary: P1 PON Optical Power Meter by GUANGYAN (Shenzhen Kaiteng Communication Co., Ltd.). PON Optical Power Meters. Standard wavelength: 1310/1490/1550nm; Data storage: 10; Measurement accuracy: ≤0.5dB; Power supply mode: AA*3, LIB (1500mAh). Factory-direct, OEM available. Contact for pricing.
+
+### P2 PON Optical Power Meter — Specifications | GUANGYAN
+URL: https://www.iguangyan.com/products/pon-opm/p2-pon-optical-power-meter
+Summary: P2 PON Optical Power Meter by GUANGYAN (Shenzhen Kaiteng Communication Co., Ltd.). PON Optical Power Meters. Standard wavelength: 1270~1625nm; Power supply mode: LIB (1100mAh); Measurement range: -70~+10 (dBm); Product size: 55*26*146mm. Factory-direct, OEM available. Contact for pricing.
+
+### W1S Stabilized Light Source — Specifications | GUANGYAN
+URL: https://www.iguangyan.com/products/light-source/w1s-stabilized-light-source
+Summary: W1S Stabilized Light Source by GUANGYAN (Shenzhen Kaiteng Communication Co., Ltd.). Stabilized Light Sources. Standard wavelength: 1310/1550nm; Power supply mode: AA*3, LIB(1500mAh); Fiber optic category: SM/MM; Product size: 190 * 100 * 49mm. Factory-direct, OEM available. Contact for pricing.
+
+### W1 Stabilized Light Source — Specifications | GUANGYAN
+URL: https://www.iguangyan.com/products/light-source/w1-stabilized-light-source
+Summary: W1 Stabilized Light Source by GUANGYAN (Shenzhen Kaiteng Communication Co., Ltd.). Stabilized Light Sources. Standard wavelength: 1310/1550nm; Power supply mode: AA*3; Fiber optic category: SM/MM; Product size: 190 * 100 * 49mm. Factory-direct, OEM available. Contact for pricing.
+
+### W2 Stabilized Light Source — Specifications | GUANGYAN
+URL: https://www.iguangyan.com/products/light-source/w2-stabilized-light-source
+Summary: W2 Stabilized Light Source by GUANGYAN (Shenzhen Kaiteng Communication Co., Ltd.). Stabilized Light Sources. Standard wavelength: 1310/1550nm; Power supply mode: LIB (1500mAh); Fiber optic category: SM/MM; Product size: 146 * 55 * 26mm. Factory-direct, OEM available. Contact for pricing.
+
+### W2S Stabilized Light Source — Specifications | GUANGYAN
+URL: https://www.iguangyan.com/products/light-source/w2s-stabilized-light-source
+Summary: W2S Stabilized Light Source by GUANGYAN (Shenzhen Kaiteng Communication Co., Ltd.). Stabilized Light Sources. Standard wavelength: 1310/1550nm; Power supply mode: LIB(1500mAh); Fiber optic category: SM/MM; Product size: 146 * 55 * 26mm. Factory-direct, OEM available. Contact for pricing.
+
+### Q1 Fiber Optic Cleaver — Specifications | GUANGYAN
+URL: https://www.iguangyan.com/products/cleaver/q1-fiber-optic-cleaver
+Summary: Q1 Fiber Optic Cleaver by GUANGYAN (Shenzhen Kaiteng Communication Co., Ltd.). Fiber Optic Cleavers. Applicable fiber: single core quartz fiber; Product size: 63 * 56 * 56mm; Cutting angle: ≤ 0.5 °; Product weight: 280g. Factory-direct, OEM available. Contact for pricing.
+
+### Q1S Fiber Optic Cleaver — Specifications | GUANGYAN
+URL: https://www.iguangyan.com/products/cleaver/q1s-fiber-optic-cleaver
+Summary: Q1S Fiber Optic Cleaver by GUANGYAN (Shenzhen Kaiteng Communication Co., Ltd.). Fiber Optic Cleavers. Applicable fiber: single core quartz fiber; Product size: 93 * 83 * 71mm; Cutting angle: ≤ 0.5 °; Product weight: 390g. Factory-direct, OEM available. Contact for pricing.
+
+### OTDR OT — Specifications | GUANGYAN
+URL: https://www.iguangyan.com/products/otdr/otdr-ot
+Summary: OTDR OT by GUANGYAN (Shenzhen Kaiteng Communication Co., Ltd.). OTDR. Working wavelength: 1550nm; Power supply mode: AA*3; Fiber type: 9/125um single-mode fiber; Product size: 190 * 100 * 49mm. Factory-direct, OEM available. Contact for pricing.
+
+### Optical Fiber Identifier S2 — Specifications | GUANGYAN
+URL: https://www.iguangyan.com/products/fiber-identifier/optical-fiber-identifier-s2
+Summary: Optical Fiber Identifier S2 by GUANGYAN (Shenzhen Kaiteng Communication Co., Ltd.). Optical Fiber Identifiers. Measurement range: 850~1700nm; Power supply mode: LIB (800mAh); Frequency recognition: 270Hz, 1KHz, 2KHz; Product size: 160 * 50 * 35mm. Factory-direct, OEM available. Contact for pricing.
+
+### Fiber Optic Transceiver SFQ — Specifications | GUANGYAN
+URL: https://www.iguangyan.com/products/transceiver/fiber-optic-transceiver-sfq
+Summary: Fiber Optic Transceiver SFQ by GUANGYAN (Shenzhen Kaiteng Communication Co., Ltd.). Fiber Optic Transceivers. Interface: Twisted pair cable: RJ45; Fiber optic: SC; Product size: 95 * 73 * 25mm; LED: PWR,SC,LAN; Product weight: 124g. Factory-direct, OEM available. Contact for pricing.
+
+### X1 Network Tester — Specifications | GUANGYAN
+URL: https://www.iguangyan.com/products/network-tester/x1-network-tester
+Summary: X1 Network Tester by GUANGYAN (Shenzhen Kaiteng Communication Co., Ltd.). Network Testers. Static current: transmitter ≤ 15 μA, receiver ≤ 25 μA; Working current: transmitter ≤25mA, receiver ≤50mA; Product size: transmitter 133*57*30mm, receiver 157*52*30mm; Power supply mode: 9V battery *2, LIB(800mAh). Factory-direct, OEM available. Contact for pricing.
+
+### X2 Network Tester — Specifications | GUANGYAN
+URL: https://www.iguangyan.com/products/network-tester/x2-network-tester
+Summary: X2 Network Tester by GUANGYAN (Shenzhen Kaiteng Communication Co., Ltd.). Network Testers. Static current: ≤ 10uA; Product size: 94 * 88 * 30mm; Working current: ≤ 5mA; Product weight: 125g. Factory-direct, OEM available. Contact for pricing.
+
+### J1 Laser Range Finder — Specifications | GUANGYAN
+URL: https://www.iguangyan.com/products/laser-rangefinder/j1-laser-range-finder
+Summary: J1 Laser Range Finder by GUANGYAN (Shenzhen Kaiteng Communication Co., Ltd.). Laser Range Finders. Unit: m/in/ft; Dustproof and waterproof: IP54; Measurement accuracy: ±2mm; Power supply mode: LIB(300mAh). Factory-direct, OEM available. Contact for pricing.
+
+### J12 Laser Range Finder — Specifications | GUANGYAN
+URL: https://www.iguangyan.com/products/laser-rangefinder/j12-laser-range-finder
+Summary: J12 Laser Range Finder by GUANGYAN (Shenzhen Kaiteng Communication Co., Ltd.). Laser Range Finders. Unit: m/in/ft; Dustproof and waterproof: IP54; Measurement accuracy: +/-2mm; Power supply mode: LIB (150mAh). Factory-direct, OEM available. Contact for pricing.
+
+### J1S Laser Range Finder — Specifications | GUANGYAN
+URL: https://www.iguangyan.com/products/laser-rangefinder/j1s-laser-range-finder
+Summary: J1S Laser Range Finder by GUANGYAN (Shenzhen Kaiteng Communication Co., Ltd.). Laser Range Finders. Unit: m/in/ft; Dustproof and waterproof: IP54; Measurement accuracy: ±2mm; Power supply mode: LIB (150mAh). Factory-direct, OEM available. Contact for pricing.
+
+### J13 Laser Range Finder — Specifications | GUANGYAN
+URL: https://www.iguangyan.com/products/laser-rangefinder/j13-laser-range-finder
+Summary: J13 Laser Range Finder by GUANGYAN (Shenzhen Kaiteng Communication Co., Ltd.). Laser Range Finders. Unit: m/in/ft; Dustproof and waterproof: IP54; Measurement accuracy: ±2mm; Power supply mode: AAA*2, LIB (300mAh). Factory-direct, OEM available. Contact for pricing.
+
+### C01 Rangefinder Telescope — Specifications | GUANGYAN
+URL: https://www.iguangyan.com/products/rangefinder-telescope/c01-rangefinder-telescope
+Summary: C01 Rangefinder Telescope by GUANGYAN (Shenzhen Kaiteng Communication Co., Ltd.). Rangefinder Telescopes. Protection Grade: IP65; Laser wavelength: 905nm; Laser Class: Class 1; Unit of measurement: M(m), Y(yard). Factory-direct, OEM available. Contact for pricing.
+
+### C02 Rangefinder Telescope — Specifications | GUANGYAN
+URL: https://www.iguangyan.com/products/rangefinder-telescope/c02-rangefinder-telescope
+Summary: C02 Rangefinder Telescope by GUANGYAN (Shenzhen Kaiteng Communication Co., Ltd.). Rangefinder Telescopes. Protection Grade: IP65; Laser wavelength: 905nm; Laser Class: Class 1; Unit of measurement: M(m), Y(yard). Factory-direct, OEM available. Contact for pricing.
+
+## Category page expansions
+
+### Fiber Optic Cleavers — Tungsten-Steel Precision
+URL: https://www.iguangyan.com/products/cleaver
+Summary: Compare GUANGYAN fiber optic cleavers: tungsten-steel blades, ≤0.5° cutting angle, two models for single-core quartz fiber and low-loss splicing.
+
+### Optical Fiber Identifiers — Live-Fiber Testing
+URL: https://www.iguangyan.com/products/fiber-identifier
+Summary: Optical Fiber Identifier S2 from GUANGYAN: live-fiber identification with direction and frequency detection, 850-1700nm range, LIB 800mAh. See specs.
+
+### Fiber Optic Fusion Splicers — 5 Core-Alignment Models
+URL: https://www.iguangyan.com/products/fusion-splicer
+Summary: Compare GUANGYAN six-motor core-alignment fusion splicers: 6–8 s splicing, integrated OPM and VFL, five models for FTTH, backbone and field repair.
+
+### Laser Range Finders — Handheld Distance Meters
+URL: https://www.iguangyan.com/products/laser-rangefinder
+Summary: Handheld ±2mm laser distance meters from GUANGYAN: 4 models (J1, J12, J1S, J13), IP54 protection, m/in/ft units. Compare models and request a quote.
+
+### Stabilized Light Sources — 1310/1550 nm | GUANGYAN
+URL: https://www.iguangyan.com/products/light-source
+Summary: 1310/1550 nm stabilized light sources for insertion-loss testing with an optical power meter. 4 GUANGYAN models, factory-direct, low-MOQ OEM.
+
+### All-in-One Fiber Multimeters — OPM, VFL & Network Test
+URL: https://www.iguangyan.com/products/multimeter
+Summary: GUANGYAN all-in-one fiber multimeters combine an optical power meter, VFL and network test in one handheld, with five models for FTTH and field testing.
+
+### Network Testers — Cable Tracing, Wire-Map & PoE
+URL: https://www.iguangyan.com/products/network-tester
+Summary: Network testers X1 and X2 from GUANGYAN for cable tracing, wire-map and PoE live testing. Compare models, power and specs, then request a quote.
+
+### Optical Power Meters — 850–1625 nm, 8 Models
+URL: https://www.iguangyan.com/products/opm
+Summary: GUANGYAN optical power meters cover 850–1625 nm with ±5% accuracy in eight models for insertion-loss testing, connector checks and field maintenance.
+
+### OTDR — Optical Time-Domain Reflectometer | GUANGYAN
+URL: https://www.iguangyan.com/products/otdr
+Summary: OTDR from GUANGYAN measures fiber length, locates faults and identifies events along fiber links. One factory-direct model, low-MOQ OEM from 10 units.
+
+### PON Optical Power Meters — GPON & XGS-PON | GUANGYAN
+URL: https://www.iguangyan.com/products/pon-opm
+Summary: Pass-through PON optical power meters for live GPON, EPON and XGS-PON networks. 2 GUANGYAN models for non-intrusive power checks, factory-direct.
+
+### Rangefinder Telescopes — 6X HD Monoculars
+URL: https://www.iguangyan.com/products/rangefinder-telescope
+Summary: 6X HD rangefinder monoculars with IP65 protection, 905nm Class 1 laser and up to 2000m range. Compare GUANGYAN C01 and C02 and request a quote.
+
+### Fiber Optic Transceivers — RJ45 to SC Media Converters
+URL: https://www.iguangyan.com/products/transceiver
+Summary: Fiber Optic Transceiver SFQ from GUANGYAN: RJ45 copper to SC fiber media converter up to 1000Mbps. See interfaces, dimensions, LEDs and request a quote.
+
+### Visual Fault Locators (VFL) — 8 Models | GUANGYAN
+URL: https://www.iguangyan.com/products/vfl
+Summary: Visual fault locators from GUANGYAN: 8 red and green laser models for fast fiber break and bend detection. Factory-direct since 2013, low-MOQ OEM.
+
+## Blog index
+URL: https://www.iguangyan.com/blog
+
+## Guides
+
+### Optical Power Meter vs PON Power Meter
+URL: https://www.iguangyan.com/blog/opm-vs-pon-power-meter
+Published: 2026-12-22 | Updated: 2026-12-22
+Summary: Compare optical power meters and pass-through PON power meters: wavelengths, live GPON testing and when each instrument fits your FTTH toolkit.
+Key answer: A PON optical power meter is a pass-through instrument inserted inline on a live GPON, EPON or XGS-PON link to measure downstream and upstream power simultaneously without interrupting service. Use an OPM for insertion-loss testing with a light source; use a PON power meter for live access-network commissioning and troubleshooting.
+- Q: Can a regular optical power meter test a live PON line? A: A standard OPM measures power at a selected wavelength and normally requires disconnecting the fiber, which interrupts service on a live PON. For live GPON/EPON/XGS-PON testing without dropping subscribers, use a pass-through [PON optical power meter](https://www.iguangyan.com/products/pon-opm) inserted inline.
+- Q: Does a PON power meter replace an OTDR? A: No. A PON power meter reports downstream and upstream power levels at the point where it is inserted, while an [OTDR](https://www.iguangyan.com/products/otdr) locates events and measures distance along the fiber. They answer different questions and are often used together during troubleshooting.
+- Q: What wavelength range do GUANGYAN optical power meters cover? A: GUANGYAN's [optical power meter](https://www.iguangyan.com/products/opm) line covers 850–1625 nm with ±5% accuracy across eight models. Check the specific model's specification page for its exact wavelength channels and functions, and use a [stabilized light source](https://www.iguangyan.com/products/light-source) for insertion-loss measurements.
+
+### How to Choose a Fiber Optic Fusion Splicer for FTTH
+URL: https://www.iguangyan.com/blog/how-to-choose-fiber-optic-fusion-splicer
+Published: 2026-12-22 | Updated: 2026-12-22
+Summary: Choose a fiber optic fusion splicer by alignment, splice time and integrated tools. Compare GUANGYAN core-alignment models and request a quote.
+Key answer: For FTTH drops and backbone work, six-motor core-alignment models give the most consistent low-loss results; a 6–8 s splice cycle and built-in optical power meter plus visual fault locator reduce the number of tools a technician carries. GUANGYAN builds five fusion splicer models (K5, M5, K3S, K6/K6A, M6/M6A) in Shenzhen, with factory-direct supply and low-MOQ OEM from 10 units.
+- Q: What alignment type should I choose for FTTH splicing? A: Six-motor core alignment is recommended for FTTH and backbone work because it aligns the fiber cores directly before fusion, producing more consistent low-loss joints than cladding alignment. GUANGYAN core-alignment models splice in 6–8 seconds and include an integrated optical power meter and visual fault locator.
+- Q: Can a fusion splicer replace an optical power meter or OTDR? A: A splicer with an integrated OPM and VFL can handle basic power verification and visual fault detection, but it does not replace an OTDR for measuring distance to a fault or characterizing an entire fiber link. Use an OTDR for troubleshooting and link acceptance, and a stabilized light source with an OPM for insertion-loss testing.
+- Q: What MOQ and customization does GUANGYAN offer for fusion splicers? A: Retail orders start at 1 piece, and OEM customization starts at 10 pieces. OEM options include custom logo, boot screen and housing color. GUANGYAN is factory-direct from Shenzhen Kaiteng Communication Co., Ltd., manufacturing fiber optic equipment since 2013, with 3 years warranty and remote technical support.
+
+### Fusion Splicer vs Mechanical Splice for FTTH
+URL: https://www.iguangyan.com/blog/fusion-splicer-vs-mechanical-splice
+Published: 2026-12-22 | Updated: 2026-12-22
+Summary: Compare fusion splicing and mechanical splicing for FTTH loss, durability, speed and cost. Learn when each method fits and what tools each requires.
+Key answer: Fusion generally delivers lower loss, better long-term stability and lower consumable cost per joint, but requires a capital investment in a splicer and cleaver. Mechanical splicing needs less equipment and is useful for quick repairs or temporary restorations, at the cost of higher per-splice consumables and more sensitivity to handling.
+- Q: Is a fusion splice always lower loss than a mechanical splice? A: Fusion splicing generally produces lower and more stable loss because the fiber ends are melted into one continuous glass path, while mechanical splices rely on alignment and index-matching gel. Actual loss still depends on cleave quality, cleanliness and fiber type, so measure finished links with an optical power meter or OTDR.
+- Q: Do I still need a power meter if my fusion splicer has a built-in OPM? A: A built-in OPM on a core-alignment splicer gives a quick field power check during installation, but you still need a dedicated [optical power meter](https://www.iguangyan.com/products/opm) with a [stabilized light source](https://www.iguangyan.com/products/light-source) for formal end-to-end insertion-loss testing, and an [OTDR](https://www.iguangyan.com/products/otdr) for fault distance and trace documentation.
+- Q: What cleaver angle should I use for FTTH splicing? A: A high-precision fiber cleaver with a ≤0.5° cutting angle is a practical specification for FTTH fusion work. GUANGYAN offers two cleaver models in the [fiber optic cleaver](https://www.iguangyan.com/products/cleaver) range; check each model's specification page for exact details.
+
+### FTTH Installation Tools Checklist for Field Crews
+URL: https://www.iguangyan.com/blog/ftth-installation-tools-checklist
+Published: 2026-12-22 | Updated: 2026-12-22
+Summary: A practical FTTH installation tools checklist covering splicers, cleavers, power meters, VFL, PON testers and cabling tools, with selection tips.
+Key answer: An OTDR is added for link characterization and fault distance. Choosing instruments with overlapping test functions reduces the number of devices a technician carries without giving up the measurements the job requires.
+- Q: What is the minimum tool set for FTTH fiber splicing? A: At minimum you need a fiber stripper, cleaning supplies, a precision fiber cleaver, a fusion splicer with splice protection sleeves, and verification tools — an optical power meter and a visual fault locator. Many field crews use a core-alignment splicer with integrated OPM and VFL, plus a PON power meter for live GPON/XGS-PON work.
+- Q: Do I need an OTDR for every FTTH installation? A: Not necessarily for every subscriber drop. An OTDR is essential for acceptance testing, long runs and locating the distance to a fault, while an OPM and VFL handle many routine installation checks. Network operators often require OTDR traces for final acceptance, so confirm the contract requirements before the job.
+- Q: Can one handheld replace my separate power meter and VFL? A: Yes. An [all-in-one fiber multimeter](https://www.iguangyan.com/products/multimeter) integrates OPM, VFL and network test functions in one handheld, which is useful for verification and troubleshooting teams. Technicians who also splice often prefer a fusion splicer with built-in OPM and VFL.
+
+### OTDR vs VFL: Which Fiber Fault Locator Do You Need?
+URL: https://www.iguangyan.com/blog/otdr-vs-vfl-fiber-testing
+Published: 2026-12-21 | Updated: 2026-12-21
+Summary: Compare OTDR and VFL for fiber fault location: how each works, what they measure, speed and cost trade-offs, and which tool fits each field job.
+Key answer: A VFL sends visible red or green light down a fiber so you can see a break or bend by eye; an OTDR sends invisible test pulses and measures backscattered light to report distance, loss and event type along the link. Use a VFL for quick visual checks and an OTDR for distance-to-fault measurement.
+- Q: Which is better, an OTDR or a VFL? A: Neither is better in every case. A VFL is faster and simpler for locating visible bends, breaks and connector damage, while an OTDR measures distance, loss and reflectance and can find faults inside closures or armored cable. Choose by the job, and carry both if you do installation, acceptance and troubleshooting.
+- Q: Can a VFL measure distance to a fault? A: No. A VFL only shows where light is escaping; it does not measure distance, loss or reflectance. If you need distance to the fault, event losses or a link record, use an OTDR. A VFL tells you a fault exists and roughly where to look along the route.
+- Q: Can an OTDR replace a VFL? A: An OTDR can locate faults that a VFL cannot see, but it is slower to set up and does not give the immediate visual confirmation of a glowing bend or connector. Many technicians keep a VFL for quick checks on patch cords and trays and use the OTDR for link measurement and buried faults.
+- Q: Do I need both an OTDR and a VFL? A: For contractors and maintenance teams that both install and troubleshoot fiber, yes. Use the VFL first for fast visual checks on cords, trays and drop cables, then use the OTDR when the fault is not visible or when you need distance and loss data. A fusion splicer with integrated OPM and VFL also covers basic checks.
+- Q: Which GUANGYAN OTDR and VFL models are available? A: GUANGYAN offers eight VFL models, B1, B2, B3, B3A, B3S, B4, B5 and B5S, with red and green laser options, plus one OTDR model, the OTDR OT, for fiber length, faults and event location. Check each model's specification page for wavelengths, output and functions.
+
+### OEM Fiber Optic Instruments: Process, MOQ and Options
+URL: https://www.iguangyan.com/blog/oem-custom-fiber-optic-instruments
+Published: 2026-12-18 | Updated: 2026-12-18
+Summary: OEM fiber optic instruments from GUANGYAN start at 10 units with custom logo, boot screen and housing color. See the process, MOQ, options and payments.
+Key answer: OEM fiber optic instruments from GUANGYAN start at 10 units, with custom logo, boot screen and housing color, while standard retail orders start at 1 piece. As a factory-direct manufacturer in Shenzhen since 2013, GUANGYAN supports private-label projects across fusion splicers, testers and related fiber optic tools.
+- Q: What is the MOQ for OEM fiber optic instruments from GUANGYAN? A: OEM orders start at 10 pieces. Retail orders without OEM customization start at 1 piece. OEM customization includes custom logo, boot screen and housing color. Confirm the options that apply to your chosen model in the written quotation.
+- Q: What can be customized on an OEM order? A: GUANGYAN lists three OEM options: custom logo, custom boot screen and custom housing color. Which options apply depends on the specific model, so confirm them during the quotation process before finalizing artwork.
+- Q: What payment methods and warranty does GUANGYAN offer? A: Payment is accepted by T/T, Alibaba Trade Assurance and PayPal. Products carry a 3 years warranty with remote technical support, and GUANGYAN states a response time within 24 hours. Confirm the exact terms for your order in the written quotation.
+- Q: How long does an OEM order take? A: Lead times are confirmed per order in the quotation, as no fixed lead time is published on the site. Send your model, quantity and customization requirements to GUANGYAN and the sales team will include the confirmed lead time and delivery terms in the quotation.
+
+### Laser Rangefinder vs Rangefinder Telescope: Key Differences
+URL: https://www.iguangyan.com/blog/laser-rangefinder-vs-rangefinder-telescope
+Published: 2026-12-15 | Updated: 2026-12-15
+Summary: Laser rangefinders give ±2mm accuracy for short-range layout work; rangefinder telescopes add 6X optics for up to 2000m. Compare specs and use cases.
+Key answer: A laser rangefinder is a handheld distance meter built for short-range, millimeter-level measurement in layout, renovation and construction work. A rangefinder telescope adds a magnifying monocular to laser ranging, letting you see and measure distant outdoor targets. GUANGYAN offers both as separate laser measurement product families.
+- Q: What is the difference between a laser rangefinder and a rangefinder telescope? A: A laser rangefinder is a handheld distance meter for short-range measurement, with ±2 mm accuracy on GUANGYAN's J-series. A rangefinder telescope adds 6X HD magnifying optics so you can see and measure distant outdoor targets, with GUANGYAN's C01 and C02 rated IP65 and a category range up to 2000 m.
+- Q: Can a laser rangefinder measure long outdoor distances? A: GUANGYAN's J-series laser rangefinders are handheld distance meters specified at ±2 mm accuracy and are designed for short-range tasks such as layout and construction. For distant outdoor targets, choose a rangefinder telescope with 6X HD optics instead. Confirm model-specific figures on each specification page.
+- Q: Which model suits construction and interior layout? A: The J-series handheld laser rangefinders are the match for interior and construction work: all four models (J1, J12, J1S and J13) list ±2 mm accuracy, IP54 protection and m/in/ft units. Choose between them by battery configuration and check the individual model page for full specifications.
+- Q: Are GUANGYAN rangefinders part of your fiber optic test range? A: No. Laser rangefinders and rangefinder telescopes are a separate laser measurement product family. GUANGYAN's fiber optic range covers fusion splicers, visual fault locators, optical power meters, OTDRs, fiber identifiers and related test equipment, listed separately on the products page.
+- Q: What are the MOQ and ordering options? A: Retail orders start at 1 piece, and OEM customization starts at 10 units with custom logo, boot screen and housing color. GUANGYAN is factory-direct from Shenzhen since 2013, with 3 years warranty and remote technical support.
+
+### How to Use a Visual Fault Locator (VFL) Step by Step
+URL: https://www.iguangyan.com/blog/how-to-use-visual-fault-locator
+Published: 2026-12-12 | Updated: 2026-12-12
+Summary: Learn how to use a visual fault locator step by step: safety checks, connecting to fiber, pulse vs continuous mode, reading the glow and fixing faults.
+Key answer: To use a visual fault locator, confirm the fiber is not carrying live traffic, clean and connect the VFL to one end, switch on continuous or pulsed visible light, then inspect the cable, splices, patch panels and connectors along the route for a glowing red or green point that marks a break, tight bend or damaged connector.
+- Q: Can I use a visual fault locator on a live fiber? A: No. A VFL is designed for disconnected, dark fiber. Injecting visible light into a live link can disturb service and is a laser safety risk. Confirm the fiber is idle with an optical fiber identifier, isolate it at both ends, and only then connect the VFL.
+- Q: How far can a visual fault locator detect a fault? A: The visible glow depends on the VFL's output power, fiber type, cable construction and ambient light, so there is no single distance figure. Check the model specification page for the output of your unit. If the fault is beyond the visible range or the cable is opaque, use an OTDR to locate it.
+- Q: What is the difference between continuous and pulse mode on a VFL? A: Continuous mode emits a steady visible beam and is the fastest setting for short patch cords and cabinet checks. Pulse mode flashes the beam, which makes the glow easier to spot on long routes, in bright daylight or when several fibers sit in the same closure.
+- Q: Why can't my VFL find a break in a buried or armored cable? A: Visible light only shows when it can escape through the fiber coating and cable jacket at the fault. In buried, armored or opaque cables the glow may be hidden, so the VFL can miss the break. An OTDR measures backscattered light and can locate the fault regardless of whether light leaks out.
+- Q: Which GUANGYAN VFL models are available? A: GUANGYAN offers eight VFL models: B1, B2, B3, B3A, B3S, B4, B5 and B5S, with red and green laser options across the range. Wavelength, output power, power supply and operating modes vary by model, so check each model's specification page before ordering.
+
+### How to Read an OTDR Trace: Events, Loss & Reflections
+URL: https://www.iguangyan.com/blog/how-to-read-otdr-trace
+Published: 2026-12-09 | Updated: 2026-12-09
+Summary: Learn how to read an OTDR trace: event maps, reflective vs non-reflective events, loss, reflectance, dead zones, ghosts and gainers explained.
+Key answer: To read an OTDR trace, start at the launch level and follow the baseline left to right: the downward slope shows fiber attenuation, each step down marks an event such as a splice or connector, and each spike marks a reflection. Use the event table for distance, event loss and cumulative loss.
+- Q: What does a spike on an OTDR trace mean? A: A spike is a reflective event, caused by a sudden change in refractive index such as a connector, mechanical splice, bulkhead adapter or air gap. The event table reports its loss and reflectance. A spike that is stronger than the other connectors on the link often points to a dirty, loose or damaged connector.
+- Q: What is the difference between a reflective and a non-reflective event? A: A reflective event shows a spike because light reflects at an air/glass interface, typical of connectors and mechanical splices. A non-reflective event shows a step down with no spike, typical of a fusion splice or a tight bend. The event table lists the loss for both; the shape tells you what to investigate.
+- Q: Why does my OTDR trace show a ghost? A: A ghost is a reflection artifact, usually a spike at a multiple of the distance between two strongly reflective points. It comes from light bouncing back and forth between them. A ghost normally has no real loss step and no matching event in the splice record. Clean the connectors or change the pulse width and test again.
+- Q: What is an OTDR dead zone and why use a launch cable? A: A dead zone is the distance after a strong reflection where the receiver is still recovering and cannot detect or measure the next event. A launch cable places the first connector of the link beyond the instrument's own dead zone, and a receive cable does the same at the far end, so both end connectors can be measured.
+- Q: What is a gainer on an OTDR trace? A: A gainer is an apparent loss reduction, or upward step, at a splice between fibers with different backscatter characteristics. It is an artifact of the measurement, not a real gain. Test the link from both directions and average the two results to get the true splice loss.
+
+### GPON vs XGS-PON Testing: Power Levels and PON Meters
+URL: https://www.iguangyan.com/blog/gpon-vs-xgs-pon-testing
+Published: 2026-12-06 | Updated: 2026-12-06
+Summary: GPON vs XGS-PON testing compared: wavelength bands, power level checks, pass-through PON power meter setup, and live-network troubleshooting steps.
+Key answer: GPON testing reads 1490 nm downstream and 1310 nm upstream light, while XGS-PON uses 1577 nm downstream and 1270 nm upstream at 10 Gbps. Both are measured on live fiber with a pass-through PON power meter that reports each wavelength separately without disconnecting subscribers.
+- Q: What wavelengths do GPON and XGS-PON use? A: GPON uses the 1490 nm band for downstream and the 1310 nm band for upstream. XGS-PON uses the 1577 nm band for downstream and the 1270 nm band for upstream. A PON power meter must cover the channels of the technology you are testing; check the model specification page for its wavelength channels.
+- Q: Can one PON power meter test both GPON and XGS-PON? A: Yes, if the meter supports both channel groups: 1490/1310 nm for GPON and 1577/1270 nm for XGS-PON. GUANGYAN's P1 and P2 pass-through PON power meters are designed for GPON, EPON and XGS-PON live networks. Check each model's specification page for its exact channels and measurement range.
+- Q: What power levels should I see on a GPON or XGS-PON link? A: There is no universal value: the reading depends on OLT launch power, splitter ratio, fiber length, splice and connector losses, and the ODN class. Compare each reading with the OLT output minus the allowed ODN loss for the class, and with the operator's design values for that test point. Measure across sections to isolate excess loss.
+- Q: Why is the upstream reading unstable on my PON meter? A: PON upstream is bursty: the ONU transmits only during its assigned time slots, so the upstream channel shows power intermittently. Read the upstream channel in the meter's upstream mode and let the reading settle. A very low or absent upstream reading can also mean the ONU is not transmitting, so check the ONU status as well.
+- Q: Can I test XGS-PON with a standard optical power meter? A: A standard optical power meter can read power at a wavelength it supports, but it is a terminal instrument: you normally have to disconnect the fiber, which interrupts service on a live PON. For live XGS-PON or GPON testing, use a pass-through PON power meter inserted inline. Check the standard meter's wavelength coverage before using it on 1577 nm.
+
+### Fusion Splicer Electrode Maintenance and Replacement
+URL: https://www.iguangyan.com/blog/fusion-splicer-electrode-maintenance
+Published: 2026-12-03 | Updated: 2026-12-03
+Summary: Keep splice quality stable with an electrode maintenance routine: cleaning, arc calibration, replacement signs, and a step-by-step electrode change.
+Key answer: Clean electrodes and a stable arc are what let a core-alignment splicer hold low splice loss across a long field run.
+- Q: How often should fusion splicer electrodes be replaced? A: Electrode life is measured in arc count and varies with arc power, fiber type and environment. Follow the replacement interval in your model's manual and replace the pair when you see bubbles, soot, pitting or repeated arc calibration failures, whichever comes first.
+- Q: Can I clean fusion splicer electrodes instead of replacing them? A: Yes, light soot can be wiped off with a lint-free swab and optical-grade isopropyl alcohol. Cleaning will not fix pitted, bent or heavily oxidized tips; in that case replace the electrode pair and run arc calibration.
+- Q: Why do I get bubbles at the splice point after changing electrodes? A: Bubbles usually mean the arc energy is wrong for the current conditions or the tips are not seated correctly. Run arc calibration, check that the electrodes are fitted in the right orientation and fully tightened, and confirm the battery is charged.
+- Q: Does altitude affect fusion splicer electrodes? A: Yes. Arc behavior changes with air density, so altitude, temperature and humidity affect the discharge. Run arc calibration after moving to a different altitude or when the environment changes significantly.
+
+### Fiber Optic Loss Budget Basics: How to Calculate It
+URL: https://www.iguangyan.com/blog/fiber-optic-loss-budget-basics
+Published: 2026-11-30 | Updated: 2026-11-30
+Summary: A fiber optic loss budget sums fiber, splice, connector, splitter and margin losses and compares the total with the link budget. See a worked example.
+Key answer: If the estimated loss is lower than the budget, the link should work; if it is higher, the design needs changing before installation.
+- Q: What is the formula for a fiber optic loss budget? A: Link budget is transmitter output power minus receiver sensitivity, both in dBm, giving a value in dB. Estimated link loss is fiber attenuation times length, plus splice loss, connector loss, splitter loss and a design margin. The link passes when estimated loss is lower than the link budget.
+- Q: What margin should I add to a fiber optic loss budget? A: A common planning allowance is about 3 dB, which covers aging, future repairs, temperature changes and measurement uncertainty. The right value depends on the network owner's design rules, so check the project specification.
+- Q: How do I measure actual loss after installation? A: Use a stabilized light source and an optical power meter for insertion loss, or an OTDR to measure loss per event and locate faults. For live PON links, use a pass-through PON optical power meter so subscribers are not disconnected.
+- Q: Why is my measured loss higher than my calculated budget? A: Common causes are dirty or damaged connectors, high-loss splices, tight bends, a splitter with more excess loss than expected, or a wrong wavelength. Measure section by section with an OTDR to find where the extra loss is.
+
+### Fiber Cleaver Blade Replacement: When and How
+URL: https://www.iguangyan.com/blog/fiber-cleaver-blade-replacement
+Published: 2026-11-27 | Updated: 2026-11-27
+Summary: Learn when to rotate or replace a fiber cleaver blade, how to spot a worn edge, and the step-by-step replacement and re-check process for clean cleaves.
+Key answer: A sharp blade is what keeps the cleave angle within the ≤0.5° range that low-loss fusion splicing requires.
+- Q: How often should I replace a fiber cleaver blade? A: Replace the blade when all of its cutting positions are worn or when the edge is chipped or damaged. Rotate to a fresh position whenever cleave quality drops. The number of positions and rated cleaves per position vary by model, so follow the cleaver manual and your own cleave-quality records.
+- Q: Can I sharpen a fiber cleaver blade? A: No. Cleaver blades are precision consumables with a very hard, fine edge. Attempting to sharpen or dress the edge will damage it and produce poor cleaves. Rotate the blade to a fresh position or fit a replacement blade.
+- Q: What cleave angle does a good fiber cleave need? A: Low-loss fusion splicing generally needs a flat, square end face with a cleave angle of about 0.5° or less. GUANGYAN's Q1 and Q1S cleavers are rated at a cutting angle of ≤0.5°. Check the angle on the splicer after any blade change.
+- Q: Why do my cleaves get worse even after cleaning the blade? A: Check the fiber clamps, the anvil, the cleave-length stop and the blade holder. Debris or wear in these parts, a loose lid, or fiber curl can spoil the break even with a sharp blade. If cleaning and rotating the blade do not help, replace the blade or the cleaver.
+
+### Causes of High Splice Loss in Fiber Fusion Splicing
+URL: https://www.iguangyan.com/blog/causes-of-high-splice-loss
+Published: 2026-11-24 | Updated: 2026-11-24
+Summary: High splice loss usually comes from poor cleaves, dirty fiber, misalignment, worn electrodes or arc settings. Learn how to diagnose and fix each cause.
+Key answer: Each leaves a different trace in the splicer's end-face image, loss estimate and test results, so a technician can narrow it down in a few checks without re-splicing.
+- Q: What is a normal fusion splice loss for single-mode fiber? A: Common project specifications accept about 0.1 dB or better per single-mode fusion splice, but the acceptance value is set by the network owner's design. Treat the splicer's figure as an estimate and confirm with an insertion-loss test or an OTDR before signing off a link.
+- Q: Why does the splicer report high loss after a clean, straight cleave? A: If the cleave and cleaning are good, the likely causes are fiber mismatch, a wrong splice program, worn electrodes, an off-center arc or a dirty V-groove. Check the fiber types, run arc calibration and inspect the electrodes before changing the fiber preparation.
+- Q: Can a dirty cleaver blade cause high splice loss? A: Yes. A worn or dirty blade produces chips, lips and high cleave angles that the arc cannot compensate for. Rotate or replace the blade, clean the cleaver, and re-cleave. GUANGYAN cleavers are rated at a cutting angle of ≤0.5°.
+- Q: Is the splice loss shown on the splicer accurate? A: It is an estimate based on camera images of the fiber cores, not a calibrated optical measurement. It is useful for spotting trends and rejecting obviously bad splices, but acceptance testing should use an optical power meter with a light source or an OTDR.
+- Q: How do I stop high loss from returning after a re-splice? A: Find the cause before re-splicing: check the end-face image, cleave angle, electrodes, fiber program and V-grooves. If the same symptom repeats across several splices, service the cleaver and electrodes and clean the unit rather than repeating the same preparation routine.

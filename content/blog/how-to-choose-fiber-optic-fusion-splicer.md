@@ -2,14 +2,14 @@
 title: "How to Choose a Fiber Optic Fusion Splicer for FTTH"
 slug: "how-to-choose-fiber-optic-fusion-splicer"
 description: "Choose a fiber optic fusion splicer by alignment, splice time and integrated tools. Compare GUANGYAN core-alignment models and request a quote."
-date: "2026-12-22"
-updated: "2026-12-22"
+date: "2026-11-17"
+updated: "2026-11-17"
 author: "GUANGYAN Technical Team"
 cluster: "fusion-splicer"
 primary_keyword: "how to choose a fiber optic fusion splicer"
 secondary_keywords: ["core alignment fusion splicer", "FTTH fusion splicer", "fusion splicer selection guide"]
 schema: ["BlogPosting", "BreadcrumbList", "FAQPage"]
-status: "draft"
+status: "published"
 canonical: "https://www.iguangyan.com/blog/how-to-choose-fiber-optic-fusion-splicer"
 ---
 
@@ -51,7 +51,7 @@ Suppliers often quote a "typical splice loss" measured under ideal laboratory co
 3. **Arc condition** — electrode aging and humidity change arc characteristics; follow the manufacturer's electrode maintenance schedule.
 4. **Protection sleeve quality and oven profile** — a poor shrink cycle introduces microbending after the splice itself is already good.
 
-Ask whether the vendor provides **splice loss verification** and **remote technical support**, not just a datasheet number. GUANGYAN supplies 3 years of warranty with remote technical support, and the built-in OPM on core-alignment models lets crews check the finished joint directly.
+Ask whether the vendor provides **splice loss verification** and **remote technical support**, not just a datasheet number. GUANGYAN supplies 3 years of warranty with remote technical support, and the integrated OPM on core-alignment models gives crews a quick on-site optical power check during installation. It is a field convenience, not a substitute for formal insertion-loss testing with a calibrated OPM and light source or an OTDR.
 
 ## 4. Integrated tools: how many instruments should one technician carry?
 
@@ -101,6 +101,18 @@ For broader purchasing context, see [FTTH installation tools checklist](https://
 | Distance-to-fault testing | OTDR or VFL + OPM |
 | Private label / resale | OEM from 10 units, custom logo/boot screen/housing |
 | Risk control | Factory-direct warranty + remote technical support |
+
+### Model shortlist
+
+| Model | Splice time (typical SMF) | Alignment / focusing | Consider it when | Specifications |
+|---|---|---|---|---|
+| K6/K6A | 6 s | Core and cladding / six-motor autofocus | You want the faster cycle on high-volume FTTH work | [K6/K6A specs](https://www.iguangyan.com/products/fusion-splicer/k6-k6a-fiber-optic-fusion-splicer) |
+| M6/M6A | 6 s | Core and cladding / six-motor autofocus | You want the faster cycle and prefer the M-series configuration | [M6/M6A specs](https://www.iguangyan.com/products/fusion-splicer/m6-m6a-fiber-optic-fusion-splicer) |
+| K5 | 8 s | Core and cladding / six-motor autofocus | Standard FTTH and general field splicing | [K5 specs](https://www.iguangyan.com/products/fusion-splicer/k5-fiber-optic-fusion-splicer) |
+| M5 | 8 s | Core and cladding / six-motor autofocus | Standard splicing with the M-series configuration | [M5 specs](https://www.iguangyan.com/products/fusion-splicer/m5-fiber-optic-fusion-splicer) |
+| K3S | 8 s | Core and cladding / six-motor autofocus | Standard splicing, compact K-series option | [K3S specs](https://www.iguangyan.com/products/fusion-splicer/k3s-fiber-optic-fusion-splicer) |
+
+The 6 s and 8 s figures are typical values for single-mode fiber (SMF) as published on each model page. Battery, protection rating and integrated tools can differ between models, so confirm those details on the linked page before ordering, then send the model name to the [contact page](https://www.iguangyan.com/contact) for a quote.
 
 ## Frequently asked questions
 

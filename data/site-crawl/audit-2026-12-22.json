@@ -1,10 +1,10 @@
 {
   "summary": {
-    "generated_at": "2026-12-22T17:03:14+00:00",
+    "generated_at": "2026-12-22T17:31:55+00:00",
     "base": "https://www.iguangyan.com",
     "page_count": 64,
     "avg_words": 297.6,
-    "avg_time_s": 1.471,
+    "avg_time_s": 1.281,
     "schema_pages": 64,
     "pages_missing_schema": [],
     "thin_pages": [
@@ -94,13 +94,13 @@
     },
     "duplicate_titles": [],
     "duplicate_descriptions": [],
-    "crawl_seconds": 16.8
+    "crawl_seconds": 14.7
   },
   "pages": [
     {
       "url": "https://www.iguangyan.com/",
       "status": 200,
-      "time_s": 1.531,
+      "time_s": 1.494,
       "bytes": 19772,
       "title": "GUANGYAN | Fiber Optic Fusion Splicers, OTDR &amp; Test Equipment Manufacturer",
       "title_len": 78,
@@ -183,7 +183,7 @@
     {
       "url": "https://www.iguangyan.com/products",
       "status": 200,
-      "time_s": 1.303,
+      "time_s": 1.296,
       "bytes": 9379,
       "title": "Products — Fiber Optic Fusion Splicers, OTDR, OPM, VFL &amp; Test Instruments | GUANGYAN",
       "title_len": 88,
@@ -250,7 +250,7 @@
     {
       "url": "https://www.iguangyan.com/solutions",
       "status": 200,
-      "time_s": 1.306,
+      "time_s": 1.215,
       "bytes": 9570,
       "title": "Solutions — FTTH, Backbone, Field Testing &amp; OEM | GUANGYAN",
       "title_len": 62,
@@ -310,7 +310,7 @@
     {
       "url": "https://www.iguangyan.com/faq",
       "status": 200,
-      "time_s": 2.035,
+      "time_s": 1.307,
       "bytes": 9173,
       "title": "FAQ — Ordering, MOQ, OEM, Certifications &amp; Warranty | GUANGYAN",
       "title_len": 66,
@@ -371,7 +371,7 @@
     {
       "url": "https://www.iguangyan.com/about",
       "status": 200,
-      "time_s": 1.519,
+      "time_s": 1.283,
       "bytes": 8022,
       "title": "About — Shenzhen Fiber Optic Equipment Manufacturer Since 2013 | GUANGYAN",
       "title_len": 73,
@@ -427,7 +427,7 @@
     {
       "url": "https://www.iguangyan.com/contact",
       "status": 200,
-      "time_s": 1.298,
+      "time_s": 1.279,
       "bytes": 7836,
       "title": "Contact — Request a Quote | GUANGYAN",
       "title_len": 36,
@@ -480,7 +480,7 @@
     {
       "url": "https://www.iguangyan.com/products/fusion-splicer",
       "status": 200,
-      "time_s": 1.282,
+      "time_s": 1.264,
       "bytes": 7885,
       "title": "Fiber Optic Fusion Splicers — 5 Models | GUANGYAN",
       "title_len": 49,
@@ -547,7 +547,7 @@
     {
       "url": "https://www.iguangyan.com/products/vfl",
       "status": 200,
-      "time_s": 1.297,
+      "time_s": 1.353,
       "bytes": 8731,
       "title": "Visual Fault Locators (VFL) — 8 Models | GUANGYAN",
       "title_len": 49,
@@ -619,7 +619,7 @@
     {
       "url": "https://www.iguangyan.com/products/opm",
       "status": 200,
-      "time_s": 1.324,
+      "time_s": 1.334,
       "bytes": 8551,
       "title": "Optical Power Meters — 8 Models | GUANGYAN",
       "title_len": 42,
@@ -691,7 +691,7 @@
     {
       "url": "https://www.iguangyan.com/products/multimeter",
       "status": 200,
-      "time_s": 1.602,
+      "time_s": 1.317,
       "bytes": 7752,
       "title": "All-in-One Fiber Multimeters — 5 Models | GUANGYAN",
       "title_len": 50,
@@ -758,7 +758,7 @@
     {
       "url": "https://www.iguangyan.com/products/pon-opm",
       "status": 200,
-      "time_s": 1.393,
+      "time_s": 1.329,
       "bytes": 7026,
       "title": "PON Optical Power Meters — 2 Models | GUANGYAN",
       "title_len": 46,
@@ -819,7 +819,7 @@
     {
       "url": "https://www.iguangyan.com/products/light-source",
       "status": 200,
-      "time_s": 1.607,
+      "time_s": 1.248,
       "bytes": 7554,
       "title": "Stabilized Light Sources — 4 Models | GUANGYAN",
       "title_len": 46,
@@ -884,7 +884,7 @@
     {
       "url": "https://www.iguangyan.com/products/cleaver",
       "status": 200,
-      "time_s": 1.301,
+      "time_s": 1.237,
       "bytes": 7260,
       "title": "Fiber Optic Cleavers — 2 Models | GUANGYAN",
       "title_len": 42,
@@ -945,7 +945,7 @@
     {
       "url": "https://www.iguangyan.com/products/otdr",
       "status": 200,
-      "time_s": 1.485,
+      "time_s": 1.245,
       "bytes": 6939,
       "title": "OTDR — 1 Models | GUANGYAN",
       "title_len": 26,
@@ -1004,7 +1004,7 @@
     {
       "url": "https://www.iguangyan.com/products/fiber-identifier",
       "status": 200,
-      "time_s": 1.276,
+      "time_s": 1.266,
       "bytes": 7089,
       "title": "Optical Fiber Identifiers — 1 Models | GUANGYAN",
       "title_len": 47,
@@ -1063,7 +1063,7 @@
     {
       "url": "https://www.iguangyan.com/products/transceiver",
       "status": 200,
-      "time_s": 1.226,
+      "time_s": 1.246,
       "bytes": 7026,
       "title": "Fiber Optic Transceivers — 1 Models | GUANGYAN",
       "title_len": 46,
@@ -1122,7 +1122,7 @@
     {
       "url": "https://www.iguangyan.com/products/network-tester",
       "status": 200,
-      "time_s": 1.645,
+      "time_s": 1.221,
       "bytes": 7284,
       "title": "Network Testers — 2 Models | GUANGYAN",
       "title_len": 37,
@@ -1183,7 +1183,7 @@
     {
       "url": "https://www.iguangyan.com/products/laser-rangefinder",
       "status": 200,
-      "time_s": 1.297,
+      "time_s": 1.269,
       "bytes": 7754,
       "title": "Laser Range Finders — 4 Models | GUANGYAN",
       "title_len": 41,
@@ -1248,7 +1248,7 @@
     {
       "url": "https://www.iguangyan.com/products/rangefinder-telescope",
       "status": 200,
-      "time_s": 1.633,
+      "time_s": 1.221,
       "bytes": 7280,
       "title": "Rangefinder Telescopes — 2 Models | GUANGYAN",
       "title_len": 44,
@@ -1309,7 +1309,7 @@
     {
       "url": "https://www.iguangyan.com/products/fusion-splicer/k5-fiber-optic-fusion-splicer",
       "status": 200,
-      "time_s": 1.642,
+      "time_s": 1.513,
       "bytes": 11033,
       "title": "K5 Fiber Optic Fusion Splicer — Specifications | GUANGYAN",
       "title_len": 57,
@@ -1373,7 +1373,7 @@
     {
       "url": "https://www.iguangyan.com/products/fusion-splicer/m5-fiber-optic-fusion-splicer",
       "status": 200,
-      "time_s": 2.109,
+      "time_s": 1.513,
       "bytes": 11044,
       "title": "M5 Fiber Optic Fusion Splicer — Specifications | GUANGYAN",
       "title_len": 57,
@@ -1437,7 +1437,7 @@
     {
       "url": "https://www.iguangyan.com/products/fusion-splicer/k3s-fiber-optic-fusion-splicer",
       "status": 200,
-      "time_s": 1.545,
+      "time_s": 1.439,
       "bytes": 11043,
       "title": "K3S Fiber Optic Fusion Splicer — Specifications | GUANGYAN",
       "title_len": 58,
@@ -1501,7 +1501,7 @@
     {
       "url": "https://www.iguangyan.com/products/fusion-splicer/k6-k6a-fiber-optic-fusion-splicer",
       "status": 200,
-      "time_s": 1.701,
+      "time_s": 1.249,
       "bytes": 10078,
       "title": "K6/K6A Fiber Optic Fusion Splicer — Specifications | GUANGYAN",
       "title_len": 61,
@@ -1565,7 +1565,7 @@
     {
       "url": "https://www.iguangyan.com/products/fusion-splicer/m6-m6a-fiber-optic-fusion-splicer",
       "status": 200,
-      "time_s": 1.231,
+      "time_s": 1.261,
       "bytes": 10019,
       "title": "M6/M6A Fiber Optic Fusion Splicer — Specifications | GUANGYAN",
       "title_len": 61,
@@ -1629,7 +1629,7 @@
     {
       "url": "https://www.iguangyan.com/products/vfl/b1-visual-fault-locator",
       "status": 200,
-      "time_s": 1.768,
+      "time_s": 1.254,
       "bytes": 8725,
       "title": "B1 Visual Fault Locator — Specifications | GUANGYAN",
       "title_len": 51,
@@ -1694,7 +1694,7 @@
     {
       "url": "https://www.iguangyan.com/products/vfl/b2-visual-fault-locator",
       "status": 200,
-      "time_s": 1.775,
+      "time_s": 1.261,
       "bytes": 8737,
       "title": "B2 Visual Fault Locator — Specifications | GUANGYAN",
       "title_len": 51,
@@ -1759,7 +1759,7 @@
     {
       "url": "https://www.iguangyan.com/products/vfl/b3-visual-fault-locator",
       "status": 200,
-      "time_s": 1.708,
+      "time_s": 1.228,
       "bytes": 8825,
       "title": "B3 Visual Fault Locator — Specifications | GUANGYAN",
       "title_len": 51,
@@ -1824,7 +1824,7 @@
     {
       "url": "https://www.iguangyan.com/products/vfl/b3a-visual-fault-locator",
       "status": 200,
-      "time_s": 1.64,
+      "time_s": 1.309,
       "bytes": 8098,
       "title": "B3A Visual Fault Locator — Specifications | GUANGYAN",
       "title_len": 52,
@@ -1888,7 +1888,7 @@
     {
       "url": "https://www.iguangyan.com/products/vfl/b3s-visual-fault-locator",
       "status": 200,
-      "time_s": 1.63,
+      "time_s": 1.283,
       "bytes": 8789,
       "title": "B3S Visual Fault Locator — Specifications | GUANGYAN",
       "title_len": 52,
@@ -1953,7 +1953,7 @@
     {
       "url": "https://www.iguangyan.com/products/vfl/b4-visual-fault-locator",
       "status": 200,
-      "time_s": 1.81,
+      "time_s": 1.275,
       "bytes": 8775,
       "title": "B4 Visual Fault Locator — Specifications | GUANGYAN",
       "title_len": 51,
@@ -2018,7 +2018,7 @@
     {
       "url": "https://www.iguangyan.com/products/vfl/b5-visual-fault-locator",
       "status": 200,
-      "time_s": 1.251,
+      "time_s": 1.273,
       "bytes": 8849,
       "title": "B5 Visual Fault Locator — Specifications | GUANGYAN",
       "title_len": 51,
@@ -2083,7 +2083,7 @@
     {
       "url": "https://www.iguangyan.com/products/vfl/b5s-visual-fault-locator",
       "status": 200,
-      "time_s": 1.253,
+      "time_s": 1.251,
       "bytes": 8759,
       "title": "B5S Visual Fault Locator — Specifications | GUANGYAN",
       "title_len": 52,
@@ -2148,7 +2148,7 @@
     {
       "url": "https://www.iguangyan.com/products/opm/g1-optical-power-meter",
       "status": 200,
-      "time_s": 1.242,
+      "time_s": 1.23,
       "bytes": 9038,
       "title": "G1 Optical Power Meter — Specifications | GUANGYAN",
       "title_len": 50,
@@ -2213,7 +2213,7 @@
     {
       "url": "https://www.iguangyan.com/products/opm/g2-optical-power-meter",
       "status": 200,
-      "time_s": 2.045,
+      "time_s": 1.208,
       "bytes": 8975,
       "title": "G2 Optical Power Meter — Specifications | GUANGYAN",
       "title_len": 50,
@@ -2278,7 +2278,7 @@
     {
       "url": "https://www.iguangyan.com/products/opm/g5-optical-power-meter",
       "status": 200,
-      "time_s": 1.343,
+      "time_s": 1.263,
       "bytes": 9061,
       "title": "G5 Optical Power Meter — Specifications | GUANGYAN",
       "title_len": 50,
@@ -2343,7 +2343,7 @@
     {
       "url": "https://www.iguangyan.com/products/opm/g7-optical-power-meter",
       "status": 200,
-      "time_s": 1.428,
+      "time_s": 1.213,
       "bytes": 8967,
       "title": "G7 Optical Power Meter — Specifications | GUANGYAN",
       "title_len": 50,
@@ -2408,7 +2408,7 @@
     {
       "url": "https://www.iguangyan.com/products/opm/g9-optical-power-meter",
       "status": 200,
-      "time_s": 1.254,
+      "time_s": 1.285,
       "bytes": 9010,
       "title": "G9 Optical Power Meter — Specifications | GUANGYAN",
       "title_len": 50,
@@ -2473,7 +2473,7 @@
     {
       "url": "https://www.iguangyan.com/products/opm/g10-optical-power-meter",
       "status": 200,
-      "time_s": 1.53,
+      "time_s": 1.278,
       "bytes": 9055,
       "title": "G10 Optical Power Meter — Specifications | GUANGYAN",
       "title_len": 51,
@@ -2538,7 +2538,7 @@
     {
       "url": "https://www.iguangyan.com/products/opm/g11-optical-power-meter",
       "status": 200,
-      "time_s": 1.253,
+      "time_s": 1.263,
       "bytes": 8942,
       "title": "G11 Optical Power Meter — Specifications | GUANGYAN",
       "title_len": 51,
@@ -2603,7 +2603,7 @@
     {
       "url": "https://www.iguangyan.com/products/opm/g12-optical-power-meter",
       "status": 200,
-      "time_s": 1.305,
+      "time_s": 1.281,
       "bytes": 8411,
       "title": "G12 Optical Power Meter — Specifications | GUANGYAN",
       "title_len": 51,
@@ -2667,7 +2667,7 @@
     {
       "url": "https://www.iguangyan.com/products/multimeter/y1-all-in-one-fiber-multimeter",
       "status": 200,
-      "time_s": 1.259,
+      "time_s": 1.236,
       "bytes": 8475,
       "title": "Y1 All-in-One Fiber Multimeter — Specifications | GUANGYAN",
       "title_len": 58,
@@ -2731,7 +2731,7 @@
     {
       "url": "https://www.iguangyan.com/products/multimeter/y3-all-in-one-fiber-multimeter",
       "status": 200,
-      "time_s": 1.478,
+      "time_s": 1.245,
       "bytes": 8546,
       "title": "Y3 All-in-One Fiber Multimeter — Specifications | GUANGYAN",
       "title_len": 58,
@@ -2794,7 +2794,7 @@
     {
       "url": "https://www.iguangyan.com/products/multimeter/y8-all-in-one-fiber-multimeter",
       "status": 200,
-      "time_s": 1.564,
+      "time_s": 1.254,
       "bytes": 8693,
       "title": "Y8 All-in-One Fiber Multimeter — Specifications | GUANGYAN",
       "title_len": 58,
@@ -2857,7 +2857,7 @@
     {
       "url": "https://www.iguangyan.com/products/multimeter/y9-all-in-one-fiber-multimeter",
       "status": 200,
-      "time_s": 1.614,
+      "time_s": 1.348,
       "bytes": 9404,
       "title": "Y9 All-in-One Fiber Multimeter — Specifications | GUANGYAN",
       "title_len": 58,
@@ -2921,7 +2921,7 @@
     {
       "url": "https://www.iguangyan.com/products/multimeter/y12-all-in-one-fiber-multimeter",
       "status": 200,
-      "time_s": 1.229,
+      "time_s": 1.281,
       "bytes": 8565,
       "title": "Y12 All-in-One Fiber Multimeter — Specifications | GUANGYAN",
       "title_len": 59,
@@ -2984,7 +2984,7 @@
     {
       "url": "https://www.iguangyan.com/products/pon-opm/p1-pon-optical-power-meter",
       "status": 200,
-      "time_s": 1.599,
+      "time_s": 1.289,
       "bytes": 8148,
       "title": "P1 PON Optical Power Meter — Specifications | GUANGYAN",
       "title_len": 54,
@@ -3045,7 +3045,7 @@
     {
       "url": "https://www.iguangyan.com/products/pon-opm/p2-pon-optical-power-meter",
       "status": 200,
-      "time_s": 1.79,
+      "time_s": 1.276,
       "bytes": 7998,
       "title": "P2 PON Optical Power Meter — Specifications | GUANGYAN",
       "title_len": 54,
@@ -3106,7 +3106,7 @@
     {
       "url": "https://www.iguangyan.com/products/light-source/w1s-stabilized-light-source",
       "status": 200,
-      "time_s": 1.419,
+      "time_s": 1.23,
       "bytes": 8906,
       "title": "W1S Stabilized Light Source — Specifications | GUANGYAN",
       "title_len": 55,
@@ -3170,7 +3170,7 @@
     {
       "url": "https://www.iguangyan.com/products/light-source/w1-stabilized-light-source",
       "status": 200,
-      "time_s": 1.443,
+      "time_s": 1.272,
       "bytes": 8759,
       "title": "W1 Stabilized Light Source — Specifications | GUANGYAN",
       "title_len": 54,
@@ -3234,7 +3234,7 @@
     {
       "url": "https://www.iguangyan.com/products/light-source/w2-stabilized-light-source",
       "status": 200,
-      "time_s": 1.398,
+      "time_s": 1.276,
       "bytes": 8082,
       "title": "W2 Stabilized Light Source — Specifications | GUANGYAN",
       "title_len": 54,
@@ -3297,7 +3297,7 @@
     {
       "url": "https://www.iguangyan.com/products/light-source/w2s-stabilized-light-source",
       "status": 200,
-      "time_s": 1.35,
+      "time_s": 1.232,
       "bytes": 8109,
       "title": "W2S Stabilized Light Source — Specifications | GUANGYAN",
       "title_len": 55,
@@ -3360,7 +3360,7 @@
     {
       "url": "https://www.iguangyan.com/products/cleaver/q1-fiber-optic-cleaver",
       "status": 200,
-      "time_s": 1.27,
+      "time_s": 1.305,
       "bytes": 8702,
       "title": "Q1 Fiber Optic Cleaver — Specifications | GUANGYAN",
       "title_len": 50,
@@ -3422,7 +3422,7 @@
     {
       "url": "https://www.iguangyan.com/products/cleaver/q1s-fiber-optic-cleaver",
       "status": 200,
-      "time_s": 1.301,
+      "time_s": 1.266,
       "bytes": 8882,
       "title": "Q1S Fiber Optic Cleaver — Specifications | GUANGYAN",
       "title_len": 51,
@@ -3484,7 +3484,7 @@
     {
       "url": "https://www.iguangyan.com/products/otdr/otdr-ot",
       "status": 200,
-      "time_s": 1.555,
+      "time_s": 1.234,
       "bytes": 8815,
       "title": "OTDR OT — Specifications | GUANGYAN",
       "title_len": 35,
@@ -3544,7 +3544,7 @@
     {
       "url": "https://www.iguangyan.com/products/fiber-identifier/optical-fiber-identifier-s2",
       "status": 200,
-      "time_s": 1.249,
+      "time_s": 1.275,
       "bytes": 8675,
       "title": "Optical Fiber Identifier S2 — Specifications | GUANGYAN",
       "title_len": 55,
@@ -3605,7 +3605,7 @@
     {
       "url": "https://www.iguangyan.com/products/transceiver/fiber-optic-transceiver-sfq",
       "status": 200,
-      "time_s": 1.27,
+      "time_s": 1.232,
       "bytes": 8499,
       "title": "Fiber Optic Transceiver SFQ — Specifications | GUANGYAN",
       "title_len": 55,
@@ -3666,7 +3666,7 @@
     {
       "url": "https://www.iguangyan.com/products/network-tester/x1-network-tester",
       "status": 200,
-      "time_s": 1.298,
+      "time_s": 1.276,
       "bytes": 8568,
       "title": "X1 Network Tester — Specifications | GUANGYAN",
       "title_len": 45,
@@ -3729,7 +3729,7 @@
     {
       "url": "https://www.iguangyan.com/products/network-tester/x2-network-tester",
       "status": 200,
-      "time_s": 1.814,
+      "time_s": 1.333,
       "bytes": 8445,
       "title": "X2 Network Tester — Specifications | GUANGYAN",
       "title_len": 45,
@@ -3792,7 +3792,7 @@
     {
       "url": "https://www.iguangyan.com/products/laser-rangefinder/j1-laser-range-finder",
       "status": 200,
-      "time_s": 1.306,
+      "time_s": 1.333,
       "bytes": 9119,
       "title": "J1 Laser Range Finder — Specifications | GUANGYAN",
       "title_len": 49,
@@ -3857,7 +3857,7 @@
     {
       "url": "https://www.iguangyan.com/products/laser-rangefinder/j12-laser-range-finder",
       "status": 200,
-      "time_s": 1.528,
+      "time_s": 1.276,
       "bytes": 9024,
       "title": "J12 Laser Range Finder — Specifications | GUANGYAN",
       "title_len": 50,
@@ -3922,7 +3922,7 @@
     {
       "url": "https://www.iguangyan.com/products/laser-rangefinder/j1s-laser-range-finder",
       "status": 200,
-      "time_s": 1.293,
+      "time_s": 1.248,
       "bytes": 9086,
       "title": "J1S Laser Range Finder — Specifications | GUANGYAN",
       "title_len": 50,
@@ -3987,7 +3987,7 @@
     {
       "url": "https://www.iguangyan.com/products/laser-rangefinder/j13-laser-range-finder",
       "status": 200,
-      "time_s": 1.529,
+      "time_s": 1.224,
       "bytes": 8288,
       "title": "J13 Laser Range Finder — Specifications | GUANGYAN",
       "title_len": 50,
@@ -4051,7 +4051,7 @@
     {
       "url": "https://www.iguangyan.com/products/rangefinder-telescope/c01-rangefinder-telescope",
       "status": 200,
-      "time_s": 1.513,
+      "time_s": 1.255,
       "bytes": 8877,
       "title": "C01 Rangefinder Telescope — Specifications | GUANGYAN",
       "title_len": 53,
@@ -4114,7 +4114,7 @@
     {
       "url": "https://www.iguangyan.com/products/rangefinder-telescope/c02-rangefinder-telescope",
       "status": 200,
-      "time_s": 1.261,
+      "time_s": 1.262,
       "bytes": 8256,
       "title": "C02 Rangefinder Telescope — Specifications | GUANGYAN",
       "title_len": 53,

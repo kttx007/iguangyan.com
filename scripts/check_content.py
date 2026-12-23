@@ -8,6 +8,7 @@ from __future__ import annotations
 
 import re
 import sys
+from datetime import date
 from pathlib import Path
 from urllib.parse import urlparse
 
@@ -41,6 +42,17 @@ def check_file(path: Path) -> list[str]:
     for k in REQUIRED:
         if not fm.get(k):
             errs.append(f"缺少 frontmatter 字段: {k}")
+    if fm.get("status") not in ("draft", "published"):
+        errs.append(f"status 取值异常: {fm.get('status')!r} (应为 draft 或 published)")
+    try:
+        d = date.fromisoformat(fm.get("date", ""))
+        u = date.fromisoformat(fm.get("updated", ""))
+        if u < d:
+            errs.append(f"updated ({u}) 早于 date ({d})")
+        if d > date.today() or u > date.today():
+            errs.append(f"发布/更新日期为未来日期 (date={d}, updated={u})")
+    except ValueError:
+        errs.append(f"日期格式须为 YYYY-MM-DD: date={fm.get('date')!r}, updated={fm.get('updated')!r}")
     body = text[re.match(r"^---\s*\n.*?\n---\s*\n", text, re.S).end():] if parse_frontmatter(text) else text
     title = fm.get("title", "")
     desc = fm.get("description", "")

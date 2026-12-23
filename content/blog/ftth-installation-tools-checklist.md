@@ -2,14 +2,14 @@
 title: "FTTH Installation Tools Checklist for Field Crews"
 slug: "ftth-installation-tools-checklist"
 description: "A practical FTTH installation tools checklist covering splicers, cleavers, power meters, VFL, PON testers and cabling tools, with selection tips."
-date: "2026-12-22"
-updated: "2026-12-22"
+date: "2026-11-27"
+updated: "2026-11-27"
 author: "GUANGYAN Technical Team"
 cluster: "ftth"
 primary_keyword: "FTTH installation tools checklist"
 secondary_keywords: ["FTTH toolkit", "fiber optic field test kit", "FTTH splicing tools"]
 schema: ["BlogPosting", "BreadcrumbList", "FAQPage"]
-status: "draft"
+status: "published"
 canonical: "https://www.iguangyan.com/blog/ftth-installation-tools-checklist"
 ---
 
@@ -84,6 +84,18 @@ Standardized models across the kit, custom logo / boot screen / housing color op
 4. Pack cleaning supplies and enough splice protection sleeves.
 5. Power-on self-test: splicer arc, OPM zero/light source output, VFL beam, PON meter thresholds.
 6. Record test results per subscriber or span for acceptance and future troubleshooting.
+
+## 7. Keeping the kit field-ready
+
+A complete FTTH tool kit only pays off if every item works when the crew reaches the site. A short end-of-shift routine prevents most of the common surprises: a dead battery, a dull cleaver blade or a dirty connector.
+
+- **Charge and rotation** — charge batteries for the splicer, power meter, VFL and light source after every shift, and rotate spare battery packs so each one is exercised. Keep a charged spare for the splicer in the vehicle.
+- **Cleaning consumables** — restock lint-free wipes, fiber cleaning fluid and one-click cleaners before they run out. A single dirty connector can add measurable loss and send the crew back to the same job.
+- **Cleaver check** — inspect the blade and the off-cut bin at the end of the day. Replace the blade position when cuts start showing a rough end face, and keep the cleaver closed when it is not in use.
+- **Splicer maintenance** — clean the V-grooves and electrodes as the manual directs, and carry spare electrodes and sleeves in the kit rather than in the office.
+- **Inventory check** — confirm the kit list against the vehicle stock weekly: adapters, patch cords, splice sleeves, tape and safety glasses are easy to leave behind on a previous site.
+
+A simple weekly check takes a few minutes and keeps the kit consistent between crews. It also makes it easier to tell when a problem is a tool fault rather than a technique or fiber issue, because the tools are known to be in good condition before the job starts.
 
 ## Frequently asked questions
 

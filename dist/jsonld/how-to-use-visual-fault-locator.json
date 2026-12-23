@@ -1,0 +1,101 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": "https://www.iguangyan.com/blog/how-to-use-visual-fault-locator#article",
+      "headline": "How to Use a Visual Fault Locator (VFL) Step by Step",
+      "description": "Learn how to use a visual fault locator step by step: safety checks, connecting to fiber, pulse vs continuous mode, reading the glow and fixing faults.",
+      "datePublished": "2026-12-12",
+      "dateModified": "2026-12-12",
+      "author": {
+        "@type": "Organization",
+        "name": "GUANGYAN",
+        "url": "https://www.iguangyan.com"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "GUANGYAN",
+        "url": "https://www.iguangyan.com",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://www.iguangyan.com/logo.png"
+        }
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://www.iguangyan.com/blog/how-to-use-visual-fault-locator"
+      },
+      "inLanguage": "en"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.iguangyan.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://www.iguangyan.com/blog"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "How to Use a Visual Fault Locator (VFL) Step by Step",
+          "item": "https://www.iguangyan.com/blog/how-to-use-visual-fault-locator"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.iguangyan.com/blog/how-to-use-visual-fault-locator#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Can I use a visual fault locator on a live fiber?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. A VFL is designed for disconnected, dark fiber. Injecting visible light into a live link can disturb service and is a laser safety risk. Confirm the fiber is idle with an optical fiber identifier, isolate it at both ends, and only then connect the VFL."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How far can a visual fault locator detect a fault?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The visible glow depends on the VFL's output power, fiber type, cable construction and ambient light, so there is no single distance figure. Check the model specification page for the output of your unit. If the fault is beyond the visible range or the cable is opaque, use an OTDR to locate it."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the difference between continuous and pulse mode on a VFL?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Continuous mode emits a steady visible beam and is the fastest setting for short patch cords and cabinet checks. Pulse mode flashes the beam, which makes the glow easier to spot on long routes, in bright daylight or when several fibers sit in the same closure."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why can't my VFL find a break in a buried or armored cable?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Visible light only shows when it can escape through the fiber coating and cable jacket at the fault. In buried, armored or opaque cables the glow may be hidden, so the VFL can miss the break. An OTDR measures backscattered light and can locate the fault regardless of whether light leaks out."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which GUANGYAN VFL models are available?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "GUANGYAN offers eight VFL models: B1, B2, B3, B3A, B3S, B4, B5 and B5S, with red and green laser options across the range. Wavelength, output power, power supply and operating modes vary by model, so check each model's specification page before ordering."
+          }
+        }
+      ]
+    }
+  ]
+}

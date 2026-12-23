@@ -1,0 +1,85 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": "https://www.iguangyan.com/blog/opm-vs-pon-power-meter#article",
+      "headline": "Optical Power Meter vs PON Power Meter",
+      "description": "Compare optical power meters and pass-through PON power meters: wavelengths, live GPON testing and when each instrument fits your FTTH toolkit.",
+      "datePublished": "2026-12-22",
+      "dateModified": "2026-12-22",
+      "author": {
+        "@type": "Organization",
+        "name": "GUANGYAN",
+        "url": "https://www.iguangyan.com"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "GUANGYAN",
+        "url": "https://www.iguangyan.com",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://www.iguangyan.com/logo.png"
+        }
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://www.iguangyan.com/blog/opm-vs-pon-power-meter"
+      },
+      "inLanguage": "en"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.iguangyan.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://www.iguangyan.com/blog"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Optical Power Meter vs PON Power Meter",
+          "item": "https://www.iguangyan.com/blog/opm-vs-pon-power-meter"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.iguangyan.com/blog/opm-vs-pon-power-meter#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Can a regular optical power meter test a live PON line?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A standard OPM measures power at a selected wavelength and normally requires disconnecting the fiber, which interrupts service on a live PON. For live GPON/EPON/XGS-PON testing without dropping subscribers, use a pass-through [PON optical power meter](https://www.iguangyan.com/products/pon-opm) inserted inline."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does a PON power meter replace an OTDR?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. A PON power meter reports downstream and upstream power levels at the point where it is inserted, while an [OTDR](https://www.iguangyan.com/products/otdr) locates events and measures distance along the fiber. They answer different questions and are often used together during troubleshooting."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What wavelength range do GUANGYAN optical power meters cover?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "GUANGYAN's [optical power meter](https://www.iguangyan.com/products/opm) line covers 850–1625 nm with ±5% accuracy across eight models. Check the specific model's specification page for its exact wavelength channels and functions, and use a [stabilized light source](https://www.iguangyan.com/products/light-source) for insertion-loss measurements."
+          }
+        }
+      ]
+    }
+  ]
+}

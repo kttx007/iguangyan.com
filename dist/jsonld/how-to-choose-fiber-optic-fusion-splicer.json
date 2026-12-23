@@ -1,0 +1,85 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": "https://www.iguangyan.com/blog/how-to-choose-fiber-optic-fusion-splicer#article",
+      "headline": "How to Choose a Fiber Optic Fusion Splicer for FTTH",
+      "description": "Choose a fiber optic fusion splicer by alignment, splice time and integrated tools. Compare GUANGYAN core-alignment models and request a quote.",
+      "datePublished": "2026-12-22",
+      "dateModified": "2026-12-22",
+      "author": {
+        "@type": "Organization",
+        "name": "GUANGYAN",
+        "url": "https://www.iguangyan.com"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "GUANGYAN",
+        "url": "https://www.iguangyan.com",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://www.iguangyan.com/logo.png"
+        }
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://www.iguangyan.com/blog/how-to-choose-fiber-optic-fusion-splicer"
+      },
+      "inLanguage": "en"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.iguangyan.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://www.iguangyan.com/blog"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "How to Choose a Fiber Optic Fusion Splicer for FTTH",
+          "item": "https://www.iguangyan.com/blog/how-to-choose-fiber-optic-fusion-splicer"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.iguangyan.com/blog/how-to-choose-fiber-optic-fusion-splicer#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What alignment type should I choose for FTTH splicing?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Six-motor core alignment is recommended for FTTH and backbone work because it aligns the fiber cores directly before fusion, producing more consistent low-loss joints than cladding alignment. GUANGYAN core-alignment models splice in 6–8 seconds and include an integrated optical power meter and visual fault locator."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can a fusion splicer replace an optical power meter or OTDR?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A splicer with an integrated OPM and VFL can handle basic power verification and visual fault detection, but it does not replace an OTDR for measuring distance to a fault or characterizing an entire fiber link. Use an OTDR for troubleshooting and link acceptance, and a stabilized light source with an OPM for insertion-loss testing."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What MOQ and customization does GUANGYAN offer for fusion splicers?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Retail orders start at 1 piece, and OEM customization starts at 10 pieces. OEM options include custom logo, boot screen and housing color. GUANGYAN is factory-direct from Shenzhen Kaiteng Communication Co., Ltd., manufacturing fiber optic equipment since 2013, with 3 years warranty and remote technical support."
+          }
+        }
+      ]
+    }
+  ]
+}

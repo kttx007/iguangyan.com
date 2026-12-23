@@ -1,0 +1,101 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": "https://www.iguangyan.com/blog/how-to-read-otdr-trace#article",
+      "headline": "How to Read an OTDR Trace: Events, Loss & Reflections",
+      "description": "Learn how to read an OTDR trace: event maps, reflective vs non-reflective events, loss, reflectance, dead zones, ghosts and gainers explained.",
+      "datePublished": "2026-12-09",
+      "dateModified": "2026-12-09",
+      "author": {
+        "@type": "Organization",
+        "name": "GUANGYAN",
+        "url": "https://www.iguangyan.com"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "GUANGYAN",
+        "url": "https://www.iguangyan.com",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://www.iguangyan.com/logo.png"
+        }
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://www.iguangyan.com/blog/how-to-read-otdr-trace"
+      },
+      "inLanguage": "en"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.iguangyan.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://www.iguangyan.com/blog"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "How to Read an OTDR Trace: Events, Loss & Reflections",
+          "item": "https://www.iguangyan.com/blog/how-to-read-otdr-trace"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.iguangyan.com/blog/how-to-read-otdr-trace#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What does a spike on an OTDR trace mean?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A spike is a reflective event, caused by a sudden change in refractive index such as a connector, mechanical splice, bulkhead adapter or air gap. The event table reports its loss and reflectance. A spike that is stronger than the other connectors on the link often points to a dirty, loose or damaged connector."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the difference between a reflective and a non-reflective event?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A reflective event shows a spike because light reflects at an air/glass interface, typical of connectors and mechanical splices. A non-reflective event shows a step down with no spike, typical of a fusion splice or a tight bend. The event table lists the loss for both; the shape tells you what to investigate."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why does my OTDR trace show a ghost?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A ghost is a reflection artifact, usually a spike at a multiple of the distance between two strongly reflective points. It comes from light bouncing back and forth between them. A ghost normally has no real loss step and no matching event in the splice record. Clean the connectors or change the pulse width and test again."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is an OTDR dead zone and why use a launch cable?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A dead zone is the distance after a strong reflection where the receiver is still recovering and cannot detect or measure the next event. A launch cable places the first connector of the link beyond the instrument's own dead zone, and a receive cable does the same at the far end, so both end connectors can be measured."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is a gainer on an OTDR trace?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A gainer is an apparent loss reduction, or upward step, at a splice between fibers with different backscatter characteristics. It is an artifact of the measurement, not a real gain. Test the link from both directions and average the two results to get the true splice loss."
+          }
+        }
+      ]
+    }
+  ]
+}

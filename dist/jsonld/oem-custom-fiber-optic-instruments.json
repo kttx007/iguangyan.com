@@ -1,0 +1,93 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": "https://www.iguangyan.com/blog/oem-custom-fiber-optic-instruments#article",
+      "headline": "OEM Fiber Optic Instruments: Process, MOQ and Options",
+      "description": "OEM fiber optic instruments from GUANGYAN start at 10 units with custom logo, boot screen and housing color. See the process, MOQ, options and payments.",
+      "datePublished": "2026-12-18",
+      "dateModified": "2026-12-18",
+      "author": {
+        "@type": "Organization",
+        "name": "GUANGYAN",
+        "url": "https://www.iguangyan.com"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "GUANGYAN",
+        "url": "https://www.iguangyan.com",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://www.iguangyan.com/logo.png"
+        }
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://www.iguangyan.com/blog/oem-custom-fiber-optic-instruments"
+      },
+      "inLanguage": "en"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.iguangyan.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://www.iguangyan.com/blog"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "OEM Fiber Optic Instruments: Process, MOQ and Options",
+          "item": "https://www.iguangyan.com/blog/oem-custom-fiber-optic-instruments"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.iguangyan.com/blog/oem-custom-fiber-optic-instruments#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is the MOQ for OEM fiber optic instruments from GUANGYAN?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "OEM orders start at 10 pieces. Retail orders without OEM customization start at 1 piece. OEM customization includes custom logo, boot screen and housing color. Confirm the options that apply to your chosen model in the written quotation."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What can be customized on an OEM order?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "GUANGYAN lists three OEM options: custom logo, custom boot screen and custom housing color. Which options apply depends on the specific model, so confirm them during the quotation process before finalizing artwork."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What payment methods and warranty does GUANGYAN offer?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Payment is accepted by T/T, Alibaba Trade Assurance and PayPal. Products carry a 3 years warranty with remote technical support, and GUANGYAN states a response time within 24 hours. Confirm the exact terms for your order in the written quotation."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long does an OEM order take?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Lead times are confirmed per order in the quotation, as no fixed lead time is published on the site. Send your model, quantity and customization requirements to GUANGYAN and the sales team will include the confirmed lead time and delivery terms in the quotation."
+          }
+        }
+      ]
+    }
+  ]
+}

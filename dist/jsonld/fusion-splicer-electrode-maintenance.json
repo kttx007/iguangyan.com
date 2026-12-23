@@ -1,0 +1,93 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": "https://www.iguangyan.com/blog/fusion-splicer-electrode-maintenance#article",
+      "headline": "Fusion Splicer Electrode Maintenance and Replacement",
+      "description": "Keep splice quality stable with an electrode maintenance routine: cleaning, arc calibration, replacement signs, and a step-by-step electrode change.",
+      "datePublished": "2026-12-03",
+      "dateModified": "2026-12-03",
+      "author": {
+        "@type": "Organization",
+        "name": "GUANGYAN",
+        "url": "https://www.iguangyan.com"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "GUANGYAN",
+        "url": "https://www.iguangyan.com",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://www.iguangyan.com/logo.png"
+        }
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://www.iguangyan.com/blog/fusion-splicer-electrode-maintenance"
+      },
+      "inLanguage": "en"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.iguangyan.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://www.iguangyan.com/blog"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Fusion Splicer Electrode Maintenance and Replacement",
+          "item": "https://www.iguangyan.com/blog/fusion-splicer-electrode-maintenance"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.iguangyan.com/blog/fusion-splicer-electrode-maintenance#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How often should fusion splicer electrodes be replaced?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Electrode life is measured in arc count and varies with arc power, fiber type and environment. Follow the replacement interval in your model's manual and replace the pair when you see bubbles, soot, pitting or repeated arc calibration failures, whichever comes first."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I clean fusion splicer electrodes instead of replacing them?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, light soot can be wiped off with a lint-free swab and optical-grade isopropyl alcohol. Cleaning will not fix pitted, bent or heavily oxidized tips; in that case replace the electrode pair and run arc calibration."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why do I get bubbles at the splice point after changing electrodes?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Bubbles usually mean the arc energy is wrong for the current conditions or the tips are not seated correctly. Run arc calibration, check that the electrodes are fitted in the right orientation and fully tightened, and confirm the battery is charged."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does altitude affect fusion splicer electrodes?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Arc behavior changes with air density, so altitude, temperature and humidity affect the discharge. Run arc calibration after moving to a different altitude or when the environment changes significantly."
+          }
+        }
+      ]
+    }
+  ]
+}

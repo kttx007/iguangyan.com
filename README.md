@@ -111,6 +111,13 @@ INDEXNOW_KEY=<key> python3 scripts/indexnow.py
 
 # 5. 周报骨架
 python3 scripts/weekly_report.py
+
+# 6. 生成并校验上线资产包（dist/）
+python3 scripts/build_assets.py && python3 scripts/verify_dist.py
+python3 scripts/verify_dist.py --live   # 部署后探测 /blog /llms-full.txt /feed.xml
+
+# 7. 测试
+python3 -m unittest discover tests
 ```
 
 > 依赖：Python 3.10+、curl；不需要安装第三方包。
