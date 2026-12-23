@@ -1,0 +1,386 @@
+{
+  "/": {
+    "url": "https://www.iguangyan.com/",
+    "title": "GUANGYAN | Fiber Optic Fusion Splicer & OTDR Manufacturer",
+    "description": "Factory-direct fiber optic fusion splicers, OTDR, power meters and VFL from Shenzhen since 2013. ISO9001/CE/FCC, low-MOQ OEM, worldwide export.",
+    "type": "home"
+  },
+  "/products": {
+    "url": "https://www.iguangyan.com/products",
+    "title": "Fiber Optic Test & Splicing Equipment — 45 Models | GUANGYAN",
+    "description": "45 GUANGYAN models: fusion splicers, OTDR, optical power meters, VFL, multimeters, PON meters, light sources, cleavers and laser rangefinders.",
+    "type": "static"
+  },
+  "/solutions": {
+    "url": "https://www.iguangyan.com/solutions",
+    "title": "FTTH, Backbone Splicing & Field Testing Solutions | GUANGYAN",
+    "description": "GUANGYAN fiber optic solutions for FTTH access, backbone splicing, field testing and OEM / private-label projects, with matched product picks.",
+    "type": "static"
+  },
+  "/faq": {
+    "url": "https://www.iguangyan.com/faq",
+    "title": "FAQ — MOQ, OEM, Certifications, Warranty | GUANGYAN",
+    "description": "Answers on GUANGYAN MOQ, OEM customization, certifications, payment, warranty, shipping and samples. Straight answers from the Shenzhen factory.",
+    "type": "static"
+  },
+  "/about": {
+    "url": "https://www.iguangyan.com/about",
+    "title": "About GUANGYAN — Shenzhen Fiber Optic Manufacturer",
+    "description": "Shenzhen Kaiteng Communication Co., Ltd. (GUANGYAN) has made fiber optic equipment since 2013: 2,600 m² factory, 3 lines, ISO9001/CE/FCC.",
+    "type": "static"
+  },
+  "/contact": {
+    "url": "https://www.iguangyan.com/contact",
+    "title": "Contact GUANGYAN — Request a Quote | GUANGYAN",
+    "description": "Contact Shenzhen Kaiteng Communication (GUANGYAN) for quotes, OEM projects and support. Reply within 24 hours. Email or WhatsApp +86-18922841050.",
+    "type": "static"
+  },
+  "/products/fusion-splicer": {
+    "url": "https://www.iguangyan.com/products/fusion-splicer",
+    "title": "Fiber Optic Fusion Splicers — 5 Models | GUANGYAN",
+    "description": "Six-motor core-alignment fusion splicers for FTTH & backbone, 6–8s splicing, integrated OPM+VFL. Factory-direct since 2013, low-MOQ OEM.",
+    "type": "category"
+  },
+  "/products/vfl": {
+    "url": "https://www.iguangyan.com/products/vfl",
+    "title": "Visual Fault Locators (VFL) — 8 Models | GUANGYAN",
+    "description": "Strong red/green laser fault locators for fast fiber break & bend detection. Factory-direct since 2013, low-MOQ OEM.",
+    "type": "category"
+  },
+  "/products/opm": {
+    "url": "https://www.iguangyan.com/products/opm",
+    "title": "Optical Power Meters — 8 Models | GUANGYAN",
+    "description": "850–1625nm optical power meters, ±5% accuracy, from pocket to lab-grade. Factory-direct since 2013, low-MOQ OEM.",
+    "type": "category"
+  },
+  "/products/multimeter": {
+    "url": "https://www.iguangyan.com/products/multimeter",
+    "title": "All-in-One Fiber Multimeters — 5 Models | GUANGYAN",
+    "description": "OPM + VFL + network test + more in one handheld, fewer tools per technician. Factory-direct since 2013, low-MOQ OEM.",
+    "type": "category"
+  },
+  "/products/pon-opm": {
+    "url": "https://www.iguangyan.com/products/pon-opm",
+    "title": "PON Optical Power Meters — 2 Models | GUANGYAN",
+    "description": "Pass-through PON power meters for GPON/EPON/XGS-PON live-network maintenance. Factory-direct since 2013, low-MOQ OEM.",
+    "type": "category"
+  },
+  "/products/light-source": {
+    "url": "https://www.iguangyan.com/products/light-source",
+    "title": "Stabilized Light Sources — 4 Models | GUANGYAN",
+    "description": "1310/1550nm stabilized sources for insertion-loss testing with an OPM. Factory-direct since 2013, low-MOQ OEM.",
+    "type": "category"
+  },
+  "/products/cleaver": {
+    "url": "https://www.iguangyan.com/products/cleaver",
+    "title": "Fiber Optic Cleavers — 2 Models | GUANGYAN",
+    "description": "Tungsten-steel high-precision cleavers, ≤0.5° cutting angle. Factory-direct since 2013, low-MOQ OEM.",
+    "type": "category"
+  },
+  "/products/otdr": {
+    "url": "https://www.iguangyan.com/products/otdr",
+    "title": "OTDR — 1 Model | GUANGYAN",
+    "description": "Optical time-domain reflectometer for fiber length, faults & event location. Factory-direct since 2013, low-MOQ OEM.",
+    "type": "category"
+  },
+  "/products/fiber-identifier": {
+    "url": "https://www.iguangyan.com/products/fiber-identifier",
+    "title": "Optical Fiber Identifiers — 1 Model | GUANGYAN",
+    "description": "Live-fiber identification with direction & frequency detection. Factory-direct since 2013, low-MOQ OEM.",
+    "type": "category"
+  },
+  "/products/transceiver": {
+    "url": "https://www.iguangyan.com/products/transceiver",
+    "title": "Fiber Optic Transceivers — 1 Model | GUANGYAN",
+    "description": "Media converters bridging RJ45 copper and SC fiber, up to 1000Mbps. Factory-direct since 2013, low-MOQ OEM.",
+    "type": "category"
+  },
+  "/products/network-tester": {
+    "url": "https://www.iguangyan.com/products/network-tester",
+    "title": "Network Testers — 2 Models | GUANGYAN",
+    "description": "Cable tracing, wire-map & PoE live testing tools. Factory-direct since 2013, low-MOQ OEM.",
+    "type": "category"
+  },
+  "/products/laser-rangefinder": {
+    "url": "https://www.iguangyan.com/products/laser-rangefinder",
+    "title": "Laser Range Finders — 4 Models | GUANGYAN",
+    "description": "Handheld ±2mm laser distance meters for measurement & construction. Factory-direct since 2013, low-MOQ OEM.",
+    "type": "category"
+  },
+  "/products/rangefinder-telescope": {
+    "url": "https://www.iguangyan.com/products/rangefinder-telescope",
+    "title": "Rangefinder Telescopes — 2 Models | GUANGYAN",
+    "description": "6X HD rangefinder monoculars, IP65, up to 2000m. Factory-direct since 2013, low-MOQ OEM.",
+    "type": "category"
+  },
+  "/products/fusion-splicer/k5-fiber-optic-fusion-splicer": {
+    "url": "https://www.iguangyan.com/products/fusion-splicer/k5-fiber-optic-fusion-splicer",
+    "title": "K5 Fiber Optic Fusion Splicer — Specifications | GUANGYAN",
+    "description": "K5 Fiber Optic Fusion Splicer by GUANGYAN: Alignment method: fiber core and cladding; Focusing method: Six motor autofocus.",
+    "type": "product"
+  },
+  "/products/fusion-splicer/m5-fiber-optic-fusion-splicer": {
+    "url": "https://www.iguangyan.com/products/fusion-splicer/m5-fiber-optic-fusion-splicer",
+    "title": "M5 Fiber Optic Fusion Splicer — Specifications | GUANGYAN",
+    "description": "M5 Fiber Optic Fusion Splicer by GUANGYAN: Alignment method: fiber core and cladding; Focusing method: Six motor autofocus.",
+    "type": "product"
+  },
+  "/products/fusion-splicer/k3s-fiber-optic-fusion-splicer": {
+    "url": "https://www.iguangyan.com/products/fusion-splicer/k3s-fiber-optic-fusion-splicer",
+    "title": "K3S Fiber Optic Fusion Splicer — Specifications | GUANGYAN",
+    "description": "K3S Fiber Optic Fusion Splicer by GUANGYAN: Alignment method: fiber core and cladding; Focusing method: Six motor autofocus.",
+    "type": "product"
+  },
+  "/products/fusion-splicer/k6-k6a-fiber-optic-fusion-splicer": {
+    "url": "https://www.iguangyan.com/products/fusion-splicer/k6-k6a-fiber-optic-fusion-splicer",
+    "title": "K6/K6A Fiber Optic Fusion Splicer — Specs | GUANGYAN",
+    "description": "K6/K6A Fiber Optic Fusion Splicer by GUANGYAN: Alignment method: fiber core and cladding; Focusing method: Six motor autofocus.",
+    "type": "product"
+  },
+  "/products/fusion-splicer/m6-m6a-fiber-optic-fusion-splicer": {
+    "url": "https://www.iguangyan.com/products/fusion-splicer/m6-m6a-fiber-optic-fusion-splicer",
+    "title": "M6/M6A Fiber Optic Fusion Splicer — Specs | GUANGYAN",
+    "description": "M6/M6A Fiber Optic Fusion Splicer by GUANGYAN: Alignment method: fiber core and cladding; Focusing method: Six motor autofocus.",
+    "type": "product"
+  },
+  "/products/vfl/b1-visual-fault-locator": {
+    "url": "https://www.iguangyan.com/products/vfl/b1-visual-fault-locator",
+    "title": "B1 Visual Fault Locator — Specifications | GUANGYAN",
+    "description": "B1 Visual Fault Locator by GUANGYAN: Output wavelength: 650nm; VFL: 5/15/20/30/40/50mW optional; Power supply mode: AA*2.",
+    "type": "product"
+  },
+  "/products/vfl/b2-visual-fault-locator": {
+    "url": "https://www.iguangyan.com/products/vfl/b2-visual-fault-locator",
+    "title": "B2 Visual Fault Locator — Specifications | GUANGYAN",
+    "description": "B2 Visual Fault Locator by GUANGYAN: Output wavelength: 650nm; VFL: 5/15/20/30/40/50mW optional; Power supply mode: AA*2.",
+    "type": "product"
+  },
+  "/products/vfl/b3-visual-fault-locator": {
+    "url": "https://www.iguangyan.com/products/vfl/b3-visual-fault-locator",
+    "title": "B3 Visual Fault Locator — Specifications | GUANGYAN",
+    "description": "B3 Visual Fault Locator by GUANGYAN: Output wavelength: 650nm(red laser), 510nm(green laser); VFL: 5/15/20/30/40/50mW optional.",
+    "type": "product"
+  },
+  "/products/vfl/b3a-visual-fault-locator": {
+    "url": "https://www.iguangyan.com/products/vfl/b3a-visual-fault-locator",
+    "title": "B3A Visual Fault Locator — Specifications | GUANGYAN",
+    "description": "B3A Visual Fault Locator by GUANGYAN: Output wavelength: 650nm; VFL: 5/15/20/30/40/50mW optional; Power supply mode: AAA*2, LIB(600/900mAh).",
+    "type": "product"
+  },
+  "/products/vfl/b3s-visual-fault-locator": {
+    "url": "https://www.iguangyan.com/products/vfl/b3s-visual-fault-locator",
+    "title": "B3S Visual Fault Locator — Specifications | GUANGYAN",
+    "description": "B3S Visual Fault Locator by GUANGYAN: Output wavelength: 650nm; VFL: 5/15/20/30mW optional; Power supply mode: AAA*2, LIB(600/900mAh).",
+    "type": "product"
+  },
+  "/products/vfl/b4-visual-fault-locator": {
+    "url": "https://www.iguangyan.com/products/vfl/b4-visual-fault-locator",
+    "title": "B4 Visual Fault Locator — Specifications | GUANGYAN",
+    "description": "B4 Visual Fault Locator by GUANGYAN: Output wavelength: 650nm; VFL: 5/15/20/30mW optional; Power supply mode: LIB(600/900mAh).",
+    "type": "product"
+  },
+  "/products/vfl/b5-visual-fault-locator": {
+    "url": "https://www.iguangyan.com/products/vfl/b5-visual-fault-locator",
+    "title": "B5 Visual Fault Locator — Specifications | GUANGYAN",
+    "description": "B5 Visual Fault Locator by GUANGYAN: Output wavelength: 650nm(red laser), 510nm(green laser); VFL: 5/15/20/30/40/50mW optional.",
+    "type": "product"
+  },
+  "/products/vfl/b5s-visual-fault-locator": {
+    "url": "https://www.iguangyan.com/products/vfl/b5s-visual-fault-locator",
+    "title": "B5S Visual Fault Locator — Specifications | GUANGYAN",
+    "description": "B5S Visual Fault Locator by GUANGYAN: Output wavelength: 650nm; VFL: 5/15/20/30mW optional; Power supply mode: LIB (1800mAh).",
+    "type": "product"
+  },
+  "/products/opm/g1-optical-power-meter": {
+    "url": "https://www.iguangyan.com/products/opm/g1-optical-power-meter",
+    "title": "G1 Optical Power Meter — Specifications | GUANGYAN",
+    "description": "G1 Optical Power Meter by GUANGYAN: Standard wavelength: 850~1625nm; Measurement range: -70~+6 / -70~+10 / -50~+26 (dBm).",
+    "type": "product"
+  },
+  "/products/opm/g2-optical-power-meter": {
+    "url": "https://www.iguangyan.com/products/opm/g2-optical-power-meter",
+    "title": "G2 Optical Power Meter — Specifications | GUANGYAN",
+    "description": "G2 Optical Power Meter by GUANGYAN: Standard wavelength: 850~1625nm; Measurement range: -70~+6 / -70~+10 / -50~+26 (dBm).",
+    "type": "product"
+  },
+  "/products/opm/g5-optical-power-meter": {
+    "url": "https://www.iguangyan.com/products/opm/g5-optical-power-meter",
+    "title": "G5 Optical Power Meter — Specifications | GUANGYAN",
+    "description": "G5 Optical Power Meter by GUANGYAN: Standard wavelength: 850~1625nm; Measurement range: -70~+6 / -70~+10 / -50~+26 (dBm).",
+    "type": "product"
+  },
+  "/products/opm/g7-optical-power-meter": {
+    "url": "https://www.iguangyan.com/products/opm/g7-optical-power-meter",
+    "title": "G7 Optical Power Meter — Specifications | GUANGYAN",
+    "description": "G7 Optical Power Meter by GUANGYAN: Standard wavelength: 850~1625nm; Measurement range: -70~+6 / -70~+10 / -50~+26 (dBm).",
+    "type": "product"
+  },
+  "/products/opm/g9-optical-power-meter": {
+    "url": "https://www.iguangyan.com/products/opm/g9-optical-power-meter",
+    "title": "G9 Optical Power Meter — Specifications | GUANGYAN",
+    "description": "G9 Optical Power Meter by GUANGYAN: Standard wavelength: 850~1625nm; Measurement range: -70~+6 / -70~+10 / -50~+26 (dBm).",
+    "type": "product"
+  },
+  "/products/opm/g10-optical-power-meter": {
+    "url": "https://www.iguangyan.com/products/opm/g10-optical-power-meter",
+    "title": "G10 Optical Power Meter — Specifications | GUANGYAN",
+    "description": "G10 Optical Power Meter by GUANGYAN: Standard wavelength: 850~1625nm; Measurement range: -70~+6 / -70~+10 / -50~+26 (dBm).",
+    "type": "product"
+  },
+  "/products/opm/g11-optical-power-meter": {
+    "url": "https://www.iguangyan.com/products/opm/g11-optical-power-meter",
+    "title": "G11 Optical Power Meter — Specifications | GUANGYAN",
+    "description": "G11 Optical Power Meter by GUANGYAN: Standard wavelength: 850~1625nm; Measurement range: -70~+6 / -70~+10 / -50~+26 (dBm).",
+    "type": "product"
+  },
+  "/products/opm/g12-optical-power-meter": {
+    "url": "https://www.iguangyan.com/products/opm/g12-optical-power-meter",
+    "title": "G12 Optical Power Meter — Specifications | GUANGYAN",
+    "description": "G12 Optical Power Meter by GUANGYAN: Standard wavelength: 850~1625nm; Measurement range: -70~+6 / -70~+10 / -50~+26 (dBm).",
+    "type": "product"
+  },
+  "/products/multimeter/y1-all-in-one-fiber-multimeter": {
+    "url": "https://www.iguangyan.com/products/multimeter/y1-all-in-one-fiber-multimeter",
+    "title": "Y1 All-in-One Fiber Multimeter — Specifications | GUANGYAN",
+    "description": "Y1 All-in-One Fiber Multimeter by GUANGYAN: Standard wavelength: 850~1625nm; VFL: 5/15mW optional. Factory-direct since 2013, low-MOQ OEM.",
+    "type": "product"
+  },
+  "/products/multimeter/y3-all-in-one-fiber-multimeter": {
+    "url": "https://www.iguangyan.com/products/multimeter/y3-all-in-one-fiber-multimeter",
+    "title": "Y3 All-in-One Fiber Multimeter — Specifications | GUANGYAN",
+    "description": "Y3 All-in-One Fiber Multimeter by GUANGYAN: Standard wavelength: 850~1625nm; VFL: 5/15/20/30mW optional. Factory-direct since 2013, low-MOQ OEM.",
+    "type": "product"
+  },
+  "/products/multimeter/y8-all-in-one-fiber-multimeter": {
+    "url": "https://www.iguangyan.com/products/multimeter/y8-all-in-one-fiber-multimeter",
+    "title": "Y8 All-in-One Fiber Multimeter — Specifications | GUANGYAN",
+    "description": "Y8 All-in-One Fiber Multimeter by GUANGYAN: Standard wavelength: 850~1625nm; VFL: 5/15/20/30mW optional. Factory-direct since 2013, low-MOQ OEM.",
+    "type": "product"
+  },
+  "/products/multimeter/y9-all-in-one-fiber-multimeter": {
+    "url": "https://www.iguangyan.com/products/multimeter/y9-all-in-one-fiber-multimeter",
+    "title": "Y9 All-in-One Fiber Multimeter — Specifications | GUANGYAN",
+    "description": "Y9 All-in-One Fiber Multimeter by GUANGYAN: Standard wavelength: 850~1625nm; VFL: 5/15/20/30mW optional. Factory-direct since 2013, low-MOQ OEM.",
+    "type": "product"
+  },
+  "/products/multimeter/y12-all-in-one-fiber-multimeter": {
+    "url": "https://www.iguangyan.com/products/multimeter/y12-all-in-one-fiber-multimeter",
+    "title": "Y12 All-in-One Fiber Multimeter — Specifications | GUANGYAN",
+    "description": "Y12 All-in-One Fiber Multimeter by GUANGYAN: Standard wavelength: 850~1625nm; VFL: 5/15mW optional. Factory-direct since 2013, low-MOQ OEM.",
+    "type": "product"
+  },
+  "/products/pon-opm/p1-pon-optical-power-meter": {
+    "url": "https://www.iguangyan.com/products/pon-opm/p1-pon-optical-power-meter",
+    "title": "P1 PON Optical Power Meter — Specifications | GUANGYAN",
+    "description": "P1 PON Optical Power Meter by GUANGYAN: Standard wavelength: 1310/1490/1550nm; Data storage: 10; Measurement accuracy: ≤0.5dB.",
+    "type": "product"
+  },
+  "/products/pon-opm/p2-pon-optical-power-meter": {
+    "url": "https://www.iguangyan.com/products/pon-opm/p2-pon-optical-power-meter",
+    "title": "P2 PON Optical Power Meter — Specifications | GUANGYAN",
+    "description": "P2 PON Optical Power Meter by GUANGYAN: Standard wavelength: 1270~1625nm; Power supply mode: LIB (1100mAh); Measurement range: -70~+10 (dBm).",
+    "type": "product"
+  },
+  "/products/light-source/w1s-stabilized-light-source": {
+    "url": "https://www.iguangyan.com/products/light-source/w1s-stabilized-light-source",
+    "title": "W1S Stabilized Light Source — Specifications | GUANGYAN",
+    "description": "W1S Stabilized Light Source by GUANGYAN: Standard wavelength: 1310/1550nm; Power supply mode: AA*3, LIB(1500mAh); Fiber optic category: SM/MM.",
+    "type": "product"
+  },
+  "/products/light-source/w1-stabilized-light-source": {
+    "url": "https://www.iguangyan.com/products/light-source/w1-stabilized-light-source",
+    "title": "W1 Stabilized Light Source — Specifications | GUANGYAN",
+    "description": "W1 Stabilized Light Source by GUANGYAN: Standard wavelength: 1310/1550nm; Power supply mode: AA*3; Fiber optic category: SM/MM.",
+    "type": "product"
+  },
+  "/products/light-source/w2-stabilized-light-source": {
+    "url": "https://www.iguangyan.com/products/light-source/w2-stabilized-light-source",
+    "title": "W2 Stabilized Light Source — Specifications | GUANGYAN",
+    "description": "W2 Stabilized Light Source by GUANGYAN: Standard wavelength: 1310/1550nm; Power supply mode: LIB (1500mAh); Fiber optic category: SM/MM.",
+    "type": "product"
+  },
+  "/products/light-source/w2s-stabilized-light-source": {
+    "url": "https://www.iguangyan.com/products/light-source/w2s-stabilized-light-source",
+    "title": "W2S Stabilized Light Source — Specifications | GUANGYAN",
+    "description": "W2S Stabilized Light Source by GUANGYAN: Standard wavelength: 1310/1550nm; Power supply mode: LIB(1500mAh); Fiber optic category: SM/MM.",
+    "type": "product"
+  },
+  "/products/cleaver/q1-fiber-optic-cleaver": {
+    "url": "https://www.iguangyan.com/products/cleaver/q1-fiber-optic-cleaver",
+    "title": "Q1 Fiber Optic Cleaver — Specifications | GUANGYAN",
+    "description": "Q1 Fiber Optic Cleaver by GUANGYAN: Applicable fiber: single core quartz fiber; Product size: 63 * 56 * 56mm; Cutting angle: ≤ 0.5 °.",
+    "type": "product"
+  },
+  "/products/cleaver/q1s-fiber-optic-cleaver": {
+    "url": "https://www.iguangyan.com/products/cleaver/q1s-fiber-optic-cleaver",
+    "title": "Q1S Fiber Optic Cleaver — Specifications | GUANGYAN",
+    "description": "Q1S Fiber Optic Cleaver by GUANGYAN: Applicable fiber: single core quartz fiber; Product size: 93 * 83 * 71mm; Cutting angle: ≤ 0.5 °.",
+    "type": "product"
+  },
+  "/products/otdr/otdr-ot": {
+    "url": "https://www.iguangyan.com/products/otdr/otdr-ot",
+    "title": "OTDR OT — Specifications | GUANGYAN",
+    "description": "OTDR OT by GUANGYAN: Working wavelength: 1550nm; Power supply mode: AA*3; Fiber type: 9/125um single-mode fiber; Product size: 190 * 100 * 49mm.",
+    "type": "product"
+  },
+  "/products/fiber-identifier/optical-fiber-identifier-s2": {
+    "url": "https://www.iguangyan.com/products/fiber-identifier/optical-fiber-identifier-s2",
+    "title": "Optical Fiber Identifier S2 — Specifications | GUANGYAN",
+    "description": "Optical Fiber Identifier S2 by GUANGYAN: Measurement range: 850~1700nm; Power supply mode: LIB (800mAh); Frequency recognition: 270Hz, 1KHz, 2KHz.",
+    "type": "product"
+  },
+  "/products/transceiver/fiber-optic-transceiver-sfq": {
+    "url": "https://www.iguangyan.com/products/transceiver/fiber-optic-transceiver-sfq",
+    "title": "Fiber Optic Transceiver SFQ — Specifications | GUANGYAN",
+    "description": "Fiber Optic Transceiver SFQ by GUANGYAN: Interface: Twisted pair cable: RJ45; Fiber optic: SC; Product size: 95 * 73 * 25mm; LED: PWR,SC,LAN.",
+    "type": "product"
+  },
+  "/products/network-tester/x1-network-tester": {
+    "url": "https://www.iguangyan.com/products/network-tester/x1-network-tester",
+    "title": "X1 Network Tester — Specifications | GUANGYAN",
+    "description": "X1 Network Tester by GUANGYAN: Static current: transmitter ≤ 15 μA, receiver ≤ 25 μA; Working current: transmitter ≤25mA, receiver ≤50mA.",
+    "type": "product"
+  },
+  "/products/network-tester/x2-network-tester": {
+    "url": "https://www.iguangyan.com/products/network-tester/x2-network-tester",
+    "title": "X2 Network Tester — Specifications | GUANGYAN",
+    "description": "X2 Network Tester by GUANGYAN: Static current: ≤ 10uA; Product size: 94 * 88 * 30mm; Working current: ≤ 5mA; Product weight: 125g.",
+    "type": "product"
+  },
+  "/products/laser-rangefinder/j1-laser-range-finder": {
+    "url": "https://www.iguangyan.com/products/laser-rangefinder/j1-laser-range-finder",
+    "title": "J1 Laser Range Finder — Specifications | GUANGYAN",
+    "description": "J1 Laser Range Finder by GUANGYAN: Unit: m/in/ft; Dustproof and waterproof: IP54; Measurement accuracy: ±2mm; Power supply mode: LIB(300mAh).",
+    "type": "product"
+  },
+  "/products/laser-rangefinder/j12-laser-range-finder": {
+    "url": "https://www.iguangyan.com/products/laser-rangefinder/j12-laser-range-finder",
+    "title": "J12 Laser Range Finder — Specifications | GUANGYAN",
+    "description": "J12 Laser Range Finder by GUANGYAN: Unit: m/in/ft; Dustproof and waterproof: IP54; Measurement accuracy: +/-2mm; Power supply mode: LIB (150mAh).",
+    "type": "product"
+  },
+  "/products/laser-rangefinder/j1s-laser-range-finder": {
+    "url": "https://www.iguangyan.com/products/laser-rangefinder/j1s-laser-range-finder",
+    "title": "J1S Laser Range Finder — Specifications | GUANGYAN",
+    "description": "J1S Laser Range Finder by GUANGYAN: Unit: m/in/ft; Dustproof and waterproof: IP54; Measurement accuracy: ±2mm; Power supply mode: LIB (150mAh).",
+    "type": "product"
+  },
+  "/products/laser-rangefinder/j13-laser-range-finder": {
+    "url": "https://www.iguangyan.com/products/laser-rangefinder/j13-laser-range-finder",
+    "title": "J13 Laser Range Finder — Specifications | GUANGYAN",
+    "description": "J13 Laser Range Finder by GUANGYAN: Unit: m/in/ft; Dustproof and waterproof: IP54; Measurement accuracy: ±2mm. Factory-direct since 2013, low-MOQ OEM.",
+    "type": "product"
+  },
+  "/products/rangefinder-telescope/c01-rangefinder-telescope": {
+    "url": "https://www.iguangyan.com/products/rangefinder-telescope/c01-rangefinder-telescope",
+    "title": "C01 Rangefinder Telescope — Specifications | GUANGYAN",
+    "description": "C01 Rangefinder Telescope by GUANGYAN: Protection Grade: IP65; Laser wavelength: 905nm; Laser Class: Class 1; Unit of measurement: M(m), Y(yard).",
+    "type": "product"
+  },
+  "/products/rangefinder-telescope/c02-rangefinder-telescope": {
+    "url": "https://www.iguangyan.com/products/rangefinder-telescope/c02-rangefinder-telescope",
+    "title": "C02 Rangefinder Telescope — Specifications | GUANGYAN",
+    "description": "C02 Rangefinder Telescope by GUANGYAN: Protection Grade: IP65; Laser wavelength: 905nm; Laser Class: Class 1; Unit of measurement: M(m), Y(yard).",
+    "type": "product"
+  }
+}

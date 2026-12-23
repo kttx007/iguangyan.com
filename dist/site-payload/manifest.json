@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-23T14:50:47Z",
+  "counts": {
+    "blogs": 14,
+    "categories": 13,
+    "seoMeta": 64
+  },
+  "sha256": {
+    "blog-posts.json": "6c11942ff9f574d249432bad4a75c3677175ddbb81aacc731210b0163c37ed85",
+    "category-content.json": "192690758d05aaf68cf3e20ea68c522a568597a98d7aadc97ddf27537b5c8b20",
+    "seo-meta.json": "d9a017ccdc4d9d3572327a155336c76c3d4122f6b0200f993913ff1fda3a74af"
+  }
+}

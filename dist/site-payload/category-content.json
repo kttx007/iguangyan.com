@@ -1,0 +1,717 @@
+{
+  "cleaver": {
+    "slug": "cleaver",
+    "title": "Fiber Optic Cleavers — Tungsten-Steel Precision",
+    "description": "Compare GUANGYAN fiber optic cleavers: tungsten-steel blades, ≤0.5° cutting angle, two models for single-core quartz fiber and low-loss splicing.",
+    "url": "https://www.iguangyan.com/products/cleaver",
+    "cluster": "fusion-splicing",
+    "answerBlock": "Two models, the compact Q1 and the larger Q1S, prepare flat, square end faces for low-loss fusion splicing with six-motor core-alignment splicers.",
+    "html": "<blockquote><p><strong>GUANGYAN fiber optic cleavers are tungsten-steel precision cleavers rated at a cutting angle of ≤0.5° for single-core quartz fiber.</strong> Two models, the compact Q1 and the larger Q1S, prepare flat, square end faces for low-loss fusion splicing with six-motor core-alignment splicers.</p></blockquote>\n<p>A fusion splicer can align fiber cores to a fraction of a micron, but it cannot repair a bad cleave. The cleaver is the tool that decides whether the two glass ends meet squarely, and it is also one of the most common causes of a high splice loss complaint. This page compares the two GUANGYAN cleaver models, explains what the cutting angle means, and covers the care that keeps a cleaver working.</p>\n<h2 id=\"1-why-the-cleave-matters\">1. Why the cleave matters</h2>\n<p>A fusion splice joins two glass end faces. If the cleave is flat and square, the arc fuses the faces cleanly with little loss. If the cleave is angled, chipped or covered with residue, the faces do not meet across the full core, and the splice shows a bubble, a deformed joint or a high loss estimate.</p>\n<p>GUANGYAN cleavers are rated at a <strong>cutting angle of ≤0.5°</strong>. That figure describes how square the end face is after the break. A low cutting angle is what allows a core-alignment splicer to bring the two cores together without an angular offset.</p>\n<h2 id=\"2-model-comparison\">2. Model comparison</h2>\n<div class=\"table-wrap\"><table><thead><tr><th>Model</th><th>Applicable fiber</th><th>Cutting angle</th><th>Product size</th><th>Weight</th><th>Spec page</th></tr></thead><tbody><tr><td>Q1</td><td>Single-core quartz fiber</td><td>≤0.5°</td><td>63 × 56 × 56 mm</td><td>280 g</td><td><a href=\"/products/cleaver/q1-fiber-optic-cleaver\">Q1 specifications</a></td></tr><tr><td>Q1S</td><td>Single-core quartz fiber</td><td>≤0.5°</td><td>93 × 83 × 71 mm</td><td>390 g</td><td><a href=\"/products/cleaver/q1s-fiber-optic-cleaver\">Q1S specifications</a></td></tr></tbody></table></div>\n<p>Both models use a tungsten-steel blade and are specified for single-core quartz fiber. Check each model page for the full specification and the supplied accessories.</p>\n<h2 id=\"3-choosing-between-the-q1-and-the-q1s\">3. Choosing between the Q1 and the Q1S</h2>\n<p>The two models share the same applicable fiber and the same ≤0.5° cutting angle. The published difference is size and weight:</p>\n<ul><li><strong>Q1</strong> — 63 × 56 × 56 mm, 280 g. The smaller, lighter unit.</li><li><strong>Q1S</strong> — 93 × 83 × 71 mm, 390 g. The larger unit.</li></ul>\n<p>Choose based on the working space and the kit you carry. A technician who walks between poles and customer premises may prefer the smaller Q1, while a bench or van-based crew may prefer the larger footprint of the Q1S. Since both models are rated at ≤0.5°, the cleave quality target is the same. If you need a recommendation for a specific splicer or fiber type, contact the factory with your setup.</p>\n<h2 id=\"4-blade-care-and-replacement\">4. Blade care and replacement</h2>\n<p>The blade is a consumable. It scores the glass on every cleave and gradually dulls. When cleave quality drops, rotate the blade to a fresh cutting position; when all positions are worn or the edge is chipped, replace the blade. The number of blade positions and the rated cleaves per position depend on the model, so follow the cleaver manual.</p>\n<p>Signs that the blade needs attention include chipped or \"lipped\" end faces, cleave angle warnings on the splicer, uneven breaks and visible damage on the blade edge. Clean the blade, the clamps and the anvil after each session with a dry lint-free swab, and do not use oil or lubricant on the blade.</p>\n<h2 id=\"5-pairing-the-cleaver-with-a-splicer-and-test-tools\">5. Pairing the cleaver with a splicer and test tools</h2>\n<p>A cleaver is part of a workflow. For low-loss splicing, pair it with:</p>\n<ul><li>a <a href=\"/products/fusion-splicer\">fusion splicer</a> using six-motor core alignment, such as the GUANGYAN K5, M5, K3S, K6/K6A or M6/M6A;</li><li>clean, lint-free wipes and optical-grade isopropyl alcohol for fiber preparation;</li><li>an <a href=\"/products/opm\">optical power meter</a> and a stabilized light source, or an OTDR, to verify the finished link.</li></ul>\n<p>Inspect the end face after cleaving, before closing the splicer lid. If the end face is not flat and clean, re-cleave rather than splicing and hoping the arc will compensate.</p>\n<h2 id=\"related-products\">Related products</h2>\n<ul><li><a href=\"/products/cleaver/q1-fiber-optic-cleaver\">Q1 Fiber Optic Cleaver</a></li><li><a href=\"/products/cleaver/q1s-fiber-optic-cleaver\">Q1S Fiber Optic Cleaver</a></li><li><a href=\"/products/fusion-splicer\">Fiber Optic Fusion Splicers</a></li><li><a href=\"/products/opm\">Optical Power Meters</a></li></ul>",
+    "faq": [
+      {
+        "q": "What cutting angle do GUANGYAN cleavers achieve?",
+        "a": "Both the Q1 and Q1S fiber optic cleavers are rated at a cutting angle of ≤0.5°. They use a tungsten-steel blade and are specified for single-core quartz fiber. Check the cleave angle on the splicer after any blade change."
+      },
+      {
+        "q": "What is the difference between the Q1 and Q1S cleavers?",
+        "a": "Both models are specified for single-core quartz fiber and rated at ≤0.5° cutting angle. The Q1 measures 63 × 56 × 56 mm and weighs 280 g; the Q1S measures 93 × 83 × 71 mm and weighs 390 g. The main published difference is size and weight."
+      },
+      {
+        "q": "How do I know when to replace the cleaver blade?",
+        "a": "Rotate the blade to a fresh position when cleave quality drops, and replace it when all positions are worn or the edge is chipped or damaged. Follow the cleaver manual for the number of blade positions and the replacement procedure."
+      }
+    ],
+    "faqJsonLd": {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "@id": "https://www.iguangyan.com/products/cleaver#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What cutting angle do GUANGYAN cleavers achieve?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Both the Q1 and Q1S fiber optic cleavers are rated at a cutting angle of ≤0.5°. They use a tungsten-steel blade and are specified for single-core quartz fiber. Check the cleave angle on the splicer after any blade change."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the difference between the Q1 and Q1S cleavers?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Both models are specified for single-core quartz fiber and rated at ≤0.5° cutting angle. The Q1 measures 63 × 56 × 56 mm and weighs 280 g; the Q1S measures 93 × 83 × 71 mm and weighs 390 g. The main published difference is size and weight."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I know when to replace the cleaver blade?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Rotate the blade to a fresh position when cleave quality drops, and replace it when all positions are worn or the edge is chipped or damaged. Follow the cleaver manual for the number of blade positions and the replacement procedure."
+          }
+        }
+      ]
+    },
+    "showToolkitCta": false
+  },
+  "fiber-identifier": {
+    "slug": "fiber-identifier",
+    "title": "Optical Fiber Identifiers — Live-Fiber Testing",
+    "description": "Optical Fiber Identifier S2 from GUANGYAN: live-fiber identification with direction and frequency detection, 850-1700nm range, LIB 800mAh. See specs.",
+    "url": "https://www.iguangyan.com/products/fiber-identifier",
+    "cluster": "fiber-testing",
+    "answerBlock": "GUANGYAN's Optical Fiber Identifier S2 identifies live fiber with direction and frequency detection across 850–1700 nm. It recognises 270 Hz, 1 kHz and 2 kHz signals, runs on an 800 mAh lithium battery and measures 160 × 50 × 35 mm. It is a single-model category for fiber testing and maintenance work.",
+    "html": "<blockquote><p><strong>Answer block:</strong> GUANGYAN's Optical Fiber Identifier S2 identifies live fiber with direction and frequency detection across 850–1700 nm. It recognises 270 Hz, 1 kHz and 2 kHz signals, runs on an 800 mAh lithium battery and measures 160 × 50 × 35 mm. It is a single-model category for fiber testing and maintenance work.</p></blockquote>\n<p>An optical fiber identifier lets a technician work on an in-service fiber without disconnecting it: the instrument detects the signal on the fiber and indicates its direction and optional tone frequency. This category page covers the single GUANGYAN model, its published specifications and how it fits with other fiber test tools.</p>\n<h2 id=\"what-the-optical-fiber-identifier-s2-does\">What the Optical Fiber Identifier S2 does</h2>\n<p>The S2 is designed for live-fiber identification. Instead of interrupting a link to find out which strand carries traffic, the technician places the fiber in the identifier and reads the detection result. The published features include:</p>\n<ul><li><strong>Live-fiber identification</strong> — detect signal on a fiber in service.</li><li><strong>Direction detection</strong> — determine which way the signal travels along the fiber.</li><li><strong>Frequency detection</strong> — recognise 270 Hz, 1 kHz and 2 kHz tones.</li><li><strong>Wide measurement range</strong> — 850–1700 nm.</li><li><strong>Portable power</strong> — an 800 mAh lithium battery (LIB).</li></ul>\n<p>These functions make the identifier useful during installation, maintenance and troubleshooting when several fibers run through the same tray or enclosure and the working strand must be confirmed before a splice or connector is touched.</p>\n<h2 id=\"optical-fiber-identifier-s2-specifications\">Optical Fiber Identifier S2 specifications</h2>\n<div class=\"table-wrap\"><table><thead><tr><th>Specification</th><th>Value</th></tr></thead><tbody><tr><td>Model</td><td>Optical Fiber Identifier S2</td></tr><tr><td>Measurement range</td><td>850–1700 nm</td></tr><tr><td>Frequency recognition</td><td>270 Hz, 1 kHz, 2 kHz</td></tr><tr><td>Direction detection</td><td>Yes (listed feature)</td></tr><tr><td>Live-fiber identification</td><td>Yes (listed feature)</td></tr><tr><td>Power supply</td><td>LIB (800 mAh)</td></tr><tr><td>Product size</td><td>160 × 50 × 35 mm</td></tr></tbody></table></div>\n<p>Full specifications are published on the <a href=\"/products/fiber-identifier/optical-fiber-identifier-s2\">S2 model page</a>. Confirm compatibility with your fiber type and connector environment before ordering, and follow the manufacturer's operating instructions for safe use on live fiber.</p>\n<h2 id=\"how-it-fits-with-other-fiber-test-tools\">How it fits with other fiber test tools</h2>\n<p>An optical fiber identifier answers a different question from other test instruments, so it is usually used alongside them rather than instead of them.</p>\n<div class=\"table-wrap\"><table><thead><tr><th>Instrument</th><th>Question it answers</th><th>GUANGYAN category</th></tr></thead><tbody><tr><td>Optical fiber identifier</td><td>Which fiber is live, and in which direction?</td><td><a href=\"/products/fiber-identifier\">Optical Fiber Identifiers</a></td></tr><tr><td>Visual fault locator</td><td>Where is a break or sharp bend?</td><td><a href=\"/products/vfl\">Visual Fault Locators</a></td></tr><tr><td>Optical power meter</td><td>How much optical power is present?</td><td><a href=\"/products/opm\">Optical Power Meters</a></td></tr><tr><td>Fusion splicer</td><td>How do I join two fibers?</td><td><a href=\"/products/fusion-splicer\">Fusion Splicers</a></td></tr></tbody></table></div>\n<p>A practical field workflow is to use the identifier to confirm the fiber, a visual fault locator to find gross faults, and an optical power meter to verify power levels. Each instrument has its own role, and the identifier's direction and tone detection is the part the others do not cover.</p>\n<h2 id=\"ordering-moq-and-oem\">Ordering, MOQ and OEM</h2>\n<p>GUANGYAN supplies the Optical Fiber Identifier S2 factory-direct from Shenzhen. Retail orders start at <strong>1 piece</strong>, and OEM orders start at <strong>10 pieces</strong> with custom logo, boot screen and housing color. Products carry a <strong>3 years warranty</strong> with remote technical support. Payment options are T/T, Alibaba Trade Assurance and PayPal. For pricing and availability, contact GUANGYAN through the <a href=\"/contact\">contact page</a>; the company states a response time within 24 hours.</p>\n<h2 id=\"related-pages\">Related pages</h2>\n<ul><li><a href=\"/products/fiber-identifier/optical-fiber-identifier-s2\">Optical Fiber Identifier S2</a> — full specifications</li><li><a href=\"/products/vfl\">Visual Fault Locators</a> — red and green laser fault locators</li><li><a href=\"/products/opm\">Optical Power Meters</a> — 850–1625 nm power measurement</li><li><a href=\"/products/fusion-splicer\">Fiber Optic Fusion Splicers</a> — six-motor core alignment</li></ul>",
+    "faq": [
+      {
+        "q": "What frequency tones does the Optical Fiber Identifier S2 recognise?",
+        "a": "The S2 recognises 270 Hz, 1 kHz and 2 kHz frequency signals. It also lists direction detection and live-fiber identification features. Its measurement range is 850–1700 nm, and it is powered by an 800 mAh lithium battery."
+      },
+      {
+        "q": "Can the Optical Fiber Identifier S2 be used on live fiber?",
+        "a": "Yes. Live-fiber identification is a listed feature of the S2, together with direction and frequency detection. Follow the operating instructions supplied with the instrument and your site's safety procedures when working on fibers in service."
+      },
+      {
+        "q": "What is the minimum order quantity for GUANGYAN optical fiber identifiers?",
+        "a": "Retail orders start at 1 piece. OEM orders start at 10 pieces and can include custom logo, boot screen and housing color. GUANGYAN is factory-direct from Shenzhen since 2013, with a 3 years warranty and remote technical support."
+      }
+    ],
+    "faqJsonLd": {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "@id": "https://www.iguangyan.com/products/fiber-identifier#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What frequency tones does the Optical Fiber Identifier S2 recognise?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The S2 recognises 270 Hz, 1 kHz and 2 kHz frequency signals. It also lists direction detection and live-fiber identification features. Its measurement range is 850–1700 nm, and it is powered by an 800 mAh lithium battery."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can the Optical Fiber Identifier S2 be used on live fiber?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Live-fiber identification is a listed feature of the S2, together with direction and frequency detection. Follow the operating instructions supplied with the instrument and your site's safety procedures when working on fibers in service."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the minimum order quantity for GUANGYAN optical fiber identifiers?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Retail orders start at 1 piece. OEM orders start at 10 pieces and can include custom logo, boot screen and housing color. GUANGYAN is factory-direct from Shenzhen since 2013, with a 3 years warranty and remote technical support."
+          }
+        }
+      ]
+    },
+    "showToolkitCta": false
+  },
+  "fusion-splicer": {
+    "slug": "fusion-splicer",
+    "title": "Fiber Optic Fusion Splicers — 5 Core-Alignment Models",
+    "description": "Compare GUANGYAN six-motor core-alignment fusion splicers: 6–8 s splicing, integrated OPM and VFL, five models for FTTH, backbone and field repair.",
+    "url": "https://www.iguangyan.com/products/fusion-splicer",
+    "cluster": "fusion-splicing",
+    "answerBlock": "Five models — K5, M5, K3S, K6/K6A and M6/M6A — cover FTTH, backbone and field repair, supplied factory-direct from Shenzhen.",
+    "html": "<blockquote><p><strong>GUANGYAN fusion splicers are six-motor core-alignment instruments with 6–8 second splicing and integrated optical power meter and visual fault locator functions.</strong> Five models — K5, M5, K3S, K6/K6A and M6/M6A — cover FTTH, backbone and field repair, supplied factory-direct from Shenzhen.</p></blockquote>\n<p>The splicer is the center of a fiber installation kit. It determines how much of the work can be done with one instrument, how quickly a crew can close a splice, and how consistently the finished joints meet the link's loss budget. This page summarizes what the GUANGYAN fusion splicer range shares, compares the five models, and explains how to choose between them. For the full specification of a specific unit, open its model page linked in the comparison table.</p>\n<h2 id=\"1-what-every-guangyan-fusion-splicer-shares\">1. What every GUANGYAN fusion splicer shares</h2>\n<p>Across the range, the core design is the same:</p>\n<ul><li><strong>Six-motor core alignment</strong> — the splicer aligns the fiber core and cladding directly before the arc, with six-motor autofocus.</li><li><strong>Automatic and manual splicing modes</strong> — automatic for routine work, manual for special fibers or repair situations.</li><li><strong>6–8 second typical splice time</strong> for single-mode fiber, depending on the model.</li><li><strong>Integrated optical power meter (OPM) and visual fault locator (VFL)</strong> — verify optical power and find gross breaks or bends without a second instrument.</li><li><strong>Factory-direct supply</strong> from Shenzhen Kaiteng Communication Co., Ltd., a manufacturer since 2013, with a 3-year warranty and remote technical support.</li><li><strong>Low-MOQ OEM</strong> from 10 units, with custom logo, boot screen and housing color.</li></ul>\n<p>The OPM and VFL built into the splicer are useful for quick checks during installation. They do not replace an OTDR for distance-to-fault measurement or a calibrated OPM and light source for formal insertion-loss testing.</p>\n<h2 id=\"2-model-comparison\">2. Model comparison</h2>\n<div class=\"table-wrap\"><table><thead><tr><th>Model</th><th>Alignment</th><th>Focusing</th><th>Splicing mode</th><th>Splicing time (typical SMF)</th><th>Spec page</th></tr></thead><tbody><tr><td>K5</td><td>Fiber core and cladding</td><td>Six motor autofocus</td><td>Automatic/manual</td><td>8 s</td><td><a href=\"/products/fusion-splicer/k5-fiber-optic-fusion-splicer\">K5 specifications</a></td></tr><tr><td>M5</td><td>Fiber core and cladding</td><td>Six motor autofocus</td><td>Automatic/manual</td><td>8 s</td><td><a href=\"/products/fusion-splicer/m5-fiber-optic-fusion-splicer\">M5 specifications</a></td></tr><tr><td>K3S</td><td>Fiber core and cladding</td><td>Six motor autofocus</td><td>Automatic/manual</td><td>8 s</td><td><a href=\"/products/fusion-splicer/k3s-fiber-optic-fusion-splicer\">K3S specifications</a></td></tr><tr><td>K6/K6A</td><td>Fiber core and cladding</td><td>Six motor autofocus</td><td>Automatic/manual</td><td>6 s</td><td><a href=\"/products/fusion-splicer/k6-k6a-fiber-optic-fusion-splicer\">K6/K6A specifications</a></td></tr><tr><td>M6/M6A</td><td>Fiber core and cladding</td><td>Six motor autofocus</td><td>Automatic/manual</td><td>6 s</td><td><a href=\"/products/fusion-splicer/m6-m6a-fiber-optic-fusion-splicer\">M6/M6A specifications</a></td></tr></tbody></table></div>\n<p>The published values above are the same for alignment, focusing and splicing mode across the five models. The main published difference in this table is splice time: 8 s on the K5, M5 and K3S, and 6 s on the K6/K6A and M6/M6A. For details such as battery, case, display and supplied accessories, check each model's specification page.</p>\n<h2 id=\"3-how-to-choose-a-model\">3. How to choose a model</h2>\n<p>Start with the work the splicer will do.</p>\n<ul><li><strong>FTTH access and drop splicing</strong> — high volume, short windows and frequent travel. Splice time and the number of tools carried matter most, which favors the 6 s K6/K6A and M6/M6A models and the integrated OPM and VFL.</li><li><strong>Backbone and long-haul</strong> — fewer splices, but each one carries more consequence. Core alignment, stable arc control and clean fiber preparation matter more than raw speed.</li><li><strong>Repair and maintenance</strong> — the splicer works on existing fiber in cabinets, huts and customer premises. A unit with integrated OPM and VFL lets the technician verify power and locate gross faults on site.</li></ul>\n<p>All five models use the same core-alignment approach, so the choice is mainly about splice time, the specific configuration you need and the model page specifications. If you are unsure, ask for a recommendation based on your fiber types, typical daily splice count and environment.</p>\n<h2 id=\"4-splicing-quality-depends-on-the-whole-kit\">4. Splicing quality depends on the whole kit</h2>\n<p>A core-alignment splicer cannot compensate for a bad cleave or a dirty fiber. The other parts of the kit matter:</p>\n<ul><li><strong>Cleaver</strong> — use a precision cleaver with a clean, sharp blade. GUANGYAN cleavers are rated at a cutting angle of ≤0.5°.</li><li><strong>Fiber preparation</strong> — strip, clean and cleave consistently, and inspect the end face before splicing.</li><li><strong>Electrodes</strong> — keep the tips clean, run arc calibration when needed and replace the pair on schedule.</li><li><strong>Protection sleeve</strong> — use the correct sleeve and heater program, and let the sleeve cool before routing the fiber.</li></ul>\n<p>If splice loss is higher than expected, check the cleave, cleanliness, fiber program and electrode condition before assuming the splicer is at fault.</p>\n<h2 id=\"5-warranty-support-and-oem\">5. Warranty, support and OEM</h2>\n<p>GUANGYAN is the independent brand of Shenzhen Kaiteng Communication Co., Ltd., a factory-direct manufacturer in Shenzhen since 2013 with a 2,600 m² factory and 3 production lines. The company lists ISO9001, CE, FCC, RoHS, LVD, EMC, BIS, MSDS and UN38.3 certifications; verify which certificates apply to the specific model you buy.</p>\n<p>Support includes a 3-year warranty and remote technical support. Retail orders start at 1 piece; OEM customization starts at 10 units and can include custom logo, boot screen and housing color. Payment options are T/T, Alibaba Trade Assurance and PayPal.</p>\n<h2 id=\"related-products\">Related products</h2>\n<ul><li><a href=\"/products/fusion-splicer/k5-fiber-optic-fusion-splicer\">K5 Fiber Optic Fusion Splicer</a></li><li><a href=\"/products/fusion-splicer/m5-fiber-optic-fusion-splicer\">M5 Fiber Optic Fusion Splicer</a></li><li><a href=\"/products/fusion-splicer/k3s-fiber-optic-fusion-splicer\">K3S Fiber Optic Fusion Splicer</a></li><li><a href=\"/products/fusion-splicer/k6-k6a-fiber-optic-fusion-splicer\">K6/K6A Fiber Optic Fusion Splicer</a></li><li><a href=\"/products/fusion-splicer/m6-m6a-fiber-optic-fusion-splicer\">M6/M6A Fiber Optic Fusion Splicer</a></li></ul>",
+    "faq": [
+      {
+        "q": "What alignment method do GUANGYAN fusion splicers use?",
+        "a": "All five GUANGYAN fusion splicer models use six-motor core alignment with fiber core and cladding alignment and six-motor autofocus. They support automatic and manual splicing, with typical SMF splice times of 8 seconds on the K5, M5 and K3S and 6 seconds on the K6/K6A and M6/M6A."
+      },
+      {
+        "q": "Do GUANGYAN fusion splicers include an optical power meter?",
+        "a": "Yes. The GUANGYAN fusion splicer line includes an integrated optical power meter and visual fault locator, so technicians can check optical power and locate gross faults without carrying separate instruments. For distance-to-fault measurement, pair the splicer with an OTDR."
+      },
+      {
+        "q": "What is the minimum order for OEM fusion splicers?",
+        "a": "Retail orders start at 1 piece. OEM customization starts at 10 units and can include custom logo, boot screen and housing color. GUANGYAN is factory-direct from Shenzhen Kaiteng Communication Co., Ltd., a manufacturer since 2013."
+      }
+    ],
+    "faqJsonLd": {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "@id": "https://www.iguangyan.com/products/fusion-splicer#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What alignment method do GUANGYAN fusion splicers use?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "All five GUANGYAN fusion splicer models use six-motor core alignment with fiber core and cladding alignment and six-motor autofocus. They support automatic and manual splicing, with typical SMF splice times of 8 seconds on the K5, M5 and K3S and 6 seconds on the K6/K6A and M6/M6A."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do GUANGYAN fusion splicers include an optical power meter?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. The GUANGYAN fusion splicer line includes an integrated optical power meter and visual fault locator, so technicians can check optical power and locate gross faults without carrying separate instruments. For distance-to-fault measurement, pair the splicer with an OTDR."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the minimum order for OEM fusion splicers?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Retail orders start at 1 piece. OEM customization starts at 10 units and can include custom logo, boot screen and housing color. GUANGYAN is factory-direct from Shenzhen Kaiteng Communication Co., Ltd., a manufacturer since 2013."
+          }
+        }
+      ]
+    },
+    "showToolkitCta": true
+  },
+  "laser-rangefinder": {
+    "slug": "laser-rangefinder",
+    "title": "Laser Range Finders — Handheld Distance Meters",
+    "description": "Handheld ±2mm laser distance meters from GUANGYAN: 4 models (J1, J12, J1S, J13), IP54 protection, m/in/ft units. Compare models and request a quote.",
+    "url": "https://www.iguangyan.com/products/laser-rangefinder",
+    "cluster": "laser-measurement",
+    "answerBlock": "GUANGYAN laser rangefinders are handheld distance meters with ±2 mm accuracy, IP54 protection and m/in/ft units. The line includes four models, J1, J12, J1S and J13, which differ in battery configuration. They suit interior layout, construction estimating and site measurement, with retail MOQ 1 piece and OEM from 10 units.",
+    "html": "<blockquote><p><strong>Answer block:</strong> GUANGYAN laser rangefinders are handheld distance meters with ±2 mm accuracy, IP54 protection and m/in/ft units. The line includes four models, J1, J12, J1S and J13, which differ in battery configuration. They suit interior layout, construction estimating and site measurement, with retail MOQ 1 piece and OEM from 10 units.</p></blockquote>\n<p>Laser range finders from GUANGYAN are compact handheld distance meters for measurement and construction work. They are part of GUANGYAN's laser measurement range, separate from the fiber optic test and installation equipment. This page summarises the four models and the differences that matter when choosing one.</p>\n<h2 id=\"what-laser-range-finders-are-used-for\">What laser range finders are used for</h2>\n<p>A handheld laser distance meter measures the distance to a surface with a laser beam. The work is quick and repeatable, which makes the category a common replacement for a tape measure in several situations:</p>\n<ul><li><strong>Interior layout and fit-out</strong> — wall lengths, ceiling heights, room diagonals and openings.</li><li><strong>Construction estimating</strong> — capturing measurements for material take-offs.</li><li><strong>Site and renovation measurement</strong> — as-built checks where a tape is slow or awkward.</li><li><strong>Fixture and furniture placement</strong> — confirming clearances before installation.</li></ul>\n<p>Because the instruments measure directly to the target surface, they are best suited to surfaces the operator can see and aim at, such as walls, floors and ceilings.</p>\n<h2 id=\"models-at-a-glance\">Models at a glance</h2>\n<p>All four GUANGYAN models share the same core measurement specification: <strong>±2 mm accuracy</strong>, <strong>IP54</strong> dust and water protection, and selectable units of <strong>m / in / ft</strong>. The main difference is the power supply.</p>\n<div class=\"table-wrap\"><table><thead><tr><th>Model</th><th>Measurement accuracy</th><th>Protection</th><th>Units</th><th>Power supply</th><th>Full specifications</th></tr></thead><tbody><tr><td>J1</td><td>±2 mm</td><td>IP54</td><td>m / in / ft</td><td>LIB (300 mAh)</td><td><a href=\"/products/laser-rangefinder/j1-laser-range-finder\">J1 specs</a></td></tr><tr><td>J12</td><td>±2 mm</td><td>IP54</td><td>m / in / ft</td><td>LIB (150 mAh)</td><td><a href=\"/products/laser-rangefinder/j12-laser-range-finder\">J12 specs</a></td></tr><tr><td>J1S</td><td>±2 mm</td><td>IP54</td><td>m / in / ft</td><td>LIB (150 mAh)</td><td>Listed on this category page</td></tr><tr><td>J13</td><td>±2 mm</td><td>IP54</td><td>m / in / ft</td><td>AAA × 2, LIB (300 mAh)</td><td><a href=\"/products/laser-rangefinder/j13-laser-range-finder\">J13 specs</a></td></tr></tbody></table></div>\n<p>Figures are taken from the published product listings. Confirm the complete specification on the individual model page before ordering, and do not carry one model's details across to another.</p>\n<h2 id=\"how-to-choose-between-j1-j12-j1s-and-j13\">How to choose between J1, J12, J1S and J13</h2>\n<p>Because accuracy, protection and units are the same across the four models, the choice comes down to power and handling preferences:</p>\n<ol><li><strong>Check the battery configuration.</strong> J1 and J13 list a 300 mAh lithium battery; J12 and J1S list a 150 mAh lithium battery. If long working sessions without recharging matter, compare the two capacities.</li><li><strong>Decide whether AAA backup helps.</strong> The J13 lists both AAA × 2 and a 300 mAh lithium battery, which can suit teams that want a disposable-cell option on site. The other models list a lithium battery only.</li><li><strong>Confirm the unit system.</strong> All four models support m, in and ft, so metric and imperial teams can use the same instrument.</li><li><strong>Check the environment.</strong> All four are rated IP54. If your work is outdoors and requires a higher protection grade, compare with the <a href=\"/products/rangefinder-telescope\">rangefinder telescopes</a>, which are rated IP65 and designed for long-range viewing.</li></ol>\n<h2 id=\"ordering-moq-and-oem\">Ordering, MOQ and OEM</h2>\n<p>GUANGYAN is a factory-direct manufacturer based in Shenzhen since 2013. Retail orders start at <strong>1 piece</strong>, and OEM customization starts at <strong>10 pieces</strong> with custom logo, boot screen and housing color. Products carry a <strong>3 years warranty</strong> with remote technical support, and payment can be made by T/T, Alibaba Trade Assurance or PayPal. For a quotation, send the model, quantity and any customization requirements through the <a href=\"/contact\">contact page</a>; GUANGYAN states a response time within 24 hours.</p>\n<h2 id=\"related-pages\">Related pages</h2>\n<ul><li><a href=\"/products/rangefinder-telescope\">Rangefinder Telescopes</a> — 6X HD monoculars, IP65, up to 2000 m</li><li><a href=\"/products/laser-rangefinder/j1-laser-range-finder\">J1 Laser Range Finder</a></li><li><a href=\"/products/laser-rangefinder/j12-laser-range-finder\">J12 Laser Range Finder</a></li><li><a href=\"/products/laser-rangefinder/j13-laser-range-finder\">J13 Laser Range Finder</a></li></ul>",
+    "faq": [
+      {
+        "q": "What is the accuracy of GUANGYAN laser rangefinders?",
+        "a": "All four GUANGYAN laser rangefinder models — J1, J12, J1S and J13 — list ±2 mm measurement accuracy. They also share IP54 protection and m/in/ft units. The differences between the models are in battery configuration, so check the individual model page for full specifications."
+      },
+      {
+        "q": "Which GUANGYAN laser rangefinder has the longest battery option?",
+        "a": "The J1 and J13 list a 300 mAh lithium battery, while the J12 and J1S list a 150 mAh lithium battery. The J13 additionally accepts two AAA cells. Battery capacity alone does not indicate runtime; confirm the details on the model page for your chosen unit."
+      },
+      {
+        "q": "What is the minimum order quantity for laser rangefinders?",
+        "a": "Retail orders start at 1 piece. OEM orders start at 10 pieces and can include a custom logo, boot screen and housing color. GUANGYAN is factory-direct from Shenzhen since 2013, with a 3 years warranty and remote technical support."
+      }
+    ],
+    "faqJsonLd": {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "@id": "https://www.iguangyan.com/products/laser-rangefinder#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is the accuracy of GUANGYAN laser rangefinders?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "All four GUANGYAN laser rangefinder models — J1, J12, J1S and J13 — list ±2 mm measurement accuracy. They also share IP54 protection and m/in/ft units. The differences between the models are in battery configuration, so check the individual model page for full specifications."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which GUANGYAN laser rangefinder has the longest battery option?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The J1 and J13 list a 300 mAh lithium battery, while the J12 and J1S list a 150 mAh lithium battery. The J13 additionally accepts two AAA cells. Battery capacity alone does not indicate runtime; confirm the details on the model page for your chosen unit."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the minimum order quantity for laser rangefinders?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Retail orders start at 1 piece. OEM orders start at 10 pieces and can include a custom logo, boot screen and housing color. GUANGYAN is factory-direct from Shenzhen since 2013, with a 3 years warranty and remote technical support."
+          }
+        }
+      ]
+    },
+    "showToolkitCta": false
+  },
+  "light-source": {
+    "slug": "light-source",
+    "title": "Stabilized Light Sources — 1310/1550 nm | GUANGYAN",
+    "description": "1310/1550 nm stabilized light sources for insertion-loss testing with an optical power meter. 4 GUANGYAN models, factory-direct, low-MOQ OEM.",
+    "url": "https://www.iguangyan.com/products/light-source",
+    "cluster": "fiber-testing",
+    "answerBlock": "A stabilized light source launches a steady optical signal at 1310 nm or 1550 nm into a fiber so an optical power meter can measure end-to-end insertion loss. GUANGYAN offers 4 stabilized light source models, W1S, W1, W2 and W2S, for field and lab link testing.",
+    "html": "<blockquote><p><strong>Answer block:</strong> A stabilized light source launches a steady optical signal at 1310 nm or 1550 nm into a fiber so an optical power meter can measure end-to-end insertion loss. GUANGYAN offers 4 stabilized light source models, W1S, W1, W2 and W2S, for field and lab link testing.</p></blockquote>\n<p>A stabilized light source paired with an optical power meter is the standard way to measure insertion loss on a fiber link. Where an OTDR maps events along the fiber, the light source and meter measure the total loss the link presents at the chosen wavelength — the number a link budget is written against.</p>\n<h2 id=\"what-a-stabilized-light-source-does\">What a stabilized light source does</h2>\n<p>A stabilized light source emits a constant optical output at a known wavelength into a fiber. \"Stabilized\" means the output power is held steady so that the power reading at the far end reflects the loss of the link, not drift in the source.</p>\n<p>GUANGYAN's light sources are <strong>1310/1550 nm stabilized sources for insertion-loss testing</strong>. They are used with an optical power meter to measure:</p>\n<ul><li><strong>End-to-end insertion loss</strong> of a fiber link, including splices, connectors and splitters</li><li><strong>Patch cord and pigtail loss</strong> on the bench</li><li><strong>Loss of a single connector pair</strong> when you need a quick field check</li><li><strong>Splice loss around a closure</strong> by measuring before and after</li></ul>\n<p>The measurement is only as good as the reference setup, so the steps below matter as much as the instrument.</p>\n<h2 id=\"how-insertion-loss-testing-works\">How insertion-loss testing works</h2>\n<ol><li><strong>Clean every connector.</strong> Wipe the source output, the power meter input and both ends of the reference patch cord with a lint-free wipe and isopropyl alcohol.</li><li><strong>Set the reference.</strong> Connect the light source to the <a href=\"/products/opm\">optical power meter</a> through the reference patch cord and record the power as the reference level. This step captures the output of the source and the loss of the test jumpers.</li><li><strong>Connect the link under test.</strong> Move the reference jumper to the link and connect the far end to the meter, keeping the same connectors and launch conditions as in the reference step.</li><li><strong>Read the power and calculate loss.</strong> Insertion loss is the reference power minus the measured power, in dB.</li><li><strong>Repeat at the other wavelength.</strong> Test at both 1310 nm and 1550 nm where the source supports both, and record each result separately. Loss differs between wavelengths, so never mix the two in one comparison.</li><li><strong>Record the result.</strong> Note the link ID, wavelength, reference value and measured value.</li></ol>\n<h2 id=\"the-guangyan-light-source-models\">The GUANGYAN light source models</h2>\n<p>GUANGYAN builds four stabilized light source models. Each has its own specification page listing its full specifications:</p>\n<ul><li><strong><a href=\"/products/light-source/w1s-stabilized-light-source\">W1S Stabilized Light Source</a></strong> — check the specification page.</li><li><strong><a href=\"/products/light-source/w1-stabilized-light-source\">W1 Stabilized Light Source</a></strong> — check the specification page.</li><li><strong><a href=\"/products/light-source/w2-stabilized-light-source\">W2 Stabilized Light Source</a></strong> — check the specification page.</li><li><strong><a href=\"/products/light-source/w2s-stabilized-light-source\">W2S Stabilized Light Source</a></strong> — check the specification page.</li></ul>\n<p>The four models share the same job — supplying a stable 1310/1550 nm signal for insertion-loss testing — but differ in their listed specifications. Compare the four pages side by side before choosing.</p>\n<h2 id=\"which-test-tool-do-you-need\">Which test tool do you need?</h2>\n<div class=\"table-wrap\"><table><thead><tr><th>Test requirement</th><th>Instrument</th><th>What it measures</th></tr></thead><tbody><tr><td>End-to-end insertion loss of a link</td><td>Stabilized light source + optical power meter</td><td>Total loss in dB at 1310 nm or 1550 nm</td></tr><tr><td>Distance to a fault and loss at each event</td><td>OTDR</td><td>Event distance, event loss and reflectance</td></tr><tr><td>Visible break, kink or tight bend</td><td>Visual fault locator</td><td>Location of light escaping from the fiber</td></tr><tr><td>Live GPON or XGS-PON power level</td><td>Pass-through PON power meter</td><td>Downstream and upstream power without disconnecting service</td></tr><tr><td>Single connector or splice verification</td><td>Stabilized light source + OPM, or OTDR</td><td>Connector pair loss or splice loss</td></tr></tbody></table></div>\n<p>The light source and power meter method measures the link as a whole and is fast and simple to set up. The OTDR gives per-event detail. Many acceptance procedures use both: the meter pair for the end-to-end loss figure, the OTDR for the event record.</p>\n<h2 id=\"practical-notes\">Practical notes</h2>\n<ul><li><strong>Keep the launch conditions identical.</strong> Use the same patch cord type and connector polish for the reference and the test measurement; a change in connector type shows up as false loss.</li><li><strong>Clean before every test.</strong> A dirty end face is the most common cause of a loss reading that is higher than the link really is.</li><li><strong>Use the right wavelength for the link.</strong> Test the wavelength the service will use, and record both 1310 nm and 1550 nm results where both are required.</li><li><strong>Do not test a live fiber.</strong> Insertion-loss testing with a light source is done on isolated fiber. For live access networks, use a pass-through PON power meter.</li></ul>\n<h2 id=\"related-categories\">Related categories</h2>\n<ul><li><a href=\"/products/light-source/w1s-stabilized-light-source\">W1S Stabilized Light Source</a> — check the specification page</li><li><a href=\"/products/light-source/w1-stabilized-light-source\">W1 Stabilized Light Source</a> — check the specification page</li><li><a href=\"/products/light-source/w2-stabilized-light-source\">W2 Stabilized Light Source</a> — check the specification page</li><li><a href=\"/products/light-source/w2s-stabilized-light-source\">W2S Stabilized Light Source</a> — check the specification page</li></ul>",
+    "faq": [
+      {
+        "q": "What is a stabilized light source used for?",
+        "a": "A stabilized light source is used with an optical power meter to measure insertion loss on a fiber link. It launches a steady signal at 1310 nm or 1550 nm, and the difference between the reference power and the measured power gives the end-to-end loss in dB."
+      },
+      {
+        "q": "What wavelengths do GUANGYAN stabilized light sources use?",
+        "a": "GUANGYAN's stabilized light sources are 1310/1550 nm sources for insertion-loss testing. The range contains four models, W1S, W1, W2 and W2S. Check each model specification page for its full specifications."
+      },
+      {
+        "q": "Do I still need an OTDR if I have a light source and power meter?",
+        "a": "Yes, for different jobs. The light source and power meter measure total end-to-end insertion loss, while an OTDR reports the distance to each event and the loss at each splice or connector. Use the meter pair for the link loss figure and an OTDR for locating faults and recording events."
+      }
+    ],
+    "faqJsonLd": {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "@id": "https://www.iguangyan.com/products/light-source#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is a stabilized light source used for?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A stabilized light source is used with an optical power meter to measure insertion loss on a fiber link. It launches a steady signal at 1310 nm or 1550 nm, and the difference between the reference power and the measured power gives the end-to-end loss in dB."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What wavelengths do GUANGYAN stabilized light sources use?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "GUANGYAN's stabilized light sources are 1310/1550 nm sources for insertion-loss testing. The range contains four models, W1S, W1, W2 and W2S. Check each model specification page for its full specifications."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I still need an OTDR if I have a light source and power meter?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, for different jobs. The light source and power meter measure total end-to-end insertion loss, while an OTDR reports the distance to each event and the loss at each splice or connector. Use the meter pair for the link loss figure and an OTDR for locating faults and recording events."
+          }
+        }
+      ]
+    },
+    "showToolkitCta": true
+  },
+  "multimeter": {
+    "slug": "multimeter",
+    "title": "All-in-One Fiber Multimeters — OPM, VFL & Network Test",
+    "description": "GUANGYAN all-in-one fiber multimeters combine an optical power meter, VFL and network test in one handheld, with five models for FTTH and field testing.",
+    "url": "https://www.iguangyan.com/products/multimeter",
+    "cluster": "fiber-testing",
+    "answerBlock": "Five models — Y1, Y3, Y8, Y9 and Y12 — cover 850–1625 nm power measurement with VFL options from 5 mW to 30 mW for FTTH installation and field maintenance.",
+    "html": "<blockquote><p><strong>GUANGYAN all-in-one fiber multimeters combine an optical power meter, a visual fault locator and network testing in one handheld instrument.</strong> Five models — Y1, Y3, Y8, Y9 and Y12 — cover 850–1625 nm power measurement with VFL options from 5 mW to 30 mW for FTTH installation and field maintenance.</p></blockquote>\n<p>A field technician's bag fills up quickly: power meter, fault locator, network tester, patch cords and adapters. An all-in-one fiber multimeter puts several of those functions in one handheld, which reduces the number of instruments to charge, carry and keep calibrated. This page summarizes the GUANGYAN multimeter range, compares the five models and explains what the instrument can and cannot replace.</p>\n<h2 id=\"1-what-an-all-in-one-fiber-multimeter-combines\">1. What an all-in-one fiber multimeter combines</h2>\n<p>The GUANGYAN all-in-one fiber multimeter range combines:</p>\n<ul><li><strong>Optical power meter (OPM)</strong> — standard wavelength 850–1625 nm, with measurement range options of −70 to +6 dBm, −70 to +10 dBm and −50 to +26 dBm</li><li><strong>Visual fault locator (VFL)</strong> — a visible red laser for finding breaks and sharp bends, with power options from 5 mW to 30 mW depending on the model</li><li><strong>Network testing</strong> — cable and network test functions in the same handheld</li></ul>\n<p>The OPM section is used for absolute power checks and, with a light source, for insertion-loss testing. The VFL is used for quick visual fault finding on short links and patch cords.</p>\n<h2 id=\"2-model-comparison\">2. Model comparison</h2>\n<div class=\"table-wrap\"><table><thead><tr><th>Model</th><th>Standard wavelength</th><th>Measurement range (dBm)</th><th>VFL options</th><th>Power supply</th><th>Other published detail</th></tr></thead><tbody><tr><td>Y1</td><td>850–1625 nm</td><td>−70~+6 / −70~+10 / −50~+26</td><td>5/15 mW optional</td><td>AA × 3</td><td>—</td></tr><tr><td>Y3</td><td>850–1625 nm</td><td>−70~+6 / −70~+10 / −50~+26</td><td>5/15/20/30 mW optional</td><td>AAA × 2, Li battery (600/900 mAh)</td><td>—</td></tr><tr><td>Y8</td><td>850–1625 nm</td><td>−70~+6 / −70~+10 / −50~+26</td><td>5/15/20/30 mW optional</td><td>See model page</td><td>Searching distance 200 m</td></tr><tr><td>Y9</td><td>850–1625 nm</td><td>−70~+6 / −70~+10 / −50~+26</td><td>5/15/20/30 mW optional</td><td>AA × 2, Li battery (1500 mAh)</td><td>—</td></tr><tr><td>Y12</td><td>850–1625 nm</td><td>−70~+6 / −70~+10 / −50~+26</td><td>5/15 mW optional</td><td>Li battery (1500 mAh)</td><td>—</td></tr></tbody></table></div>\n<p>The table summarizes the published model data. Check each model page for the full specification, supplied accessories and connector options.</p>\n<h2 id=\"3-choosing-a-model\">3. Choosing a model</h2>\n<p>The models share the same wavelength range, measurement range options and combined OPM, VFL and network test functions. The published differences are in VFL power options, power supply and, for the Y8, searching distance.</p>\n<ul><li><strong>VFL power</strong> — the Y3, Y8 and Y9 list 5/15/20/30 mW options; the Y1 and Y12 list 5/15 mW options. Higher VFL power helps on longer or more attenuated links, while lower power is enough for short patch cords and customer premises.</li><li><strong>Power supply</strong> — the models use AA batteries, AAA batteries, a lithium battery, or a combination. Choose the supply that matches how you recharge and carry spares in the field.</li><li><strong>Searching distance</strong> — the Y8 lists a searching distance of 200 m, which is useful when tracing faults over longer runs.</li></ul>\n<p>If you are unsure which model fits your work, contact the factory with your typical link length, fiber type and power supply preference.</p>\n<h2 id=\"4-what-it-replaces-and-what-it-does-not\">4. What it replaces and what it does not</h2>\n<p>An all-in-one multimeter replaces a separate basic OPM and VFL for everyday field checks. It does not replace every instrument:</p>\n<ul><li><strong>OTDR</strong> — for distance-to-fault measurement, per-event loss and link characterization.</li><li><strong>PON optical power meter</strong> — for pass-through testing on a live GPON, EPON or XGS-PON link without disconnecting subscribers.</li><li><strong>Stabilized light source</strong> — required with the OPM section for insertion-loss testing.</li></ul>\n<p>Plan the kit around the job. For FTTH installation and maintenance, a multimeter plus a light source covers power checks and insertion loss. For fault location on longer spans, add an OTDR.</p>\n<h2 id=\"5-field-care\">5. Field care</h2>\n<ul><li>Keep the optical connectors and adapters clean and capped when not in use.</li><li>Use the VFL with care: never look into the fiber or the laser output.</li><li>Check the battery level before a shift, and carry the matching spare batteries or a charged lithium pack.</li><li>Store the unit in its case and avoid dropping it, as the optical connector and display are the most vulnerable parts.</li></ul>\n<h2 id=\"related-products\">Related products</h2>\n<ul><li><a href=\"/products/multimeter/y1-all-in-one-fiber-multimeter\">Y1 All-in-One Fiber Multimeter</a></li><li><a href=\"/products/multimeter/y3-all-in-one-fiber-multimeter\">Y3 All-in-One Fiber Multimeter</a></li><li><a href=\"/products/multimeter/y8-all-in-one-fiber-multimeter\">Y8 All-in-One Fiber Multimeter</a></li><li><a href=\"/products/multimeter/y9-all-in-one-fiber-multimeter\">Y9 All-in-One Fiber Multimeter</a></li><li><a href=\"/products/multimeter/y12-all-in-one-fiber-multimeter\">Y12 All-in-One Fiber Multimeter</a></li></ul>",
+    "faq": [
+      {
+        "q": "What functions does a GUANGYAN all-in-one fiber multimeter combine?",
+        "a": "GUANGYAN all-in-one fiber multimeters combine an optical power meter, a visual fault locator and network testing in one handheld instrument. The OPM section covers 850–1625 nm with three measurement range options, and the VFL is available with 5/15 mW or 5/15/20/30 mW options depending on the model."
+      },
+      {
+        "q": "Which GUANGYAN multimeter models have 30 mW VFL options?",
+        "a": "The Y3, Y8 and Y9 models list 5/15/20/30 mW VFL options. The Y1 and Y12 models list 5/15 mW options. Check each model page for the full specification and the configuration available for your order."
+      },
+      {
+        "q": "Can an all-in-one fiber multimeter replace an OTDR?",
+        "a": "No. A multimeter is useful for power checks, visual fault location and network testing, but it does not measure distance to a fault or characterize per-event loss along a link. Use an OTDR for those measurements and for link acceptance testing."
+      }
+    ],
+    "faqJsonLd": {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "@id": "https://www.iguangyan.com/products/multimeter#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What functions does a GUANGYAN all-in-one fiber multimeter combine?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "GUANGYAN all-in-one fiber multimeters combine an optical power meter, a visual fault locator and network testing in one handheld instrument. The OPM section covers 850–1625 nm with three measurement range options, and the VFL is available with 5/15 mW or 5/15/20/30 mW options depending on the model."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which GUANGYAN multimeter models have 30 mW VFL options?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The Y3, Y8 and Y9 models list 5/15/20/30 mW VFL options. The Y1 and Y12 models list 5/15 mW options. Check each model page for the full specification and the configuration available for your order."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can an all-in-one fiber multimeter replace an OTDR?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. A multimeter is useful for power checks, visual fault location and network testing, but it does not measure distance to a fault or characterize per-event loss along a link. Use an OTDR for those measurements and for link acceptance testing."
+          }
+        }
+      ]
+    },
+    "showToolkitCta": true
+  },
+  "network-tester": {
+    "slug": "network-tester",
+    "title": "Network Testers — Cable Tracing, Wire-Map & PoE",
+    "description": "Network testers X1 and X2 from GUANGYAN for cable tracing, wire-map and PoE live testing. Compare models, power and specs, then request a quote.",
+    "url": "https://www.iguangyan.com/products/network-tester",
+    "cluster": "fiber-testing",
+    "answerBlock": "GUANGYAN network testers are two models, X1 and X2, for cable tracing, wire-map and PoE live testing. The X1 is a transmitter and receiver pair; the X2 is a compact single unit. Both are supplied factory-direct with retail MOQ 1 piece and OEM orders from 10 units.",
+    "html": "<blockquote><p><strong>Answer block:</strong> GUANGYAN network testers are two models, X1 and X2, for cable tracing, wire-map and PoE live testing. The X1 is a transmitter and receiver pair; the X2 is a compact single unit. Both are supplied factory-direct with retail MOQ 1 piece and OEM orders from 10 units.</p></blockquote>\n<p>Network testers help technicians find cables, check wiring, and verify PoE (Power over Ethernet) on live networks. GUANGYAN offers two models in this category. This page compares their published specifications and explains which tasks each model supports.</p>\n<h2 id=\"what-guangyan-network-testers-do\">What GUANGYAN network testers do</h2>\n<p>The category summary lists three core functions: <strong>cable tracing, wire-map and PoE live testing</strong>.</p>\n<ul><li><strong>Cable tracing</strong> — locating the cable that corresponds to an outlet or port within a bundle.</li><li><strong>Wire-map</strong> — checking the wiring arrangement of a cable run.</li><li><strong>PoE live testing</strong> — testing PoE on a live network connection.</li></ul>\n<p>These functions cover the copper side of network installation and maintenance. They complement GUANGYAN's fiber test instruments such as optical power meters and visual fault locators, and its media converter, the Fiber Optic Transceiver SFQ.</p>\n<h2 id=\"x1-and-x2-at-a-glance\">X1 and X2 at a glance</h2>\n<p>The two models differ in form and power design. The X1 is listed as a transmitter and receiver set; the X2 is a single compact unit.</p>\n<div class=\"table-wrap\"><table><thead><tr><th>Model</th><th>Form</th><th>Power supply</th><th>Working current</th><th>Static current</th><th>Size</th><th>Weight</th></tr></thead><tbody><tr><td><a href=\"/products/network-tester/x1-network-tester\">X1</a></td><td>Transmitter + receiver</td><td>9V battery × 2, LIB (800 mAh)</td><td>Transmitter ≤ 25 mA, receiver ≤ 50 mA</td><td>Transmitter ≤ 15 μA, receiver ≤ 25 μA</td><td>Transmitter 133 × 57 × 30 mm, receiver 157 × 52 × 30 mm</td><td>Check the model page</td></tr><tr><td><a href=\"/products/network-tester/x2-network-tester\">X2</a></td><td>Single unit</td><td>Check the model page</td><td>≤ 5 mA</td><td>≤ 10 μA</td><td>94 × 88 × 30 mm</td><td>125 g</td></tr></tbody></table></div>\n<p>Figures are taken from the published model listings. Confirm all specifications on the individual model page before ordering.</p>\n<h2 id=\"how-to-choose-between-x1-and-x2\">How to choose between X1 and X2</h2>\n<ol><li><strong>Decide whether you need a two-piece set.</strong> The X1 is supplied as a transmitter and receiver pair. The X2 is a single unit measuring 94 × 88 × 30 mm and weighing 125 g.</li><li><strong>Check the power arrangement.</strong> The X1 lists 9V battery × 2 and an 800 mAh lithium battery. Check the X2's power supply on its model page.</li><li><strong>Compare the operating currents.</strong> The X2 lists a working current ≤ 5 mA and static current ≤ 10 μA. The X1 lists transmitter ≤ 25 mA and receiver ≤ 50 mA working current.</li><li><strong>Confirm the test functions match the job.</strong> Both models sit in a category whose published summary is cable tracing, wire-map and PoE live testing. Check each model page for the features listed for that model.</li></ol>\n<h2 id=\"how-network-testers-fit-with-other-tools\">How network testers fit with other tools</h2>\n<p>Network testers address copper cabling. For fiber links and optical testing, GUANGYAN provides separate categories:</p>\n<ul><li><a href=\"/products/transceiver\">Fiber Optic Transceivers</a> — RJ45 copper to SC fiber media converter, up to 1000 Mbps.</li><li><a href=\"/products/multimeter\">All-in-One Fiber Multimeters</a> — OPM, VFL and network test in one handheld.</li><li><a href=\"/products/opm\">Optical Power Meters</a> — 850–1625 nm power measurement.</li></ul>\n<p>A typical installation workflow uses a network tester for the copper runs and fiber tools for the optical link, so the two sides of the network can be checked with the right instrument.</p>\n<h2 id=\"ordering-moq-and-oem\">Ordering, MOQ and OEM</h2>\n<p>GUANGYAN supplies network testers factory-direct from Shenzhen. Retail orders start at <strong>1 piece</strong>, and OEM orders start at <strong>10 pieces</strong> with custom logo, boot screen and housing color. Products carry a <strong>3 years warranty</strong> with remote technical support. Payment options are T/T, Alibaba Trade Assurance and PayPal. For pricing and availability, contact GUANGYAN through the <a href=\"/contact\">contact page</a>; the company states a response time within 24 hours.</p>\n<h2 id=\"related-pages\">Related pages</h2>\n<ul><li><a href=\"/products/network-tester/x1-network-tester\">X1 Network Tester</a> — transmitter and receiver set</li><li><a href=\"/products/network-tester/x2-network-tester\">X2 Network Tester</a> — compact single unit</li><li><a href=\"/products/multimeter\">All-in-One Fiber Multimeters</a> — OPM, VFL and network test</li><li><a href=\"/products/transceiver\">Fiber Optic Transceivers</a> — RJ45 to SC media converter</li></ul>",
+    "faq": [
+      {
+        "q": "What functions do GUANGYAN network testers support?",
+        "a": "The network tester category lists cable tracing, wire-map and PoE live testing. Two models are available, X1 and X2. Confirm the features listed for each individual model on its specification page."
+      },
+      {
+        "q": "What is the difference between the X1 and X2 network testers?",
+        "a": "The X1 is a transmitter and receiver pair powered by 9V battery × 2 or an 800 mAh lithium battery. The X2 is a single unit measuring 94 × 88 × 30 mm and weighing 125 g, with a listed working current ≤ 5 mA. Compare both model pages before choosing."
+      },
+      {
+        "q": "What is the minimum order quantity for GUANGYAN network testers?",
+        "a": "Retail orders start at 1 piece. OEM orders start at 10 pieces and can include custom logo, boot screen and housing color. GUANGYAN is factory-direct from Shenzhen since 2013, with a 3 years warranty and remote technical support."
+      }
+    ],
+    "faqJsonLd": {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "@id": "https://www.iguangyan.com/products/network-tester#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What functions do GUANGYAN network testers support?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The network tester category lists cable tracing, wire-map and PoE live testing. Two models are available, X1 and X2. Confirm the features listed for each individual model on its specification page."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the difference between the X1 and X2 network testers?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The X1 is a transmitter and receiver pair powered by 9V battery × 2 or an 800 mAh lithium battery. The X2 is a single unit measuring 94 × 88 × 30 mm and weighing 125 g, with a listed working current ≤ 5 mA. Compare both model pages before choosing."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the minimum order quantity for GUANGYAN network testers?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Retail orders start at 1 piece. OEM orders start at 10 pieces and can include custom logo, boot screen and housing color. GUANGYAN is factory-direct from Shenzhen since 2013, with a 3 years warranty and remote technical support."
+          }
+        }
+      ]
+    },
+    "showToolkitCta": false
+  },
+  "opm": {
+    "slug": "opm",
+    "title": "Optical Power Meters — 850–1625 nm, 8 Models",
+    "description": "GUANGYAN optical power meters cover 850–1625 nm with ±5% accuracy in eight models for insertion-loss testing, connector checks and field maintenance.",
+    "url": "https://www.iguangyan.com/products/opm",
+    "cluster": "fiber-testing",
+    "answerBlock": "The G1, G2, G5, G7, G9, G10, G11 and G12 offer three measurement range options between −70 and +26 dBm and frequency recognition at 0, 270, 1000 and 2000 Hz.",
+    "html": "<blockquote><p><strong>GUANGYAN optical power meters cover 850–1625 nm with ±5% accuracy across eight models for insertion-loss testing and field maintenance.</strong> The G1, G2, G5, G7, G9, G10, G11 and G12 offer three measurement range options between −70 and +26 dBm and frequency recognition at 0, 270, 1000 and 2000 Hz.</p></blockquote>\n<p>An optical power meter is the basic measuring instrument of fiber work. It reads the absolute optical power arriving at the end of a fiber, in dBm, and it is the meter used with a stabilized light source to measure insertion loss. This page summarizes the GUANGYAN OPM range, compares the eight models, and explains how to select the right measurement range and pair the meter with other test equipment.</p>\n<h2 id=\"1-what-the-guangyan-opm-range-covers\">1. What the GUANGYAN OPM range covers</h2>\n<p>The eight GUANGYAN optical power meters share the following published specifications:</p>\n<ul><li><strong>Standard wavelength:</strong> 850–1625 nm, covering common multimode and single-mode test wavelengths</li><li><strong>Measurement range options:</strong> −70 to +6 dBm, −70 to +10 dBm, and −50 to +26 dBm</li><li><strong>Measurement accuracy:</strong> ±5%</li><li><strong>Frequency recognition:</strong> 0, 270, 1000 and 2000 Hz, for detecting modulated signals</li><li><strong>Models:</strong> G1, G2, G5, G7, G9, G10, G11 and G12</li></ul>\n<p>The range is listed as options, so confirm which measurement range and connector type are configured for the model you order. Check the model page for the full specification.</p>\n<h2 id=\"2-model-comparison\">2. Model comparison</h2>\n<div class=\"table-wrap\"><table><thead><tr><th>Model</th><th>Standard wavelength</th><th>Measurement range (dBm)</th><th>Accuracy</th><th>Frequency recognition</th></tr></thead><tbody><tr><td>G1</td><td>850–1625 nm</td><td>−70~+6 / −70~+10 / −50~+26</td><td>±5%</td><td>0/270/1000/2000 Hz</td></tr><tr><td>G2</td><td>850–1625 nm</td><td>−70~+6 / −70~+10 / −50~+26</td><td>±5%</td><td>0/270/1000/2000 Hz</td></tr><tr><td>G5</td><td>850–1625 nm</td><td>−70~+6 / −70~+10 / −50~+26</td><td>±5%</td><td>0/270/1000/2000 Hz</td></tr><tr><td>G7</td><td>850–1625 nm</td><td>−70~+6 / −70~+10 / −50~+26</td><td>±5%</td><td>0/270/1000/2000 Hz</td></tr><tr><td>G9</td><td>850–1625 nm</td><td>−70~+6 / −70~+10 / −50~+26</td><td>±5%</td><td>0/270/1000/2000 Hz</td></tr><tr><td>G10</td><td>850–1625 nm</td><td>−70~+6 / −70~+10 / −50~+26</td><td>±5%</td><td>0/270/1000/2000 Hz</td></tr><tr><td>G11</td><td>850–1625 nm</td><td>−70~+6 / −70~+10 / −50~+26</td><td>±5%</td><td>0/270/1000/2000 Hz</td></tr><tr><td>G12</td><td>850–1625 nm</td><td>−70~+6 / −70~+10 / −50~+26</td><td>±5%</td><td>0/270/1000/2000 Hz</td></tr></tbody></table></div>\n<p>The published wavelength, range options, accuracy and frequency recognition are the same for all eight models. Differences between models, such as the measurement range configured for a particular unit, are listed on the individual model pages. See the <a href=\"/products/opm/g1-optical-power-meter\">G1 Optical Power Meter</a> and <a href=\"/products/opm/g9-optical-power-meter\">G9 Optical Power Meter</a> pages as starting points.</p>\n<h2 id=\"3-choosing-a-measurement-range\">3. Choosing a measurement range</h2>\n<p>The three range options suit different signal levels:</p>\n<ul><li><strong>−70 to +6 dBm</strong> and <strong>−70 to +10 dBm</strong> favor sensitivity at the low end, which is useful when testing long links, high split ratios or low-power receivers.</li><li><strong>−50 to +26 dBm</strong> covers higher power levels, such as transmitter outputs or amplified signals, where a more sensitive range would be overloaded.</li></ul>\n<p>Select the range that covers every power level you expect to measure on the job, with some headroom above and below. If you test both low-power receivers and high-power outputs, confirm whether the unit can switch between ranges.</p>\n<h2 id=\"4-using-an-opm-with-a-light-source\">4. Using an OPM with a light source</h2>\n<p>Insertion loss is measured by comparison:</p>\n<ol><li>Connect the <a href=\"/products/light-source\">stabilized light source</a> to the OPM through a reference patch cord and record the reference power.</li><li>Move the meter to the far end of the link under test and record the received power.</li><li>Subtract the received power from the reference power. The difference is the insertion loss in dB.</li></ol>\n<p>GUANGYAN stabilized light sources cover 1310/1550 nm, which pairs with the 850–1625 nm OPM range. Keep connectors and adapters clean, use the same wavelength for reference and test, and let the source stabilize before taking the reference reading.</p>\n<h2 id=\"5-opm-pon-power-meter-or-all-in-one-multimeter\">5. OPM, PON power meter or all-in-one multimeter</h2>\n<p>An OPM is not the only meter that reads optical power. Choose by the job:</p>\n<ul><li><strong>Standard OPM</strong> — insertion-loss testing, connector and splice verification, and transmitter output checks on a fiber you can disconnect.</li><li><strong><a href=\"/products/pon-opm\">PON optical power meter</a></strong> — pass-through measurement on a live GPON, EPON or XGS-PON link, without disconnecting subscribers.</li><li><strong><a href=\"/products/multimeter\">All-in-one fiber multimeter</a></strong> — OPM, VFL and network testing in one handheld for technicians who want fewer instruments in the bag.</li></ul>\n<p>For distance-to-fault measurement and per-event loss, an OTDR is still required.</p>\n<h2 id=\"related-products\">Related products</h2>\n<ul><li><a href=\"/products/opm/g1-optical-power-meter\">G1 Optical Power Meter</a></li><li><a href=\"/products/opm/g9-optical-power-meter\">G9 Optical Power Meter</a></li><li><a href=\"/products/light-source\">Stabilized Light Sources</a></li><li><a href=\"/products/pon-opm\">PON Optical Power Meters</a></li><li><a href=\"/products/multimeter\">All-in-One Fiber Multimeters</a></li></ul>",
+    "faq": [
+      {
+        "q": "What wavelengths do GUANGYAN optical power meters support?",
+        "a": "GUANGYAN optical power meters have a standard wavelength range of 850–1625 nm, which covers common multimode and single-mode test wavelengths. Measurement accuracy is ±5%, and frequency recognition supports 0, 270, 1000 and 2000 Hz."
+      },
+      {
+        "q": "Which measurement range should I choose for an optical power meter?",
+        "a": "Choose the range that covers all the power levels on your job. The −70 to +6 dBm and −70 to +10 dBm options favor low-power sensitivity, while the −50 to +26 dBm option covers higher power levels such as transmitter outputs. Confirm the configured range for the model you order."
+      },
+      {
+        "q": "Can an optical power meter measure insertion loss by itself?",
+        "a": "No. Insertion loss is measured by comparing a reference power with the power received through the link. Pair the OPM with a stabilized light source, take a reference reading, then measure the link and subtract the two values."
+      }
+    ],
+    "faqJsonLd": {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "@id": "https://www.iguangyan.com/products/opm#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What wavelengths do GUANGYAN optical power meters support?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "GUANGYAN optical power meters have a standard wavelength range of 850–1625 nm, which covers common multimode and single-mode test wavelengths. Measurement accuracy is ±5%, and frequency recognition supports 0, 270, 1000 and 2000 Hz."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which measurement range should I choose for an optical power meter?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Choose the range that covers all the power levels on your job. The −70 to +6 dBm and −70 to +10 dBm options favor low-power sensitivity, while the −50 to +26 dBm option covers higher power levels such as transmitter outputs. Confirm the configured range for the model you order."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can an optical power meter measure insertion loss by itself?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Insertion loss is measured by comparing a reference power with the power received through the link. Pair the OPM with a stabilized light source, take a reference reading, then measure the link and subtract the two values."
+          }
+        }
+      ]
+    },
+    "showToolkitCta": true
+  },
+  "otdr": {
+    "slug": "otdr",
+    "title": "OTDR — Optical Time-Domain Reflectometer | GUANGYAN",
+    "description": "OTDR from GUANGYAN measures fiber length, locates faults and identifies events along fiber links. One factory-direct model, low-MOQ OEM from 10 units.",
+    "url": "https://www.iguangyan.com/products/otdr",
+    "cluster": "fiber-testing",
+    "answerBlock": "An OTDR (optical time-domain reflectometer) sends test pulses into a fiber and measures the light that returns, producing a trace of distance, loss and reflections. GUANGYAN's OTDR OT reports fiber length, faults and event location; check the model specification page for its wavelengths and functions.",
+    "html": "<blockquote><p><strong>Answer block:</strong> An OTDR (optical time-domain reflectometer) sends test pulses into a fiber and measures the light that returns, producing a trace of distance, loss and reflections. GUANGYAN's OTDR OT reports fiber length, faults and event location; check the model specification page for its wavelengths and functions.</p></blockquote>\n<p>An OTDR is the measurement instrument behind link acceptance, splice evaluation and distance-to-fault troubleshooting. Unlike a visual fault locator, which shows where light escapes, an OTDR looks inside the fiber itself, so it can find faults in closures, ducts and armored cable and report exactly how far away they are.</p>\n<h2 id=\"what-an-otdr-measures\">What an OTDR measures</h2>\n<p>An OTDR launches short pulses of test light into one end of a fiber and measures the small portion of light that returns. Backscattered light comes back continuously from the glass; reflections come back in bursts from connectors and other air gaps. The instrument converts the round-trip time into distance and plots returned power in dB against distance.</p>\n<p>From that trace, an OTDR reports:</p>\n<ul><li><strong>Fiber length and event distance</strong> — where each connector, splice and the end of the fiber sits</li><li><strong>Event loss</strong> — the loss at each splice or connector, in dB</li><li><strong>Cumulative loss</strong> — the running total of loss along the link</li><li><strong>Reflectance</strong> — how strongly a connector or air gap reflects light</li><li><strong>Fiber attenuation</strong> — the baseline slope in dB per km</li></ul>\n<p>Reading the trace correctly matters as much as making the measurement. A trace shows the baseline slope, non-reflective events such as fusion splices, reflective events such as connectors, and the end of the fiber. Ghosts, gainers and dead zones can mislead a reader who does not know what to look for.</p>\n<h2 id=\"how-the-guangyan-otdr-is-positioned\">How the GUANGYAN OTDR is positioned</h2>\n<p>GUANGYAN builds one OTDR model, the <strong>OTDR OT</strong>, for fiber length, faults and event location. Its full specifications are listed on the <a href=\"/products/otdr/otdr-ot\">OTDR OT specification page</a>. Because there is a single model in the range, confirm those details there before you specify an OTDR for a job.</p>\n<p>The OTDR OT is part of the GUANGYAN fiber-testing range alongside <a href=\"/products/vfl\">visual fault locators</a>, <a href=\"/products/light-source\">stabilized light sources</a> and <a href=\"/products/opm\">optical power meters</a>. All are supplied factory-direct from Shenzhen, with low-MOQ OEM from 10 units across the range.</p>\n<h2 id=\"otdr-vs-vfl-vs-light-source-and-opm-which-tool-for-which-job\">OTDR vs VFL vs light source and OPM: which tool for which job</h2>\n<p>Different fiber tests answer different questions. Use this table to pick the right instrument before you open a case.</p>\n<div class=\"table-wrap\"><table><thead><tr><th>Test requirement</th><th>Recommended instrument</th><th>What it gives you</th></tr></thead><tbody><tr><td>Distance to a break, splice or connector</td><td>OTDR</td><td>Event distance, event loss and reflectance</td></tr><tr><td>Link acceptance record</td><td>OTDR</td><td>A trace and event table for the handover file</td></tr><tr><td>Quick visual check of a bend or broken patch cord</td><td>VFL</td><td>A visible glow at the fault point</td></tr><tr><td>End-to-end insertion loss</td><td>Stabilized light source + optical power meter</td><td>Loss in dB across the link</td></tr><tr><td>Live GPON, EPON or XGS-PON power check</td><td><a href=\"/products/pon-opm\">PON optical power meter</a></td><td>Downstream and upstream power without disconnecting subscribers</td></tr><tr><td>Splice or connector loss verification at turn-up</td><td>OTDR</td><td>Per-event loss compared with the specification</td></tr></tbody></table></div>\n<p>Many field crews carry both an OTDR and a VFL. The VFL finds visible faults in seconds; the OTDR produces the measurement and the record.</p>\n<h2 id=\"quick-procedure-for-an-otdr-test\">Quick procedure for an OTDR test</h2>\n<ol><li><strong>Confirm the link is isolated.</strong> OTDR testing is normally done on dark fiber; follow the operator's test plan and never disconnect live traffic without authorization.</li><li><strong>Clean the connectors.</strong> Wipe the launch cable, the receive cable and the link connectors before connecting.</li><li><strong>Connect a launch cable.</strong> A launch cable places the first connector of the link outside the instrument's dead zone so it can be measured.</li><li><strong>Set the test parameters.</strong> Check the wavelength, pulse width, distance range and fiber index on the instrument against the fiber and the test plan.</li><li><strong>Run the test and read the event table.</strong> Walk the events from left to right: distance, type, event loss, reflectance and cumulative loss.</li><li><strong>Compare with the specification.</strong> Accept or flag each event against the project's loss limits, then save and label the trace.</li></ol>\n<h2 id=\"related-categories\">Related categories</h2>\n<ul><li><a href=\"/products/otdr/otdr-ot\">OTDR OT</a> — the GUANGYAN OTDR model specification page</li><li><a href=\"/products/vfl\">Visual Fault Locators (VFL)</a> — 8 models for break and bend detection</li><li><a href=\"/products/light-source\">Stabilized Light Sources</a> — 1310/1550 nm sources for insertion-loss testing</li><li><a href=\"/products/opm\">Optical Power Meters</a> — 850–1625 nm, ±5% accuracy</li></ul>",
+    "faq": [
+      {
+        "q": "What does an OTDR measure?",
+        "a": "An OTDR measures fiber length and the location of events along the fiber. It reports the distance to each connector, splice and the fiber end, the loss at each event, cumulative loss, reflectance and fiber attenuation. The result is a trace and an event table used for link acceptance and troubleshooting."
+      },
+      {
+        "q": "Can an OTDR test a live PON?",
+        "a": "No. An OTDR is normally used on isolated, dark fiber; connecting it to a live PON port interferes with traffic and is not a valid test. For live GPON, EPON or XGS-PON checks, use a pass-through PON optical power meter that measures without disconnecting subscribers."
+      },
+      {
+        "q": "What is the difference between an OTDR and a VFL?",
+        "a": "A VFL sends visible light so you can see a break or bend glow at the fault, but it does not measure distance or loss. An OTDR measures backscattered light and reports distance, event loss and reflectance, so it can find faults inside closures and armored cable and produce a link record."
+      }
+    ],
+    "faqJsonLd": {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "@id": "https://www.iguangyan.com/products/otdr#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What does an OTDR measure?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "An OTDR measures fiber length and the location of events along the fiber. It reports the distance to each connector, splice and the fiber end, the loss at each event, cumulative loss, reflectance and fiber attenuation. The result is a trace and an event table used for link acceptance and troubleshooting."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can an OTDR test a live PON?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. An OTDR is normally used on isolated, dark fiber; connecting it to a live PON port interferes with traffic and is not a valid test. For live GPON, EPON or XGS-PON checks, use a pass-through PON optical power meter that measures without disconnecting subscribers."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the difference between an OTDR and a VFL?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A VFL sends visible light so you can see a break or bend glow at the fault, but it does not measure distance or loss. An OTDR measures backscattered light and reports distance, event loss and reflectance, so it can find faults inside closures and armored cable and produce a link record."
+          }
+        }
+      ]
+    },
+    "showToolkitCta": true
+  },
+  "pon-opm": {
+    "slug": "pon-opm",
+    "title": "PON Optical Power Meters — GPON & XGS-PON | GUANGYAN",
+    "description": "Pass-through PON optical power meters for live GPON, EPON and XGS-PON networks. 2 GUANGYAN models for non-intrusive power checks, factory-direct.",
+    "url": "https://www.iguangyan.com/products/pon-opm",
+    "cluster": "pon-maintenance",
+    "answerBlock": "A PON optical power meter is a pass-through instrument that measures downstream and upstream power on live GPON, EPON and XGS-PON networks without disconnecting subscribers. GUANGYAN offers 2 PON power meter models, the P1 and P2, for access-network commissioning and maintenance.",
+    "html": "<blockquote><p><strong>Answer block:</strong> A PON optical power meter is a pass-through instrument that measures downstream and upstream power on live GPON, EPON and XGS-PON networks without disconnecting subscribers. GUANGYAN offers 2 PON power meter models, the P1 and P2, for access-network commissioning and maintenance.</p></blockquote>\n<p>Access-network maintenance teams need to read optical power on fibers that are carrying live subscriber traffic. A standard optical power meter requires the fiber to be disconnected, which drops every customer on that splitter. A pass-through PON optical power meter is inserted inline and measures the PON channels while the service stays up.</p>\n<h2 id=\"what-a-pon-optical-power-meter-does\">What a PON optical power meter does</h2>\n<p>A PON optical power meter is placed in the signal path between two connectors, with an optical pass-through path so that traffic continues to flow. The meter separates and reports the relevant PON wavelengths:</p>\n<ul><li><strong>Downstream power</strong> — the continuous signal from the OLT toward the ONUs</li><li><strong>Upstream power</strong> — the burst-mode signal from the ONUs back toward the OLT</li></ul>\n<p>Because it reports downstream and upstream channels, the meter lets a technician check the optical power at the OLT side, at a splitter or at the subscriber end without interrupting service. It is used for commissioning new PON ports, verifying splitter inputs and outputs, and troubleshooting power problems on live access networks.</p>\n<h2 id=\"why-pass-through-matters-on-a-live-network\">Why pass-through matters on a live network</h2>\n<p>On a PON, one distribution fiber feeds a splitter that serves many subscribers. Disconnecting that fiber to connect a terminal power meter takes all of those subscribers offline — often an unacceptable outage just to take a reading.</p>\n<p>A pass-through meter avoids that. It is inserted inline, measures while traffic passes through, and is removed when the reading is recorded. That makes it the right instrument for scheduled maintenance, commissioning checks and fault diagnosis on live GPON, EPON and XGS-PON networks.</p>\n<h2 id=\"gpon-vs-xgs-pon-wavelengths-the-meter-must-read\">GPON vs XGS-PON: wavelengths the meter must read</h2>\n<p>GPON and XGS-PON use different wavelength bands, so the meter must cover the channels of the technology on the port. The table below shows the standard bands for reference; check the model specification page for the exact channels your meter supports.</p>\n<div class=\"table-wrap\"><table><thead><tr><th>Item</th><th>GPON</th><th>XGS-PON</th></tr></thead><tbody><tr><td>Downstream band</td><td>1490 nm</td><td>1577 nm</td></tr><tr><td>Upstream band</td><td>1310 nm</td><td>1270 nm</td></tr><tr><td>Typical use of a PON meter</td><td>OLT, splitter and ONU power checks on live GPON</td><td>OLT, splitter and ONU power checks on live XGS-PON</td></tr><tr><td>Coexistence on one ODN</td><td>Can share an ODN with XGS-PON</td><td>Can share an ODN with GPON</td></tr></tbody></table></div>\n<p>If a network carries both technologies, confirm that the meter reports both channel groups at the same test point.</p>\n<h2 id=\"the-guangyan-pon-power-meter-models\">The GUANGYAN PON power meter models</h2>\n<p>GUANGYAN builds two pass-through PON power meters for GPON, EPON and XGS-PON live-network maintenance:</p>\n<ul><li><strong><a href=\"/products/pon-opm/p1-pon-optical-power-meter\">P1 PON Optical Power Meter</a></strong> — check the specification page for its full specifications.</li><li><strong><a href=\"/products/pon-opm/p2-pon-optical-power-meter\">P2 PON Optical Power Meter</a></strong> — check the specification page for its full specifications.</li></ul>\n<p>The two models differ in specification, so compare their pages before choosing. For ordering, retail starts at 1 piece and OEM customization starts at 10 pieces, with custom logo, boot screen and housing color available. GUANGYAN is the independent brand of Shenzhen Kaiteng Communication Co., Ltd., a manufacturer in Shenzhen since 2013, with 3 years warranty and remote technical support.</p>\n<h2 id=\"pon-power-meter-vs-standard-opm-vs-otdr\">PON power meter vs standard OPM vs OTDR</h2>\n<div class=\"table-wrap\"><table><thead><tr><th>Test need</th><th>Instrument</th><th>Connection</th><th>What it tells you</th></tr></thead><tbody><tr><td>Live GPON or XGS-PON power check</td><td>PON optical power meter</td><td>Inline pass-through</td><td>Downstream and upstream power without an outage</td></tr><tr><td>Isolated fiber, patch cord or splitter on the bench</td><td><a href=\"/products/opm\">Optical power meter</a></td><td>Terminal, fiber disconnected</td><td>Absolute power at the selected wavelength</td></tr><tr><td>Distance to a fault or event loss on the distribution fiber</td><td><a href=\"/products/otdr\">OTDR</a></td><td>Terminal, link isolated</td><td>Event distance, loss and reflectance</td></tr><tr><td>Visible break or tight bend in a cord or tray</td><td><a href=\"/products/vfl\">Visual fault locator</a></td><td>Terminal, dark fiber</td><td>Visible glow at the fault</td></tr></tbody></table></div>\n<p>A standard OPM measures power at a selected wavelength but is a terminal instrument — it normally requires disconnecting the fiber. The PON power meter is the instrument for live access-network work; the OPM and OTDR remain the tools for isolated fibers, bench testing and link measurement.</p>\n<h2 id=\"related-categories\">Related categories</h2>\n<ul><li><a href=\"/products/pon-opm/p1-pon-optical-power-meter\">P1 PON Optical Power Meter</a> — check the specification page</li><li><a href=\"/products/pon-opm/p2-pon-optical-power-meter\">P2 PON Optical Power Meter</a> — check the specification page</li><li><a href=\"/products/opm\">Optical Power Meters</a> — 850–1625 nm, ±5% accuracy</li><li><a href=\"/products/otdr\">OTDR</a> — fiber length, faults and event location</li></ul>",
+    "faq": [
+      {
+        "q": "What is a PON optical power meter used for?",
+        "a": "A PON optical power meter is used to measure downstream and upstream optical power on live GPON, EPON and XGS-PON networks. It is inserted inline as a pass-through instrument, so technicians can check power at the OLT, splitter or subscriber end without disconnecting the fiber and dropping service."
+      },
+      {
+        "q": "Can one PON power meter test both GPON and XGS-PON?",
+        "a": "It can if it supports both channel groups: 1490 nm and 1310 nm for GPON, and 1577 nm and 1270 nm for XGS-PON. GUANGYAN's P1 and P2 PON power meters are designed for GPON, EPON and XGS-PON live networks. Check each model specification page for its exact wavelength channels."
+      },
+      {
+        "q": "Can I use a regular optical power meter on a live PON?",
+        "a": "A regular optical power meter is a terminal instrument: it usually requires disconnecting the fiber, which interrupts service for every subscriber on the splitter. For live GPON, EPON or XGS-PON testing without an outage, use a pass-through PON optical power meter and keep the standard OPM for isolated fibers and bench work."
+      }
+    ],
+    "faqJsonLd": {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "@id": "https://www.iguangyan.com/products/pon-opm#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is a PON optical power meter used for?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A PON optical power meter is used to measure downstream and upstream optical power on live GPON, EPON and XGS-PON networks. It is inserted inline as a pass-through instrument, so technicians can check power at the OLT, splitter or subscriber end without disconnecting the fiber and dropping service."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can one PON power meter test both GPON and XGS-PON?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It can if it supports both channel groups: 1490 nm and 1310 nm for GPON, and 1577 nm and 1270 nm for XGS-PON. GUANGYAN's P1 and P2 PON power meters are designed for GPON, EPON and XGS-PON live networks. Check each model specification page for its exact wavelength channels."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I use a regular optical power meter on a live PON?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A regular optical power meter is a terminal instrument: it usually requires disconnecting the fiber, which interrupts service for every subscriber on the splitter. For live GPON, EPON or XGS-PON testing without an outage, use a pass-through PON optical power meter and keep the standard OPM for isolated fibers and bench work."
+          }
+        }
+      ]
+    },
+    "showToolkitCta": true
+  },
+  "rangefinder-telescope": {
+    "slug": "rangefinder-telescope",
+    "title": "Rangefinder Telescopes — 6X HD Monoculars",
+    "description": "6X HD rangefinder monoculars with IP65 protection, 905nm Class 1 laser and up to 2000m range. Compare GUANGYAN C01 and C02 and request a quote.",
+    "url": "https://www.iguangyan.com/products/rangefinder-telescope",
+    "cluster": "laser-measurement",
+    "answerBlock": "GUANGYAN rangefinder telescopes are 6X HD rangefinder monoculars with IP65 protection and a 905 nm Class 1 laser. The category lists two models, C01 and C02, measuring in metres or yards, with a category range up to 2000 m. They are built for seeing and measuring distant outdoor targets.",
+    "html": "<blockquote><p><strong>Answer block:</strong> GUANGYAN rangefinder telescopes are 6X HD rangefinder monoculars with IP65 protection and a 905 nm Class 1 laser. The category lists two models, C01 and C02, measuring in metres or yards, with a category range up to 2000 m. They are built for seeing and measuring distant outdoor targets.</p></blockquote>\n<p>Rangefinder telescopes combine a monocular with a laser rangefinder, so the operator can see a distant target and read its distance in one view. They belong to GUANGYAN's laser measurement range and are separate from the fiber optic test equipment. This page compares the two available models and explains how to choose.</p>\n<h2 id=\"what-a-rangefinder-telescope-is-for\">What a rangefinder telescope is for</h2>\n<p>A standard handheld laser rangefinder needs the target surface to be visible and easy to aim at. Outdoors, when the target is far away, magnification makes the difference: the monocular brings the subject closer while a reticle marks the aiming point for the laser.</p>\n<p>Typical uses include:</p>\n<ul><li><strong>Long-range outdoor distance estimation</strong> at sites where targets are well beyond easy viewing distance.</li><li><strong>Field observation</strong> where the operator needs to view and range the same target.</li><li><strong>Outdoor project work</strong> where a compact monocular instrument is preferred to carrying separate binoculars and a meter.</li></ul>\n<p>The sight picture is the key advantage. 6X HD optics let the user identify and aim at the target before taking the measurement, which is why the category exists alongside plain handheld laser rangefinders.</p>\n<h2 id=\"c01-and-c02-at-a-glance\">C01 and C02 at a glance</h2>\n<p>Both GUANGYAN models list the same core published specifications at category level. The table below shows the per-model facts from the published listings.</p>\n<div class=\"table-wrap\"><table><thead><tr><th>Model</th><th>Optics</th><th>Protection grade</th><th>Laser wavelength</th><th>Laser class</th><th>Units</th><th>Full specifications</th></tr></thead><tbody><tr><td>C01</td><td>6X HD (category)</td><td>IP65</td><td>905 nm</td><td>Class 1</td><td>m / yard</td><td><a href=\"/products/rangefinder-telescope/c01-rangefinder-telescope\">C01 specs</a></td></tr><tr><td>C02</td><td>6X HD (category)</td><td>IP65</td><td>905 nm</td><td>Class 1</td><td>m / yard</td><td><a href=\"/products/rangefinder-telescope/c02-rangefinder-telescope\">C02 specs</a></td></tr></tbody></table></div>\n<p>The category page summarises the range as <strong>up to 2000 m</strong> and the optics as <strong>6X HD rangefinder monoculars</strong>. Range and magnification can differ between models, so confirm the exact figures on the model specification page before ordering rather than assuming the category summary applies equally to both.</p>\n<h2 id=\"how-to-choose\">How to choose</h2>\n<ol><li><strong>Start with the range you need.</strong> The category summary states up to 2000 m. Confirm the figure for the specific model you select on its specification page.</li><li><strong>Check the protection grade.</strong> Both C01 and C02 list IP65. This is higher than the IP54 rating on the handheld laser rangefinders, and suits outdoor conditions with dust and water exposure. Do not treat IP65 as permission to submerge the instrument.</li><li><strong>Confirm the units.</strong> Both models list metres (M) and yards (Y). If your team needs inches or feet, compare with the <a href=\"/products/laser-rangefinder\">laser rangefinders</a>, which list m / in / ft.</li><li><strong>Note the laser classification.</strong> Both models list a 905 nm laser and Class 1 classification. Observe the safety instructions supplied with the instrument.</li><li><strong>Match the tool to the task.</strong> For interior layout at short range, a handheld distance meter such as the <a href=\"/products/laser-rangefinder/j1-laser-range-finder\">J1 laser range finder</a> is the more direct choice. Use a rangefinder telescope when long-range viewing is part of the job.</li></ol>\n<h2 id=\"ordering-moq-and-oem\">Ordering, MOQ and OEM</h2>\n<p>Rangefinder telescopes are supplied factory-direct from GUANGYAN in Shenzhen. Retail orders start at <strong>1 piece</strong>, and OEM orders start at <strong>10 pieces</strong> with custom logo, boot screen and housing color. Products carry a <strong>3 years warranty</strong> with remote technical support. Payment options are T/T, Alibaba Trade Assurance and PayPal. Send your model, quantity and customization needs through the <a href=\"/contact\">contact page</a> for a quotation; GUANGYAN states a response time within 24 hours.</p>\n<h2 id=\"related-pages\">Related pages</h2>\n<ul><li><a href=\"/products/laser-rangefinder\">Laser Range Finders</a> — 4 handheld distance meters, ±2 mm, IP54</li><li><a href=\"/products/rangefinder-telescope/c01-rangefinder-telescope\">C01 Rangefinder Telescope</a></li><li><a href=\"/products/rangefinder-telescope/c02-rangefinder-telescope\">C02 Rangefinder Telescope</a></li><li><a href=\"/products/laser-rangefinder/j1-laser-range-finder\">J1 Laser Range Finder</a></li></ul>",
+    "faq": [
+      {
+        "q": "What is the difference between the C01 and C02 rangefinder telescopes?",
+        "a": "Both models list a 905 nm laser, Class 1 classification, IP65 protection and metres or yards as units. The category summary describes 6X HD rangefinder monoculars with a range up to 2000 m. Because range and optics can vary by model, check each model specification page for the exact differences."
+      },
+      {
+        "q": "What is the measuring range of GUANGYAN rangefinder telescopes?",
+        "a": "The category summary lists a range up to 2000 m. Confirm the exact range for the C01 or C02 on its individual specification page, and do not assume the category maximum applies to both models."
+      },
+      {
+        "q": "What is the minimum order quantity for rangefinder telescopes?",
+        "a": "Retail orders start at 1 piece. OEM orders start at 10 pieces and can include custom logo, boot screen and housing color. GUANGYAN is factory-direct from Shenzhen since 2013, with a 3 years warranty and remote technical support."
+      }
+    ],
+    "faqJsonLd": {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "@id": "https://www.iguangyan.com/products/rangefinder-telescope#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is the difference between the C01 and C02 rangefinder telescopes?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Both models list a 905 nm laser, Class 1 classification, IP65 protection and metres or yards as units. The category summary describes 6X HD rangefinder monoculars with a range up to 2000 m. Because range and optics can vary by model, check each model specification page for the exact differences."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the measuring range of GUANGYAN rangefinder telescopes?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The category summary lists a range up to 2000 m. Confirm the exact range for the C01 or C02 on its individual specification page, and do not assume the category maximum applies to both models."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the minimum order quantity for rangefinder telescopes?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Retail orders start at 1 piece. OEM orders start at 10 pieces and can include custom logo, boot screen and housing color. GUANGYAN is factory-direct from Shenzhen since 2013, with a 3 years warranty and remote technical support."
+          }
+        }
+      ]
+    },
+    "showToolkitCta": false
+  },
+  "transceiver": {
+    "slug": "transceiver",
+    "title": "Fiber Optic Transceivers — RJ45 to SC Media Converters",
+    "description": "Fiber Optic Transceiver SFQ from GUANGYAN: RJ45 copper to SC fiber media converter up to 1000Mbps. See interfaces, dimensions, LEDs and request a quote.",
+    "url": "https://www.iguangyan.com/products/transceiver",
+    "cluster": "fiber-testing",
+    "answerBlock": "GUANGYAN's Fiber Optic Transceiver SFQ is a media converter bridging RJ45 copper twisted-pair cable and SC fiber, with a data rate up to 1000 Mbps. It measures 95 × 73 × 25 mm, weighs 124 g and has PWR, SC and LAN indicator LEDs. It is a single-model category for copper-to-fiber connection.",
+    "html": "<blockquote><p><strong>Answer block:</strong> GUANGYAN's Fiber Optic Transceiver SFQ is a media converter bridging RJ45 copper twisted-pair cable and SC fiber, with a data rate up to 1000 Mbps. It measures 95 × 73 × 25 mm, weighs 124 g and has PWR, SC and LAN indicator LEDs. It is a single-model category for copper-to-fiber connection.</p></blockquote>\n<p>The Fiber Optic Transceiver SFQ converts between electrical Ethernet on twisted-pair copper and optical signaling on fiber. This category page covers the single GUANGYAN model, its published specifications, and how to plan its place in a network link.</p>\n<h2 id=\"what-the-fiber-optic-transceiver-sfq-is-for\">What the Fiber Optic Transceiver SFQ is for</h2>\n<p>The SFQ bridges two different cable types in one compact unit: an RJ45 port for copper twisted-pair cable and an SC port for fiber. It is typically used when equipment with a copper Ethernet port needs to be connected over a fiber run, or when a short copper segment has to be extended onto fiber.</p>\n<p>Typical situations include:</p>\n<ul><li>Extending an Ethernet connection beyond the reach of copper cabling using fiber.</li><li>Connecting copper-port equipment to an existing fiber link.</li><li>Adding a fiber segment to a small network where media conversion is needed.</li><li>Troubleshooting and test setups where copper and fiber interfaces must meet.</li></ul>\n<p>The published data rate for the SFQ is <strong>up to 1000 Mbps</strong>, covering Fast Ethernet and Gigabit-class links.</p>\n<h2 id=\"fiber-optic-transceiver-sfq-specifications\">Fiber Optic Transceiver SFQ specifications</h2>\n<div class=\"table-wrap\"><table><thead><tr><th>Specification</th><th>Value</th></tr></thead><tbody><tr><td>Model</td><td>Fiber Optic Transceiver SFQ</td></tr><tr><td>Copper interface</td><td>Twisted-pair cable: RJ45</td></tr><tr><td>Fiber interface</td><td>SC</td></tr><tr><td>Data rate</td><td>Up to 1000 Mbps</td></tr><tr><td>Indicators</td><td>LED: PWR, SC, LAN</td></tr><tr><td>Product size</td><td>95 × 73 × 25 mm</td></tr><tr><td>Product weight</td><td>124 g</td></tr></tbody></table></div>\n<p>Full details are published on the <a href=\"/products/transceiver/fiber-optic-transceiver-sfq\">SFQ model page</a>. Before ordering, confirm that the fiber type and connector requirements of your link match the SC interface, and check the model page for any additional specifications.</p>\n<h2 id=\"how-it-fits-with-other-fiber-tools\">How it fits with other fiber tools</h2>\n<p>The transceiver is an active network component; it is not a test instrument. In practice it is used alongside GUANGYAN's fiber test tools during installation and maintenance.</p>\n<div class=\"table-wrap\"><table><thead><tr><th>Equipment</th><th>Role</th><th>GUANGYAN category</th></tr></thead><tbody><tr><td>Fiber optic transceiver</td><td>Converts between RJ45 copper and SC fiber</td><td><a href=\"/products/transceiver\">Fiber Optic Transceivers</a></td></tr><tr><td>Network tester</td><td>Cable tracing, wire-map and PoE live testing</td><td><a href=\"/products/network-tester\">Network Testers</a></td></tr><tr><td>All-in-one fiber multimeter</td><td>OPM, VFL and network test in one handheld</td><td><a href=\"/products/multimeter\">Fiber Multimeters</a></td></tr><tr><td>Optical fiber identifier</td><td>Confirms which fiber is live and its direction</td><td><a href=\"/products/fiber-identifier\">Optical Fiber Identifiers</a></td></tr></tbody></table></div>\n<p>A common sequence is to confirm the copper cabling with a network tester, convert to fiber with the SFQ, and verify the fiber link with an optical power meter or visual fault locator where needed.</p>\n<h2 id=\"ordering-moq-and-oem\">Ordering, MOQ and OEM</h2>\n<p>GUANGYAN supplies the Fiber Optic Transceiver SFQ factory-direct from Shenzhen. Retail orders start at <strong>1 piece</strong>, and OEM orders start at <strong>10 pieces</strong> with custom logo, boot screen and housing color. Products carry a <strong>3 years warranty</strong> with remote technical support. Payment options are T/T, Alibaba Trade Assurance and PayPal. For pricing and availability, use the <a href=\"/contact\">contact page</a>; GUANGYAN states a response time within 24 hours.</p>\n<h2 id=\"related-pages\">Related pages</h2>\n<ul><li><a href=\"/products/transceiver/fiber-optic-transceiver-sfq\">Fiber Optic Transceiver SFQ</a> — full specifications</li><li><a href=\"/products/network-tester\">Network Testers</a> — cable tracing, wire-map and PoE testing</li><li><a href=\"/products/multimeter\">All-in-One Fiber Multimeters</a> — OPM, VFL and network test</li><li><a href=\"/products/fiber-identifier\">Optical Fiber Identifiers</a> — live-fiber identification</li></ul>",
+    "faq": [
+      {
+        "q": "What interfaces does the Fiber Optic Transceiver SFQ provide?",
+        "a": "The SFQ provides an RJ45 port for twisted-pair copper cable and an SC port for fiber. It lists a data rate up to 1000 Mbps, LED indicators for PWR, SC and LAN, a size of 95 × 73 × 25 mm and a weight of 124 g."
+      },
+      {
+        "q": "What data rate does the SFQ support?",
+        "a": "The published specification is up to 1000 Mbps. Check the model specification page for full details and confirm that your link requirements match the RJ45 and SC interfaces."
+      },
+      {
+        "q": "What is the minimum order quantity for GUANGYAN transceivers?",
+        "a": "Retail orders start at 1 piece. OEM orders start at 10 pieces and can include custom logo, boot screen and housing color. GUANGYAN is factory-direct from Shenzhen since 2013, with a 3 years warranty and remote technical support."
+      }
+    ],
+    "faqJsonLd": {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "@id": "https://www.iguangyan.com/products/transceiver#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What interfaces does the Fiber Optic Transceiver SFQ provide?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The SFQ provides an RJ45 port for twisted-pair copper cable and an SC port for fiber. It lists a data rate up to 1000 Mbps, LED indicators for PWR, SC and LAN, a size of 95 × 73 × 25 mm and a weight of 124 g."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What data rate does the SFQ support?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The published specification is up to 1000 Mbps. Check the model specification page for full details and confirm that your link requirements match the RJ45 and SC interfaces."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the minimum order quantity for GUANGYAN transceivers?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Retail orders start at 1 piece. OEM orders start at 10 pieces and can include custom logo, boot screen and housing color. GUANGYAN is factory-direct from Shenzhen since 2013, with a 3 years warranty and remote technical support."
+          }
+        }
+      ]
+    },
+    "showToolkitCta": false
+  },
+  "vfl": {
+    "slug": "vfl",
+    "title": "Visual Fault Locators (VFL) — 8 Models | GUANGYAN",
+    "description": "Visual fault locators from GUANGYAN: 8 red and green laser models for fast fiber break and bend detection. Factory-direct since 2013, low-MOQ OEM.",
+    "url": "https://www.iguangyan.com/products/vfl",
+    "cluster": "fiber-testing",
+    "answerBlock": "A visual fault locator sends visible red or green laser light into a fiber so technicians can see breaks, tight bends and damaged connectors as a bright glow. GUANGYAN offers 8 VFL models for fast fiber fault finding during installation, splicing and maintenance.",
+    "html": "<blockquote><p><strong>Answer block:</strong> A visual fault locator sends visible red or green laser light into a fiber so technicians can see breaks, tight bends and damaged connectors as a bright glow. GUANGYAN offers 8 VFL models for fast fiber fault finding during installation, splicing and maintenance.</p></blockquote>\n<p>A visual fault locator (VFL) is the quickest way to see where a fiber has been bent, kinked or broken. Because the test light is visible, the technician finds the fault by looking along the cable rather than by interpreting a measurement. It is a first-line tool for FTTH installers, ISP maintenance crews and anyone who works on patch cords, splice trays and drop cables.</p>\n<h2 id=\"what-a-visual-fault-locator-does\">What a visual fault locator does</h2>\n<p>A VFL launches visible laser light into one end of a fiber. Where the fiber is intact, the light stays in the glass until it reaches the far end. Where the fiber is bent below its bend-radius limit, cracked, broken or badly terminated at a connector, part of the light escapes and the coating or jacket glows at that point.</p>\n<p>VFLs are designed for <strong>fiber break and bend detection</strong>. They are not measuring instruments: they do not report distance, loss in dB or an event list. They are used alongside an OTDR for distance-to-fault measurement and an optical power meter for loss testing.</p>\n<h2 id=\"how-to-choose-the-right-vfl\">How to choose the right VFL</h2>\n<p>The eight GUANGYAN models differ in wavelength, output power, power source and controls. Rather than comparing model names alone, use the decision points below and open the model specification page for the full figures.</p>\n<div class=\"table-wrap\"><table><thead><tr><th>Decision point</th><th>What to compare on the specification page</th><th>Models to compare</th></tr></thead><tbody><tr><td>Laser colour</td><td>Whether the model offers a red or green laser wavelength, and the exact wavelength in nm</td><td><a href=\"/products/vfl/b3-visual-fault-locator\">B3</a>, <a href=\"/products/vfl/b5s-visual-fault-locator\">B5S</a></td></tr><tr><td>Output power</td><td>The output power options or rating listed for the model</td><td><a href=\"/products/vfl/b1-visual-fault-locator\">B1</a>, <a href=\"/products/vfl/b3-visual-fault-locator\">B3</a></td></tr><tr><td>Power source</td><td>Battery type and power supply listed for the model</td><td><a href=\"/products/vfl/b5s-visual-fault-locator\">B5S</a></td></tr><tr><td>Controls and modes</td><td>Continuous and pulsed output, and any additional modes listed for the model</td><td><a href=\"/products/vfl/b3-visual-fault-locator\">B3</a>, <a href=\"/products/vfl/b5s-visual-fault-locator\">B5S</a></td></tr></tbody></table></div>\n<p>In general, green visible light is easier for the human eye to see than red light at the same output, which helps in bright ambient light or on long routes. Red is the traditional VFL colour. GUANGYAN's VFL range includes both red and green laser options; confirm the wavelength on the model page before ordering.</p>\n<h2 id=\"the-guangyan-vfl-lineup\">The GUANGYAN VFL lineup</h2>\n<p>The VFL range contains eight models: B1, B2, B3, B3A, B3S, B4, B5 and B5S. Each model has its own specification page listing wavelength, output power, power supply and functions. Open the <a href=\"/products/vfl/b1-visual-fault-locator\">B1</a>, <a href=\"/products/vfl/b3-visual-fault-locator\">B3</a> or <a href=\"/products/vfl/b5s-visual-fault-locator\">B5S</a> page to see how the specifications are presented, then check the page for the model you plan to order.</p>\n<ul><li><strong>B1 and B2</strong> — models in the range; check the specification pages for output and power source.</li><li><strong>B3 and B3A</strong> — models in the range; compare wavelength options and controls on the specification pages.</li><li><strong>B3S, B4, B5 and B5S</strong> — models in the range; compare output, power supply and modes on each specification page.</li></ul>\n<h2 id=\"where-a-vfl-fits-in-a-fiber-tool-kit\">Where a VFL fits in a fiber tool kit</h2>\n<p>A VFL is usually the first instrument a technician picks up when a link fails, because it answers a basic question in seconds: is there a visible physical fault on this cord or drop?</p>\n<ul><li><strong>Patch cords and pigtails</strong> — find kinks, crushed connectors and broken fibers in a rack.</li><li><strong>Splice trays and closures</strong> — find tight bend radii before they become high-loss points.</li><li><strong>Drop cables and subscriber premises</strong> — locate damage along exposed cable runs.</li><li><strong>Pre-check before measurement</strong> — confirm there is no obvious visual fault before spending time on an OTDR trace or a power meter.</li></ul>\n<p>A VFL has limits. Visible light may not escape from buried, armored or opaque cable, so it can miss faults that an OTDR will find. It also cannot measure distance or loss. For those jobs, pair it with an <a href=\"/products/otdr\">OTDR</a>. For crews that want fewer instruments, an <a href=\"/products/multimeter\">all-in-one fiber multimeter</a> combines optical power measurement, VFL and network testing in one handheld. GUANGYAN fusion splicers also include an integrated OPM and VFL.</p>\n<h2 id=\"related-categories\">Related categories</h2>\n<ul><li><a href=\"/products/otdr\">OTDR</a> — fiber length, faults and event location</li><li><a href=\"/products/multimeter\">All-in-One Fiber Multimeters</a> — OPM, VFL and network test in one handheld</li><li>Optical Power Meters — 850–1625 nm, ±5% accuracy, for insertion-loss and power measurement</li></ul>",
+    "faq": [
+      {
+        "q": "What is a visual fault locator used for?",
+        "a": "A VFL is used to find visible fiber faults such as breaks, tight bends, kinks and damaged connectors. It sends red or green laser light into the fiber, and light escaping at the fault shows as a bright glow. It is a fast first-line check, not a measuring instrument."
+      },
+      {
+        "q": "Should I choose a red or a green VFL?",
+        "a": "Green light is generally easier for the human eye to see than red at the same output, which can help in bright ambient light. Red is the traditional VFL colour. GUANGYAN offers both red and green laser options across its VFL range; check the wavelength listed on each model specification page."
+      },
+      {
+        "q": "Can a VFL measure the distance to a fault?",
+        "a": "No. A VFL only shows where light is escaping; it does not measure distance, loss or reflectance. If you need distance to a fault, event losses or a link record, use an OTDR. A VFL is best for quick visual checks on patch cords, trays and drop cables."
+      }
+    ],
+    "faqJsonLd": {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "@id": "https://www.iguangyan.com/products/vfl#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is a visual fault locator used for?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A VFL is used to find visible fiber faults such as breaks, tight bends, kinks and damaged connectors. It sends red or green laser light into the fiber, and light escaping at the fault shows as a bright glow. It is a fast first-line check, not a measuring instrument."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Should I choose a red or a green VFL?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Green light is generally easier for the human eye to see than red at the same output, which can help in bright ambient light. Red is the traditional VFL colour. GUANGYAN offers both red and green laser options across its VFL range; check the wavelength listed on each model specification page."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can a VFL measure the distance to a fault?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. A VFL only shows where light is escaping; it does not measure distance, loss or reflectance. If you need distance to a fault, event losses or a link record, use an OTDR. A VFL is best for quick visual checks on patch cords, trays and drop cables."
+          }
+        }
+      ]
+    },
+    "showToolkitCta": true
+  }
+}
