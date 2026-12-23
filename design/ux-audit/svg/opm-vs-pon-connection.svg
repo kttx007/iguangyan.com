@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="svgTitle svgDesc">
+<title id="svgTitle">Standard OPM vs pass-through PON power meter connection setup</title>
+<desc id="svgDesc">Wiring comparison showing how a standard optical power meter terminates a dark fiber for single-wavelength reading, while a pass-through PON power meter sits inline between OLT and ONT to separate live upstream and downstream wavelengths.</desc>
+
+  <rect width="1200" height="760" fill="#FFFFFF"/>
+  <rect x="0" y="0" width="1200" height="8" fill="#1B5AA8"/>
+  <text x="48" y="60" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="30" font-weight="bold" fill="#0F2743" text-anchor="start">Standard OPM vs Pass-Through PON Power Meter</text>
+  <text x="48" y="92" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="19" font-weight="normal" fill="#475569" text-anchor="start">Connection topology: single-port terminated measurement vs dual-port inline live PON monitoring</text>
+  <rect x="1000" y="34" width="152" height="38" rx="19" fill="#EFF6FF"/>
+  <text x="1076" y="61" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="18" font-weight="bold" fill="#1B5AA8" text-anchor="middle">GUANGYAN</text>
+  <line x1="48" y1="112" x2="1152" y2="112" stroke="#E2E8F0" stroke-width="1.5"/>
+
+  <!-- Top Band: Standard OPM -->
+  <rect x="48" y="136" width="1104" height="224" rx="14" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.8"/>
+  <rect x="72" y="156" width="330" height="36" rx="18" fill="#EFF6FF"/>
+  <text x="237" y="181" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="18" font-weight="bold" fill="#1B5AA8" text-anchor="middle">1 · Standard OPM (Offline / Terminated)</text>
+
+  <!-- Source -> Fiber -> OPM -->
+  <rect x="72" y="214" width="230" height="88" rx="10" fill="#12243D"/>
+  <text x="187" y="252" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="20" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Light Source</text>
+  <text x="187" y="282" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="18" font-weight="normal" fill="#BFDBFE" text-anchor="middle">1310 / 1550 nm CW</text>
+
+  <line x1="302" y1="258" x2="544" y2="258" stroke="#1B5AA8" stroke-width="4"/>
+  <polygon points="544,250 560,258 544,266" fill="#1B5AA8"/>
+  <text x="424" y="244" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="18" font-weight="bold" fill="#1B5AA8" text-anchor="middle">Dark Fiber Under Test</text>
+
+  <rect x="562" y="214" width="250" height="88" rx="10" fill="#1B5AA8"/>
+  <text x="687" y="252" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="20" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Standard OPM</text>
+  <text x="687" y="282" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="18" font-weight="normal" fill="#DBEAFE" text-anchor="middle">GUANGYAN G7 / G11</text>
+
+  <rect x="836" y="206" width="292" height="106" rx="10" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <text x="854" y="236" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="18" font-weight="bold" fill="#0F2743" text-anchor="start">• Single broadband port</text>
+  <text x="854" y="266" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="18" font-weight="normal" fill="#475569" text-anchor="start">• Sums all wavelengths</text>
+  <text x="854" y="296" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="18" font-weight="normal" fill="#B45309" text-anchor="start">• Disconnects live ONT</text>
+
+  <text x="72" y="340" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="18" font-weight="normal" fill="#475569" text-anchor="start">Best for: acceptance insertion-loss testing (850-1625 nm) before turning subscribers on.</text>
+
+  <!-- Bottom Band: Pass-Through PON Meter -->
+  <rect x="48" y="382" width="1104" height="250" rx="14" fill="#EFF6FF" stroke="#1B5AA8" stroke-width="2"/>
+  <rect x="72" y="402" width="380" height="36" rx="18" fill="#1B5AA8"/>
+  <text x="262" y="427" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="18" font-weight="bold" fill="#FFFFFF" text-anchor="middle">2 · Pass-Through PON Meter (Live Inline)</text>
+
+  <!-- OLT <-> PON Meter <-> ONT -->
+  <rect x="72" y="464" width="190" height="96" rx="10" fill="#12243D"/>
+  <text x="167" y="504" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="21" font-weight="bold" fill="#FFFFFF" text-anchor="middle">OLT</text>
+  <text x="167" y="534" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="18" font-weight="normal" fill="#BFDBFE" text-anchor="middle">1490 / 1577 nm</text>
+
+  <!-- Bi-directional Arrows Left -->
+  <line x1="262" y1="494" x2="404" y2="494" stroke="#1B5AA8" stroke-width="3.5"/>
+  <polygon points="404,486 420,494 404,502" fill="#1B5AA8"/>
+  <line x1="420" y1="530" x2="278" y2="530" stroke="#B45309" stroke-width="3.5"/>
+  <polygon points="278,522 262,530 278,538" fill="#B45309"/>
+  <text x="340" y="482" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="18" font-weight="bold" fill="#1B5AA8" text-anchor="middle">Down</text>
+  <text x="340" y="556" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="18" font-weight="bold" fill="#B45309" text-anchor="middle">Up Burst</text>
+
+  <!-- PON Meter Center -->
+  <rect x="422" y="454" width="356" height="116" rx="12" fill="#FFFFFF" stroke="#1B5AA8" stroke-width="2.5"/>
+  <text x="600" y="490" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="21" font-weight="bold" fill="#1B5AA8" text-anchor="middle">PON Meter (P1 / P2)</text>
+  <text x="600" y="520" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="18" font-weight="bold" fill="#0F2743" text-anchor="middle">WDM Filter · Dual Inline Ports</text>
+  <text x="600" y="548" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="18" font-weight="normal" fill="#15803D" text-anchor="middle">Measures 1310 / 1490 / 1550 / XGS</text>
+
+  <!-- Bi-directional Arrows Right -->
+  <line x1="778" y1="494" x2="920" y2="494" stroke="#1B5AA8" stroke-width="3.5"/>
+  <polygon points="920,486 936,494 920,502" fill="#1B5AA8"/>
+  <line x1="936" y1="530" x2="794" y2="530" stroke="#B45309" stroke-width="3.5"/>
+  <polygon points="794,522 778,530 794,538" fill="#B45309"/>
+  <text x="856" y="482" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="18" font-weight="bold" fill="#1B5AA8" text-anchor="middle">Pass-Thru</text>
+  <text x="856" y="556" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="18" font-weight="bold" fill="#B45309" text-anchor="middle">1310 / 1270</text>
+
+  <!-- ONT -->
+  <rect x="938" y="464" width="190" height="96" rx="10" fill="#12243D"/>
+  <text x="1033" y="504" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="21" font-weight="bold" fill="#FFFFFF" text-anchor="middle">ONT / ONU</text>
+  <text x="1033" y="534" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="18" font-weight="normal" fill="#DCFCE7" text-anchor="middle">Stays Online</text>
+
+  <text x="72" y="610" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="18" font-weight="bold" fill="#0F2743" text-anchor="start">Best for: live GPON / XGS-PON activation &amp; troubleshooting without dropping active subscribers.</text>
+
+  <!-- Footer Strip -->
+  <rect x="48" y="656" width="1104" height="72" rx="12" fill="#12243D"/>
+  <text x="600" y="700" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="19" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Why a standard OPM fails on live PON: it cannot detect ONT burst-mode upstream light (1310 / 1270 nm).</text>
+</svg>

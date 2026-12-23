@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="774" viewBox="0 0 1200 774" role="img" aria-labelledby="svgTitle svgDesc">
+<title id="svgTitle">GPON and XGS-PON live test points and instruments</title>
+<desc id="svgDesc">PON topology with wavelengths 1490, 1310, 1577, 1270 nm and three test locations for PON power meter, OPM with light source, and VFL or OTDR.</desc>
+<defs>
+  <pattern id="hatch" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <rect width="10" height="10" fill="#F1F5F9"/>
+    <line x1="0" y1="0" x2="0" y2="10" stroke="#64748B" stroke-width="4"/>
+  </pattern>
+</defs>
+
+  <rect width="1200" height="100%" fill="#FFFFFF"/>
+  <rect x="0" y="0" width="1200" height="8" fill="#1B5AA8"/>
+  <text x="48" y="60" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="30" font-weight="bold" fill="#0F2743" text-anchor="start">GPON / XGS-PON Wavelengths &amp; Test Points</text>
+  <text x="48" y="92" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="19" font-weight="normal" fill="#475569" text-anchor="start">PON meter inline on live links · OPM+source offline · VFL/OTDR on dark fiber</text>
+  <rect x="1000" y="34" width="152" height="38" rx="19" fill="#EFF6FF"/>
+  <text x="1076" y="61" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="18" font-weight="bold" fill="#1B5AA8" text-anchor="middle">GUANGYAN</text>
+  <line x1="48" y1="112" x2="1152" y2="112" stroke="#E2E8F0" stroke-width="1.5"/>
+
+<rect x="48" y="132" width="266" height="46" rx="8" fill="#EFF6FF" stroke="#1B5AA8" stroke-opacity="0.4"/>
+<text x="181" y="163" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="19" font-weight="bold" fill="#1B5AA8" text-anchor="middle">GPON Down 1490 nm</text>
+<rect x="326" y="132" width="266" height="46" rx="8" fill="#F0F9FF" stroke="#075985" stroke-opacity="0.4"/>
+<text x="459" y="163" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="19" font-weight="bold" fill="#075985" text-anchor="middle">GPON Up 1310 nm</text>
+<rect x="604" y="132" width="266" height="46" rx="8" fill="#FFFBEB" stroke="#B45309" stroke-opacity="0.4"/>
+<text x="737" y="163" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="19" font-weight="bold" fill="#B45309" text-anchor="middle">XGS Down 1577 nm</text>
+<rect x="882" y="132" width="266" height="46" rx="8" fill="#F1F5F9" stroke="#475569" stroke-opacity="0.4"/>
+<text x="1015" y="163" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="19" font-weight="bold" fill="#475569" text-anchor="middle">XGS Up 1270 nm</text>
+<rect x="48" y="210" width="332" height="150" rx="12" fill="#F8FAFC" stroke="#1B5AA8" stroke-width="2"/>
+<rect x="48" y="210" width="332" height="44" rx="12" fill="#12243D"/>
+<text x="66" y="241" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="22" font-weight="bold" fill="#FFFFFF" text-anchor="start">OLT</text>
+<text x="214" y="296" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="19" font-weight="bold" fill="#0F2743" text-anchor="middle">Transmit: 1490 / 1577 nm</text>
+<text x="214" y="326" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="18" font-weight="normal" fill="#475569" text-anchor="middle">Receive: 1310 / 1270 nm</text>
+<text x="214" y="386" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="18" font-weight="bold" fill="#1B5AA8" text-anchor="middle">CO / Central Office</text>
+<rect x="420" y="210" width="332" height="150" rx="12" fill="#F8FAFC" stroke="#1B5AA8" stroke-width="2"/>
+<rect x="420" y="210" width="332" height="44" rx="12" fill="#12243D"/>
+<text x="438" y="241" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="22" font-weight="bold" fill="#FFFFFF" text-anchor="start">PLC Splitter 1:8 / 1:32</text>
+<text x="586" y="296" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="19" font-weight="bold" fill="#0F2743" text-anchor="middle">Splits optical power;</text>
+<text x="586" y="326" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="18" font-weight="normal" fill="#475569" text-anchor="middle">fixed dB loss per stage</text>
+<text x="586" y="386" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="18" font-weight="bold" fill="#1B5AA8" text-anchor="middle">Outside Plant (ODN)</text>
+<rect x="820" y="210" width="332" height="150" rx="12" fill="#F8FAFC" stroke="#1B5AA8" stroke-width="2"/>
+<rect x="820" y="210" width="332" height="44" rx="12" fill="#12243D"/>
+<text x="838" y="241" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="22" font-weight="bold" fill="#FFFFFF" text-anchor="start">ONT / ONU</text>
+<text x="986" y="296" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="19" font-weight="bold" fill="#0F2743" text-anchor="middle">Receive: 1490 / 1577 nm</text>
+<text x="986" y="326" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="18" font-weight="normal" fill="#475569" text-anchor="middle">Transmit: 1310 / 1270 nm</text>
+<text x="986" y="386" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="18" font-weight="bold" fill="#1B5AA8" text-anchor="middle">Subscriber Premises</text>
+<line x1="380" y1="275" x2="420" y2="275" stroke="#1B5AA8" stroke-width="4"/>
+<line x1="752" y1="275" x2="820" y2="275" stroke="#1B5AA8" stroke-width="4"/>
+
+
+
+<circle cx="398" cy="275" r="17" fill="#B45309"/>
+<text x="398" y="282" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="18" font-weight="bold" fill="#FFFFFF" text-anchor="middle">T1</text>
+<circle cx="786" cy="275" r="17" fill="#B45309"/>
+<text x="786" y="282" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="18" font-weight="bold" fill="#FFFFFF" text-anchor="middle">T2</text>
+<circle cx="1140" cy="340" r="17" fill="#B45309"/>
+<text x="1140" y="347" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="18" font-weight="bold" fill="#FFFFFF" text-anchor="middle">T3</text>
+<line x1="1152" y1="340" x2="1123" y2="340" stroke="#B45309" stroke-width="3"/>
+<rect x="48" y="412" width="352" height="272" rx="12" fill="#EFF6FF" stroke="#1B5AA8" stroke-opacity="0.3"/>
+<text x="68" y="448" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="20" font-weight="bold" fill="#1B5AA8" text-anchor="start">Live PON (T1 / T2 / T3)</text>
+<text x="68" y="482" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="21" font-weight="bold" fill="#0F2743" text-anchor="start">PON Meter (P1 / P2)</text>
+<text x="68" y="522" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="18" font-weight="normal" fill="#0F2743" text-anchor="start">Inline at feed-in,</text>
+<text x="68" y="546" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="18" font-weight="normal" fill="#0F2743" text-anchor="start">post-split or drop.</text>
+<text x="68" y="574" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="18" font-weight="normal" fill="#0F2743" text-anchor="start">1490/1577 &amp; 1310/1270 nm</text>
+<text x="68" y="598" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="18" font-weight="normal" fill="#0F2743" text-anchor="start">together.</text>
+<text x="68" y="626" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="18" font-weight="normal" fill="#0F2743" text-anchor="start">No interruption to live</text>
+<text x="68" y="650" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="18" font-weight="normal" fill="#0F2743" text-anchor="start">users.</text>
+<rect x="424" y="412" width="352" height="272" rx="12" fill="#F8FAFC" stroke="#075985" stroke-opacity="0.3"/>
+<text x="444" y="448" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="20" font-weight="bold" fill="#075985" text-anchor="start">Offline Dark Fiber</text>
+<text x="444" y="482" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="21" font-weight="bold" fill="#0F2743" text-anchor="start">OPM + Light Source</text>
+<text x="444" y="522" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="18" font-weight="normal" fill="#0F2743" text-anchor="start">Measure insertion loss at</text>
+<text x="444" y="546" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="18" font-weight="normal" fill="#0F2743" text-anchor="start">1310/1550.</text>
+<text x="444" y="574" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="18" font-weight="normal" fill="#0F2743" text-anchor="start">Compare with link loss</text>
+<text x="444" y="598" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="18" font-weight="normal" fill="#0F2743" text-anchor="start">budget.</text>
+<text x="444" y="626" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="18" font-weight="normal" fill="#0F2743" text-anchor="start">Never mix with live PON</text>
+<text x="444" y="650" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="18" font-weight="normal" fill="#0F2743" text-anchor="start">readings.</text>
+<rect x="800" y="412" width="352" height="272" rx="12" fill="#DCFCE7" stroke="#15803D" stroke-opacity="0.3"/>
+<text x="820" y="448" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="20" font-weight="bold" fill="#15803D" text-anchor="start">No Light / Break</text>
+<text x="820" y="482" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="21" font-weight="bold" fill="#0F2743" text-anchor="start">VFL or OTDR OT</text>
+<text x="820" y="522" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="18" font-weight="normal" fill="#0F2743" text-anchor="start">VFL glow: short-span bend or</text>
+<text x="820" y="546" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="18" font-weight="normal" fill="#0F2743" text-anchor="start">break.</text>
+<text x="820" y="574" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="18" font-weight="normal" fill="#0F2743" text-anchor="start">OTDR: distance-to-fault &amp;</text>
+<text x="820" y="598" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="18" font-weight="normal" fill="#0F2743" text-anchor="start">splice loss.</text>
+<text x="820" y="626" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="18" font-weight="normal" fill="#0F2743" text-anchor="start">Isolate from live OLT before</text>
+<text x="820" y="650" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="18" font-weight="normal" fill="#0F2743" text-anchor="start">testing.</text>
+<rect x="48" y="704" width="1104" height="46" rx="8" fill="#12243D"/>
+<text x="600" y="734" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="19" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Never inject VFL light into live PON ports; use a wavelength-isolating PON meter.</text>
+</svg>

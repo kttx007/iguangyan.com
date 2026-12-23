@@ -293,13 +293,16 @@ def write_jsonld(out_dir: Path, arts: list[dict]) -> None:
 
 def write_sitemap(path: Path, audit: dict, arts: list[dict]) -> None:
     audit_date = (audit.get("summary", {}).get("generated_at") or "")[:10] or "2026-12-22"
-    entries = [(pg["url"], audit_date) for pg in audit.get("pages", [])]
     latest = max([a["updated"] or a["date"] for a in arts], default=audit_date)
-    entries.append((f"{BASE}/blog", latest))
-    entries += [(a["canonical"], a["updated"] or a["date"]) for a in arts]
+    seen: dict[str, str] = {}
+    for pg in audit.get("pages", []):
+        seen[pg["url"]] = audit_date
+    seen[f"{BASE}/blog"] = latest
+    for a in arts:
+        seen[a["canonical"]] = a["updated"] or a["date"]
     lines = ['<?xml version="1.0" encoding="UTF-8"?>',
              '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
-    for url, lm in entries:
+    for url, lm in seen.items():
         lines += ["  <url>", f"    <loc>{escape(url)}</loc>", f"    <lastmod>{lm}</lastmod>", "  </url>"]
     lines += ["</urlset>", ""]
     path.write_text("\n".join(lines), encoding="utf-8")

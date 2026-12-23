@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T14:50:47Z",
+  "generatedAt": "2026-12-23T15:26:42Z",
   "counts": {
     "blogs": 14,
     "categories": 13,
-    "seoMeta": 64
+    "seoMeta": 80
   },
   "sha256": {
-    "blog-posts.json": "6c11942ff9f574d249432bad4a75c3677175ddbb81aacc731210b0163c37ed85",
-    "category-content.json": "192690758d05aaf68cf3e20ea68c522a568597a98d7aadc97ddf27537b5c8b20",
-    "seo-meta.json": "d9a017ccdc4d9d3572327a155336c76c3d4122f6b0200f993913ff1fda3a74af"
+    "blog-posts.json": "8e391c3664dcd6becb3c1c7313f35d3750dc5e9c8ba14170722026d8ea845dd4",
+    "category-content.json": "7fe8a808c92b975d5a7f2ae34ffef979ad77d2a719bc8b1dbc151570d44d5518",
+    "seo-meta.json": "1ef4419e3c4e7384f5ae94338e9bfd5673ef1f10962885cf1084e0bea2c3fa82"
   }
 }

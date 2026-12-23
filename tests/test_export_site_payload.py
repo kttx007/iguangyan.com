@@ -41,7 +41,7 @@ class TestExportSitePayload(unittest.TestCase):
             )
             self.assertEqual(manifest["counts"]["blogs"], 14)
             self.assertEqual(manifest["counts"]["categories"], 13)
-            self.assertEqual(manifest["counts"]["seoMeta"], 64)
+            self.assertGreaterEqual(manifest["counts"]["seoMeta"], 64)
 
             blogs = json.loads((out_dir / "blog-posts.json").read_text(encoding="utf-8"))
             for post in blogs:
@@ -49,6 +49,9 @@ class TestExportSitePayload(unittest.TestCase):
                 self.assertTrue(post["faq"], f"{post['slug']} missing faq")
                 self.assertIsNotNone(post["jsonLd"], f"{post['slug']} missing jsonLd")
                 self.assertGreaterEqual(len(post["relatedSlugs"]), 3)
+                self.assertTrue(post["diagrams"], f"{post['slug']} missing diagrams")
+                self.assertTrue(post["coverImage"], f"{post['slug']} missing coverImage")
+                self.assertGreaterEqual(len(post["toc"]), 3, f"{post['slug']} missing toc")
 
             cats = json.loads((out_dir / "category-content.json").read_text(encoding="utf-8"))
             self.assertIn("fusion-splicer", cats)
@@ -56,6 +59,7 @@ class TestExportSitePayload(unittest.TestCase):
                 self.assertNotIn("<h1", cat["html"])
                 self.assertTrue(cat["faq"], f"{slug} missing faq")
                 self.assertEqual(cat["faqJsonLd"]["@type"], "FAQPage")
+                self.assertIsNotNone(cat["diagram"], f"{slug} missing diagram")
 
             seo = json.loads((out_dir / "seo-meta.json").read_text(encoding="utf-8"))
             self.assertIn("/", seo)

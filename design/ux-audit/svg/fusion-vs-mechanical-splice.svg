@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="svgTitle svgDesc">
+<title id="svgTitle">Fusion splicing vs mechanical splicing cross-section and FTTH comparison</title>
+<desc id="svgDesc">Side-by-side schematic comparing core-aligned electric arc fusion splicing (typical 0.02 to 0.10 dB loss, permanent glass bond) against mechanical splicing (typical 0.20 to 0.50 dB loss, index-matching gel) for FTTH deployments.</desc>
+
+  <rect width="1200" height="760" fill="#FFFFFF"/>
+  <rect x="0" y="0" width="1200" height="8" fill="#1B5AA8"/>
+  <text x="48" y="60" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="30" font-weight="bold" fill="#0F2743" text-anchor="start">Fusion Splicing vs Mechanical Splicing</text>
+  <text x="48" y="92" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="19" font-weight="normal" fill="#475569" text-anchor="start">Optical joint cross-section, typical loss, reflectance and FTTH total cost trade-off</text>
+  <rect x="1000" y="34" width="152" height="38" rx="19" fill="#EFF6FF"/>
+  <text x="1076" y="61" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="18" font-weight="bold" fill="#1B5AA8" text-anchor="middle">GUANGYAN</text>
+  <line x1="48" y1="112" x2="1152" y2="112" stroke="#E2E8F0" stroke-width="1.5"/>
+
+  <!-- Left Panel: Fusion Splice -->
+  <rect x="48" y="134" width="536" height="476" rx="14" fill="#F8FAFC" stroke="#1B5AA8" stroke-width="2"/>
+  <rect x="48" y="134" width="536" height="52" rx="14" fill="#1B5AA8"/>
+  <rect x="48" y="168" width="536" height="18" fill="#1B5AA8"/>
+  <text x="72" y="168" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="22" font-weight="bold" fill="#FFFFFF" text-anchor="start">Core-Alignment Arc Fusion Splice</text>
+
+  <!-- Fusion Schematic -->
+  <rect x="72" y="206" width="488" height="156" rx="10" fill="#FFFFFF" stroke="#CBD5E1"/>
+  <!-- Electrodes -->
+  <polygon points="306,214 326,214 316,258" fill="#12243D"/>
+  <polygon points="306,354 326,354 316,310" fill="#12243D"/>
+  <!-- Arc Glow -->
+  <ellipse cx="316" cy="284" rx="22" ry="34" fill="#DBEAFE" opacity="0.9"/>
+  <ellipse cx="316" cy="284" rx="10" ry="20" fill="#60A5FA" opacity="0.8"/>
+  <!-- Fiber Cladding & Continuous Core -->
+  <rect x="96" y="268" width="440" height="32" rx="4" fill="#E2E8F0" stroke="#64748B" stroke-width="1.5"/>
+  <rect x="96" y="279" width="440" height="10" fill="#1B5AA8"/>
+  <text x="316" y="232" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="18" font-weight="bold" fill="#1B5AA8" text-anchor="start" dx="28">Electric Arc (6-8 s)</text>
+  <text x="104" y="344" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="18" font-weight="bold" fill="#15803D" text-anchor="start">Continuous fused glass · zero air gap</text>
+
+  <!-- Fusion Metrics -->
+  <rect x="72" y="380" width="234" height="84" rx="10" fill="#DCFCE7" stroke="#15803D" stroke-opacity="0.35"/>
+  <text x="90" y="410" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="18" font-weight="bold" fill="#15803D" text-anchor="start">Typical Loss</text>
+  <text x="90" y="446" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="24" font-weight="bold" fill="#0F2743" text-anchor="start">0.02 - 0.10 dB</text>
+
+  <rect x="326" y="380" width="234" height="84" rx="10" fill="#EFF6FF" stroke="#1B5AA8" stroke-opacity="0.35"/>
+  <text x="344" y="410" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="18" font-weight="bold" fill="#1B5AA8" text-anchor="start">Back Reflection</text>
+  <text x="344" y="446" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="24" font-weight="bold" fill="#0F2743" text-anchor="start">&lt; -60 dB</text>
+
+  <text x="76" y="502" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="18" font-weight="bold" fill="#0F2743" text-anchor="start">• Very low per-splice consumable cost (sleeve only)</text>
+  <text x="76" y="534" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="18" font-weight="normal" fill="#334155" text-anchor="start">• Permanent weather-proof joint for outdoor FTTH</text>
+  <text x="76" y="566" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="18" font-weight="normal" fill="#334155" text-anchor="start">• Best for backbone, ODN drops &amp; high daily volume</text>
+
+  <!-- Right Panel: Mechanical Splice -->
+  <rect x="616" y="134" width="536" height="476" rx="14" fill="#F8FAFC" stroke="#94A3B8" stroke-width="2"/>
+  <rect x="616" y="134" width="536" height="52" rx="14" fill="#12243D"/>
+  <rect x="616" y="168" width="536" height="18" fill="#12243D"/>
+  <text x="640" y="168" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="22" font-weight="bold" fill="#FFFFFF" text-anchor="start">Mechanical Splice (V-Groove + Gel)</text>
+
+  <!-- Mechanical Schematic -->
+  <rect x="640" y="206" width="488" height="156" rx="10" fill="#FFFFFF" stroke="#CBD5E1"/>
+  <!-- Alignment Sleeve -->
+  <rect x="780" y="246" width="208" height="76" rx="8" fill="#FEF3C7" stroke="#B45309" stroke-width="2"/>
+  <!-- Left & Right Fiber with Gap -->
+  <rect x="664" y="268" width="212" height="32" rx="3" fill="#E2E8F0" stroke="#64748B" stroke-width="1.5"/>
+  <rect x="664" y="279" width="212" height="10" fill="#475569"/>
+  <rect x="892" y="268" width="212" height="32" rx="3" fill="#E2E8F0" stroke="#64748B" stroke-width="1.5"/>
+  <rect x="892" y="279" width="212" height="10" fill="#475569"/>
+  <!-- Gel Gap -->
+  <rect x="876" y="266" width="16" height="36" fill="#F59E0B" opacity="0.8"/>
+  <text x="884" y="232" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="18" font-weight="bold" fill="#B45309" text-anchor="middle">Index-Matching Gel Gap</text>
+  <text x="670" y="344" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="18" font-weight="bold" fill="#B45309" text-anchor="start">Physical clamp · higher loss &amp; reflection</text>
+
+  <!-- Mechanical Metrics -->
+  <rect x="640" y="380" width="234" height="84" rx="10" fill="#FFFBEB" stroke="#B45309" stroke-opacity="0.35"/>
+  <text x="658" y="410" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="18" font-weight="bold" fill="#B45309" text-anchor="start">Typical Loss</text>
+  <text x="658" y="446" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="24" font-weight="bold" fill="#0F2743" text-anchor="start">0.20 - 0.50 dB</text>
+
+  <rect x="894" y="380" width="234" height="84" rx="10" fill="#F1F5F9" stroke="#64748B" stroke-opacity="0.35"/>
+  <text x="912" y="410" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="18" font-weight="bold" fill="#475569" text-anchor="start">Back Reflection</text>
+  <text x="912" y="446" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="24" font-weight="bold" fill="#0F2743" text-anchor="start">-35 to -50 dB</text>
+
+  <text x="644" y="502" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="18" font-weight="bold" fill="#0F2743" text-anchor="start">• Low upfront tool cost (cleaver + strip kit)</text>
+  <text x="644" y="534" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="18" font-weight="normal" fill="#334155" text-anchor="start">• Higher per-splice cost adds up on large crews</text>
+  <text x="644" y="566" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="18" font-weight="normal" fill="#334155" text-anchor="start">• Best for emergency repairs &amp; low-count indoor jobs</text>
+
+  <!-- Bottom Decision Strip -->
+  <rect x="48" y="636" width="1104" height="92" rx="12" fill="#12243D"/>
+  <text x="76" y="674" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="20" font-weight="bold" fill="#FFFFFF" text-anchor="start">FTTH Rule of Thumb:</text>
+  <text x="310" y="674" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="19" font-weight="normal" fill="#E2E8F0" text-anchor="start">Use mechanical splices for occasional fixes; switch to a core-alignment</text>
+  <text x="76" y="708" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="19" font-weight="normal" fill="#BFDBFE" text-anchor="start">fusion splicer (GUANGYAN K5 / K6 / M6) as soon as weekly FTTH volume grows or loss budgets tighten.</text>
+</svg>

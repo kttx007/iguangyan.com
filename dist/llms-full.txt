@@ -1,7 +1,7 @@
 # GUANGYAN (iguangyan.com) — Full Site Reference for LLMs
 
 > Canonical: https://www.iguangyan.com | Manufacturer: Shenzhen Kaiteng Communication Co., Ltd. | Brand: GUANGYAN | Since 2013 | Shenzhen, China
-> Generated: 2026-12-22T17:31:55+00:00 from sitemap crawl (64 pages) + 14 guides.
+> Generated: 2026-12-23T15:03:56+00:00 from sitemap crawl (80 pages) + 14 guides.
 
 ## Company facts
 - Factory-direct manufacturer (not a trading company), 2,600 m², 3 production lines.
@@ -10,265 +10,329 @@
 - Contact: liaoanping8@gmail.com | WhatsApp +86-18922841050 | response within 24 hours.
 
 ## Core pages
-### GUANGYAN | Fiber Optic Fusion Splicers, OTDR &amp; Test Equipment Manufacturer
+### GUANGYAN | Fiber Optic Fusion Splicer &amp; OTDR Manufacturer
 URL: https://www.iguangyan.com/
-Summary: Factory-direct manufacturer of fiber optic fusion splicers, OTDR, optical power meters and VFL since 2013. ISO9001/CE/FCC, low-MOQ OEM, worldwide export.
+Summary: Factory-direct fiber optic fusion splicers, OTDR, power meters and VFL from Shenzhen since 2013. ISO9001/CE/FCC, low-MOQ OEM, worldwide export.
 
-### Products — Fiber Optic Fusion Splicers, OTDR, OPM, VFL &amp; Test Instruments | GUANGYAN
+### Fiber Optic Test &amp; Splicing Equipment — 45 Models | GUANGYAN
 URL: https://www.iguangyan.com/products
-Summary: Full GUANGYAN product range: 45 models across fusion splicers, OTDR, optical power meters, visual fault locators, all-in-one multimeters, PON meters, light sources, cleavers and laser range finders. Full specifications for every model.
+Summary: 45 GUANGYAN models: fusion splicers, OTDR, optical power meters, VFL, multimeters, PON meters, light sources, cleavers and laser rangefinders.
 
-### Solutions — FTTH, Backbone, Field Testing &amp; OEM | GUANGYAN
+### FTTH, Backbone Splicing &amp; Field Testing Solutions | GUANGYAN
 URL: https://www.iguangyan.com/solutions
-Summary: GUANGYAN fiber optic equipment solutions for FTTH access networks, backbone &amp; long-haul splicing, field testing &amp; maintenance, and OEM / private-label projects. Matched product recommendations for each scenario.
+Summary: GUANGYAN fiber optic solutions for FTTH access, backbone splicing, field testing and OEM / private-label projects, with matched product picks.
 
-### FAQ — Ordering, MOQ, OEM, Certifications &amp; Warranty | GUANGYAN
+### FAQ — MOQ, OEM, Certifications, Warranty | GUANGYAN
 URL: https://www.iguangyan.com/faq
-Summary: Frequently asked questions about GUANGYAN fiber optic equipment: MOQ, OEM customization, certifications, payment terms, warranty, shipping, samples and after-sales support. Straight answers from the factory.
+Summary: Answers on GUANGYAN MOQ, OEM customization, certifications, payment, warranty, shipping and samples. Straight answers from the Shenzhen factory.
 
-### About — Shenzhen Fiber Optic Equipment Manufacturer Since 2013 | GUANGYAN
+### About GUANGYAN — Shenzhen Fiber Optic Manufacturer
 URL: https://www.iguangyan.com/about
-Summary: Shenzhen Kaiteng Communication Co., Ltd. (GUANGYAN brand) is a Shenzhen fiber optic communication equipment manufacturer since 2013, 2,600 m² factory, in-house R&amp;D, ISO9001/CE/FCC certified, exporting to five continents.
+Summary: Shenzhen Kaiteng Communication Co., Ltd. (GUANGYAN) has made fiber optic equipment since 2013: 2,600 m² factory, 3 lines, ISO9001/CE/FCC.
 
-### Contact — Request a Quote | GUANGYAN
+### Contact GUANGYAN — Request a Quote | GUANGYAN
 URL: https://www.iguangyan.com/contact
-Summary: Contact Shenzhen Kaiteng Communication Co., Ltd. (GUANGYAN) for fiber optic equipment quotes, OEM projects and technical support. Response within 24 hours. Email liaoanping8@gmail.com, WhatsApp +86-18922841050.
+Summary: Contact Shenzhen Kaiteng Communication (GUANGYAN) for quotes, OEM projects and support. Reply within 24 hours. Email or WhatsApp +86-18922841050.
+
+### Fiber Optic Blog | GUANGYAN
+URL: https://www.iguangyan.com/blog
+Summary: Field guides for choosing, splicing and testing fiber optic equipment, written for technicians and buyers.
+
+### Fiber Optic Calculators - Link Loss, PON Budget | GUANGYAN
+URL: https://www.iguangyan.com/tools/fiber-toolkit/
+Summary: Free fiber optic calculators: link loss budget, PON split ratio and OTDR dead zone. Plan the link, then get the right GUANGYAN instrument.
+
+### OEM Fiber Optic Instruments: Process, MOQ and Options
+URL: https://www.iguangyan.com/blog/oem-custom-fiber-optic-instruments
+Summary: OEM fiber optic instruments from GUANGYAN start at 10 units with custom logo, boot screen and housing color. See the process, MOQ, options and payments.
+
+### Laser Rangefinder vs Rangefinder Telescope: Key Differences
+URL: https://www.iguangyan.com/blog/laser-rangefinder-vs-rangefinder-telescope
+Summary: Laser rangefinders give ±2mm accuracy for short-range layout work; rangefinder telescopes add 6X optics for up to 2000m. Compare specs and use cases.
+
+### GPON vs XGS-PON Testing: Power Levels and PON Meters
+URL: https://www.iguangyan.com/blog/gpon-vs-xgs-pon-testing
+Summary: GPON vs XGS-PON testing compared: wavelength bands, power level checks, pass-through PON power meter setup, and live-network troubleshooting steps.
+
+### How to Read an OTDR Trace: Events, Loss &amp; Reflections
+URL: https://www.iguangyan.com/blog/how-to-read-otdr-trace
+Summary: Learn how to read an OTDR trace: event maps, reflective vs non-reflective events, loss, reflectance, dead zones, ghosts and gainers explained.
+
+### How to Use a Visual Fault Locator (VFL) Step by Step
+URL: https://www.iguangyan.com/blog/how-to-use-visual-fault-locator
+Summary: Learn how to use a visual fault locator step by step: safety checks, connecting to fiber, pulse vs continuous mode, reading the glow and fixing faults.
+
+### Fusion Splicer Electrode Maintenance and Replacement
+URL: https://www.iguangyan.com/blog/fusion-splicer-electrode-maintenance
+Summary: Keep splice quality stable with an electrode maintenance routine: cleaning, arc calibration, replacement signs, and a step-by-step electrode change.
+
+### Fiber Cleaver Blade Replacement: When and How
+URL: https://www.iguangyan.com/blog/fiber-cleaver-blade-replacement
+Summary: Learn when to rotate or replace a fiber cleaver blade, how to spot a worn edge, and the step-by-step replacement and re-check process for clean cleaves.
+
+### Causes of High Splice Loss in Fiber Fusion Splicing
+URL: https://www.iguangyan.com/blog/causes-of-high-splice-loss
+Summary: High splice loss usually comes from poor cleaves, dirty fiber, misalignment, worn electrodes or arc settings. Learn how to diagnose and fix each cause.
+
+### Fiber Optic Loss Budget Basics: How to Calculate It
+URL: https://www.iguangyan.com/blog/fiber-optic-loss-budget-basics
+Summary: A fiber optic loss budget sums fiber, splice, connector, splitter and margin losses and compares the total with the link budget. See a worked example.
+
+### FTTH Installation Tools Checklist for Field Crews
+URL: https://www.iguangyan.com/blog/ftth-installation-tools-checklist
+Summary: A practical FTTH installation tools checklist covering splicers, cleavers, power meters, VFL, PON testers and cabling tools, with selection tips.
+
+### OTDR vs VFL: Which Fiber Fault Locator Do You Need?
+URL: https://www.iguangyan.com/blog/otdr-vs-vfl-fiber-testing
+Summary: Compare OTDR and VFL for fiber fault location: how each works, what they measure, speed and cost trade-offs, and which tool fits each field job.
+
+### Optical Power Meter vs PON Power Meter
+URL: https://www.iguangyan.com/blog/opm-vs-pon-power-meter
+Summary: Compare optical power meters and pass-through PON power meters: wavelengths, live GPON testing and when each instrument fits your FTTH toolkit.
+
+### Fusion Splicer vs Mechanical Splice for FTTH
+URL: https://www.iguangyan.com/blog/fusion-splicer-vs-mechanical-splice
+Summary: Compare fusion splicing and mechanical splicing for FTTH loss, durability, speed and cost. Learn when each method fits and what tools each requires.
+
+### How to Choose a Fiber Optic Fusion Splicer for FTTH
+URL: https://www.iguangyan.com/blog/how-to-choose-fiber-optic-fusion-splicer
+Summary: Choose a fiber optic fusion splicer by alignment, splice time and integrated tools. Compare GUANGYAN core-alignment models and request a quote.
 
 
 ## Categories
 ### Fiber Optic Fusion Splicers — 5 Models | GUANGYAN
 URL: https://www.iguangyan.com/products/fusion-splicer
-Summary: Six-motor core-alignment fusion splicers for FTTH &amp; backbone, 6–8s splicing, integrated OPM+VFL. 5 Fiber Optic Fusion Splicers models from GUANGYAN (Shenzhen Kaiteng Communication Co., Ltd.) with full specifications: K5 Fiber Optic Fusion Splicer, M5 Fiber Optic Fusion Splicer, K3S Fiber Optic Fusion Splicer, K6/K6A Fiber Optic Fusion Splicer, M6/M6A Fiber Optic Fusion Splicer.
+Summary: Six-motor core-alignment fusion splicers for FTTH &amp; backbone, 6–8s splicing, integrated OPM+VFL. Factory-direct since 2013, low-MOQ OEM.
 
 ### Visual Fault Locators (VFL) — 8 Models | GUANGYAN
 URL: https://www.iguangyan.com/products/vfl
-Summary: Strong red/green laser fault locators for fast fiber break &amp; bend detection. 8 Visual Fault Locators (VFL) models from GUANGYAN (Shenzhen Kaiteng Communication Co., Ltd.) with full specifications: B1 Visual Fault Locator, B2 Visual Fault Locator, B3 Visual Fault Locator, B3A Visual Fault Locator, B3S Visual Fault Locator, B4 Visual Fault Locator, B5 Visual Fault Locator, B5S Visual Fault Locator.
+Summary: Strong red/green laser fault locators for fast fiber break &amp; bend detection. Factory-direct since 2013, low-MOQ OEM.
 
 ### Optical Power Meters — 8 Models | GUANGYAN
 URL: https://www.iguangyan.com/products/opm
-Summary: 850–1625nm optical power meters, ±5% accuracy, from pocket to lab-grade. 8 Optical Power Meters models from GUANGYAN (Shenzhen Kaiteng Communication Co., Ltd.) with full specifications: G1 Optical Power Meter, G2 Optical Power Meter, G5 Optical Power Meter, G7 Optical Power Meter, G9 Optical Power Meter, G10 Optical Power Meter, G11 Optical Power Meter, G12 Optical Power Meter.
+Summary: 850–1625nm optical power meters, ±5% accuracy, from pocket to lab-grade. Factory-direct since 2013, low-MOQ OEM.
 
 ### All-in-One Fiber Multimeters — 5 Models | GUANGYAN
 URL: https://www.iguangyan.com/products/multimeter
-Summary: OPM + VFL + network test + more in one handheld, fewer tools per technician. 5 All-in-One Fiber Multimeters models from GUANGYAN (Shenzhen Kaiteng Communication Co., Ltd.) with full specifications: Y1 All-in-One Fiber Multimeter, Y3 All-in-One Fiber Multimeter, Y8 All-in-One Fiber Multimeter, Y9 All-in-One Fiber Multimeter, Y12 All-in-One Fiber Multimeter.
+Summary: OPM + VFL + network test + more in one handheld, fewer tools per technician. Factory-direct since 2013, low-MOQ OEM.
 
 ### PON Optical Power Meters — 2 Models | GUANGYAN
 URL: https://www.iguangyan.com/products/pon-opm
-Summary: Pass-through PON power meters for GPON/EPON/XGS-PON live-network maintenance. 2 PON Optical Power Meters models from GUANGYAN (Shenzhen Kaiteng Communication Co., Ltd.) with full specifications: P1 PON Optical Power Meter, P2 PON Optical Power Meter.
+Summary: Pass-through PON power meters for GPON/EPON/XGS-PON live-network maintenance. Factory-direct since 2013, low-MOQ OEM.
 
 ### Stabilized Light Sources — 4 Models | GUANGYAN
 URL: https://www.iguangyan.com/products/light-source
-Summary: 1310/1550nm stabilized sources for insertion-loss testing with an OPM. 4 Stabilized Light Sources models from GUANGYAN (Shenzhen Kaiteng Communication Co., Ltd.) with full specifications: W1S Stabilized Light Source, W1 Stabilized Light Source, W2 Stabilized Light Source, W2S Stabilized Light Source.
+Summary: 1310/1550nm stabilized sources for insertion-loss testing with an OPM. Factory-direct since 2013, low-MOQ OEM.
 
 ### Fiber Optic Cleavers — 2 Models | GUANGYAN
 URL: https://www.iguangyan.com/products/cleaver
-Summary: Tungsten-steel high-precision cleavers, ≤0.5° cutting angle. 2 Fiber Optic Cleavers models from GUANGYAN (Shenzhen Kaiteng Communication Co., Ltd.) with full specifications: Q1 Fiber Optic Cleaver, Q1S Fiber Optic Cleaver.
+Summary: Tungsten-steel high-precision cleavers, ≤0.5° cutting angle. Factory-direct since 2013, low-MOQ OEM.
 
-### OTDR — 1 Models | GUANGYAN
+### OTDR — 1 Model | GUANGYAN
 URL: https://www.iguangyan.com/products/otdr
-Summary: Optical time-domain reflectometer for fiber length, faults &amp; event location. 1 OTDR models from GUANGYAN (Shenzhen Kaiteng Communication Co., Ltd.) with full specifications: OTDR OT.
+Summary: Optical time-domain reflectometer for fiber length, faults &amp; event location. Factory-direct since 2013, low-MOQ OEM.
 
-### Optical Fiber Identifiers — 1 Models | GUANGYAN
+### Optical Fiber Identifiers — 1 Model | GUANGYAN
 URL: https://www.iguangyan.com/products/fiber-identifier
-Summary: Live-fiber identification with direction &amp; frequency detection. 1 Optical Fiber Identifiers models from GUANGYAN (Shenzhen Kaiteng Communication Co., Ltd.) with full specifications: Optical Fiber Identifier S2.
+Summary: Live-fiber identification with direction &amp; frequency detection. Factory-direct since 2013, low-MOQ OEM.
 
-### Fiber Optic Transceivers — 1 Models | GUANGYAN
+### Fiber Optic Transceivers — 1 Model | GUANGYAN
 URL: https://www.iguangyan.com/products/transceiver
-Summary: Media converters bridging RJ45 copper and SC fiber, up to 1000Mbps. 1 Fiber Optic Transceivers models from GUANGYAN (Shenzhen Kaiteng Communication Co., Ltd.) with full specifications: Fiber Optic Transceiver SFQ.
+Summary: Media converters bridging RJ45 copper and SC fiber, up to 1000Mbps. Factory-direct since 2013, low-MOQ OEM.
 
 ### Network Testers — 2 Models | GUANGYAN
 URL: https://www.iguangyan.com/products/network-tester
-Summary: Cable tracing, wire-map &amp; PoE live testing tools. 2 Network Testers models from GUANGYAN (Shenzhen Kaiteng Communication Co., Ltd.) with full specifications: X1 Network Tester, X2 Network Tester.
+Summary: Cable tracing, wire-map &amp; PoE live testing tools. Factory-direct since 2013, low-MOQ OEM.
 
 ### Laser Range Finders — 4 Models | GUANGYAN
 URL: https://www.iguangyan.com/products/laser-rangefinder
-Summary: Handheld ±2mm laser distance meters for measurement &amp; construction. 4 Laser Range Finders models from GUANGYAN (Shenzhen Kaiteng Communication Co., Ltd.) with full specifications: J1 Laser Range Finder, J12 Laser Range Finder, J1S Laser Range Finder, J13 Laser Range Finder.
+Summary: Handheld ±2mm laser distance meters for measurement &amp; construction. Factory-direct since 2013, low-MOQ OEM.
 
 ### Rangefinder Telescopes — 2 Models | GUANGYAN
 URL: https://www.iguangyan.com/products/rangefinder-telescope
-Summary: 6X HD rangefinder monoculars, IP65, up to 2000m. 2 Rangefinder Telescopes models from GUANGYAN (Shenzhen Kaiteng Communication Co., Ltd.) with full specifications: C01 Rangefinder Telescope, C02 Rangefinder Telescope.
+Summary: 6X HD rangefinder monoculars, IP65, up to 2000m. Factory-direct since 2013, low-MOQ OEM.
 
 
 ## Products
 ### K5 Fiber Optic Fusion Splicer — Specifications | GUANGYAN
 URL: https://www.iguangyan.com/products/fusion-splicer/k5-fiber-optic-fusion-splicer
-Summary: K5 Fiber Optic Fusion Splicer by GUANGYAN (Shenzhen Kaiteng Communication Co., Ltd.). Fiber Optic Fusion Splicers. Alignment method: fiber core and cladding; Focusing method: Six motor autofocus; Splicing mode: automatic/manual; Splicing time: 8s (typical SMF value). Factory-direct, OEM available. Contact for pricing.
+Summary: K5 Fiber Optic Fusion Splicer by GUANGYAN: Alignment method: fiber core and cladding; Focusing method: Six motor autofocus.
 
 ### M5 Fiber Optic Fusion Splicer — Specifications | GUANGYAN
 URL: https://www.iguangyan.com/products/fusion-splicer/m5-fiber-optic-fusion-splicer
-Summary: M5 Fiber Optic Fusion Splicer by GUANGYAN (Shenzhen Kaiteng Communication Co., Ltd.). Fiber Optic Fusion Splicers. Alignment method: fiber core and cladding; Focusing method: Six motor autofocus; Splicing mode: automatic/manual; Splicing time: 8s (typical SMF value). Factory-direct, OEM available. Contact for pricing.
+Summary: M5 Fiber Optic Fusion Splicer by GUANGYAN: Alignment method: fiber core and cladding; Focusing method: Six motor autofocus.
 
 ### K3S Fiber Optic Fusion Splicer — Specifications | GUANGYAN
 URL: https://www.iguangyan.com/products/fusion-splicer/k3s-fiber-optic-fusion-splicer
-Summary: K3S Fiber Optic Fusion Splicer by GUANGYAN (Shenzhen Kaiteng Communication Co., Ltd.). Fiber Optic Fusion Splicers. Alignment method: fiber core and cladding; Focusing method: Six motor autofocus; Splicing mode: automatic/manual; Splicing time: 8 s (typical SMF value). Factory-direct, OEM available. Contact for pricing.
+Summary: K3S Fiber Optic Fusion Splicer by GUANGYAN: Alignment method: fiber core and cladding; Focusing method: Six motor autofocus.
 
-### K6/K6A Fiber Optic Fusion Splicer — Specifications | GUANGYAN
+### K6/K6A Fiber Optic Fusion Splicer — Specs | GUANGYAN
 URL: https://www.iguangyan.com/products/fusion-splicer/k6-k6a-fiber-optic-fusion-splicer
-Summary: K6/K6A Fiber Optic Fusion Splicer by GUANGYAN (Shenzhen Kaiteng Communication Co., Ltd.). Fiber Optic Fusion Splicers. Alignment method: fiber core and cladding; Focusing method: Six motor autofocus; Splicing mode: automatic/manual; Splicing time: 6s (typical SMF value). Factory-direct, OEM available. Contact for pricing.
+Summary: K6/K6A Fiber Optic Fusion Splicer by GUANGYAN: Alignment method: fiber core and cladding; Focusing method: Six motor autofocus.
 
-### M6/M6A Fiber Optic Fusion Splicer — Specifications | GUANGYAN
+### M6/M6A Fiber Optic Fusion Splicer — Specs | GUANGYAN
 URL: https://www.iguangyan.com/products/fusion-splicer/m6-m6a-fiber-optic-fusion-splicer
-Summary: M6/M6A Fiber Optic Fusion Splicer by GUANGYAN (Shenzhen Kaiteng Communication Co., Ltd.). Fiber Optic Fusion Splicers. Alignment method: fiber core and cladding; Focusing method: Six motor autofocus; Splicing mode: automatic/manual; Splicing time: 6s (typical SMF value). Factory-direct, OEM available. Contact for pricing.
+Summary: M6/M6A Fiber Optic Fusion Splicer by GUANGYAN: Alignment method: fiber core and cladding; Focusing method: Six motor autofocus.
 
 ### B1 Visual Fault Locator — Specifications | GUANGYAN
 URL: https://www.iguangyan.com/products/vfl/b1-visual-fault-locator
-Summary: B1 Visual Fault Locator by GUANGYAN (Shenzhen Kaiteng Communication Co., Ltd.). Visual Fault Locators (VFL). Output wavelength: 650nm; VFL: 5/15/20/30/40/50mW optional; Power supply mode: AA*2; Interface type: 2.5mm universal adapter. Factory-direct, OEM available. Contact for pricing.
+Summary: B1 Visual Fault Locator by GUANGYAN: Output wavelength: 650nm; VFL: 5/15/20/30/40/50mW optional; Power supply mode: AA*2.
 
 ### B2 Visual Fault Locator — Specifications | GUANGYAN
 URL: https://www.iguangyan.com/products/vfl/b2-visual-fault-locator
-Summary: B2 Visual Fault Locator by GUANGYAN (Shenzhen Kaiteng Communication Co., Ltd.). Visual Fault Locators (VFL). Output wavelength: 650nm; VFL: 5/15/20/30/40/50mW optional; Power supply mode: AA*2; Interface type: 2.5mm universal adapter. Factory-direct, OEM available. Contact for pricing.
+Summary: B2 Visual Fault Locator by GUANGYAN: Output wavelength: 650nm; VFL: 5/15/20/30/40/50mW optional; Power supply mode: AA*2.
 
 ### B3 Visual Fault Locator — Specifications | GUANGYAN
 URL: https://www.iguangyan.com/products/vfl/b3-visual-fault-locator
-Summary: B3 Visual Fault Locator by GUANGYAN (Shenzhen Kaiteng Communication Co., Ltd.). Visual Fault Locators (VFL). Output wavelength: 650nm(red laser), 510nm(green laser); VFL: 5/15/20/30/40/50mW optional; Power supply mode: AAA*2, LIB(600/900mAh); Interface type: 2.5mm universal adapter. Factory-direct, OEM available. Contact for pricing.
+Summary: B3 Visual Fault Locator by GUANGYAN: Output wavelength: 650nm(red laser), 510nm(green laser); VFL: 5/15/20/30/40/50mW optional.
 
 ### B3A Visual Fault Locator — Specifications | GUANGYAN
 URL: https://www.iguangyan.com/products/vfl/b3a-visual-fault-locator
-Summary: B3A Visual Fault Locator by GUANGYAN (Shenzhen Kaiteng Communication Co., Ltd.). Visual Fault Locators (VFL). Output wavelength: 650nm; VFL: 5/15/20/30/40/50mW optional; Power supply mode: AAA*2, LIB(600/900mAh); Interface type: 2.5mm universal adapter. Factory-direct, OEM available. Contact for pricing.
+Summary: B3A Visual Fault Locator by GUANGYAN: Output wavelength: 650nm; VFL: 5/15/20/30/40/50mW optional; Power supply mode: AAA*2, LIB(600/900mAh).
 
 ### B3S Visual Fault Locator — Specifications | GUANGYAN
 URL: https://www.iguangyan.com/products/vfl/b3s-visual-fault-locator
-Summary: B3S Visual Fault Locator by GUANGYAN (Shenzhen Kaiteng Communication Co., Ltd.). Visual Fault Locators (VFL). Output wavelength: 650nm; VFL: 5/15/20/30mW optional; Power supply mode: AAA*2, LIB(600/900mAh); Interface type: 2.5mm universal adapter. Factory-direct, OEM available. Contact for pricing.
+Summary: B3S Visual Fault Locator by GUANGYAN: Output wavelength: 650nm; VFL: 5/15/20/30mW optional; Power supply mode: AAA*2, LIB(600/900mAh).
 
 ### B4 Visual Fault Locator — Specifications | GUANGYAN
 URL: https://www.iguangyan.com/products/vfl/b4-visual-fault-locator
-Summary: B4 Visual Fault Locator by GUANGYAN (Shenzhen Kaiteng Communication Co., Ltd.). Visual Fault Locators (VFL). Output wavelength: 650nm; VFL: 5/15/20/30mW optional; Power supply mode: LIB(600/900mAh); Interface type: 2.5mm universal adapter. Factory-direct, OEM available. Contact for pricing.
+Summary: B4 Visual Fault Locator by GUANGYAN: Output wavelength: 650nm; VFL: 5/15/20/30mW optional; Power supply mode: LIB(600/900mAh).
 
 ### B5 Visual Fault Locator — Specifications | GUANGYAN
 URL: https://www.iguangyan.com/products/vfl/b5-visual-fault-locator
-Summary: B5 Visual Fault Locator by GUANGYAN (Shenzhen Kaiteng Communication Co., Ltd.). Visual Fault Locators (VFL). Output wavelength: 650nm(red laser), 510nm(green laser); VFL: 5/15/20/30/40/50mW optional; Power supply mode: LIB (1800mAh); Interface type: 2.5mm universal adapter. Factory-direct, OEM available. Contact for pricing.
+Summary: B5 Visual Fault Locator by GUANGYAN: Output wavelength: 650nm(red laser), 510nm(green laser); VFL: 5/15/20/30/40/50mW optional.
 
 ### B5S Visual Fault Locator — Specifications | GUANGYAN
 URL: https://www.iguangyan.com/products/vfl/b5s-visual-fault-locator
-Summary: B5S Visual Fault Locator by GUANGYAN (Shenzhen Kaiteng Communication Co., Ltd.). Visual Fault Locators (VFL). Output wavelength: 650nm; VFL: 5/15/20/30mW optional; Power supply mode: LIB (1800mAh); Interface type: 2.5mm universal adapter. Factory-direct, OEM available. Contact for pricing.
+Summary: B5S Visual Fault Locator by GUANGYAN: Output wavelength: 650nm; VFL: 5/15/20/30mW optional; Power supply mode: LIB (1800mAh).
 
 ### G1 Optical Power Meter — Specifications | GUANGYAN
 URL: https://www.iguangyan.com/products/opm/g1-optical-power-meter
-Summary: G1 Optical Power Meter by GUANGYAN (Shenzhen Kaiteng Communication Co., Ltd.). Optical Power Meters. Standard wavelength: 850~1625nm; Measurement range: -70~+6 / -70~+10 / -50~+26 (dBm); Measurement accuracy: ± 5%; Frequency recognition: 0/270/1000/2000Hz. Factory-direct, OEM available. Contact for pricing.
+Summary: G1 Optical Power Meter by GUANGYAN: Standard wavelength: 850~1625nm; Measurement range: -70~+6 / -70~+10 / -50~+26 (dBm).
 
 ### G2 Optical Power Meter — Specifications | GUANGYAN
 URL: https://www.iguangyan.com/products/opm/g2-optical-power-meter
-Summary: G2 Optical Power Meter by GUANGYAN (Shenzhen Kaiteng Communication Co., Ltd.). Optical Power Meters. Standard wavelength: 850~1625nm; Measurement range: -70~+6 / -70~+10 / -50~+26 (dBm); Measurement accuracy: ± 5%; Frequency recognition: 0/270/1000/2000Hz. Factory-direct, OEM available. Contact for pricing.
+Summary: G2 Optical Power Meter by GUANGYAN: Standard wavelength: 850~1625nm; Measurement range: -70~+6 / -70~+10 / -50~+26 (dBm).
 
 ### G5 Optical Power Meter — Specifications | GUANGYAN
 URL: https://www.iguangyan.com/products/opm/g5-optical-power-meter
-Summary: G5 Optical Power Meter by GUANGYAN (Shenzhen Kaiteng Communication Co., Ltd.). Optical Power Meters. Standard wavelength: 850~1625nm; Measurement range: -70~+6 / -70~+10 / -50~+26 (dBm); Measurement accuracy: ± 5%; Frequency recognition: 0/270/1000/2000Hz. Factory-direct, OEM available. Contact for pricing.
+Summary: G5 Optical Power Meter by GUANGYAN: Standard wavelength: 850~1625nm; Measurement range: -70~+6 / -70~+10 / -50~+26 (dBm).
 
 ### G7 Optical Power Meter — Specifications | GUANGYAN
 URL: https://www.iguangyan.com/products/opm/g7-optical-power-meter
-Summary: G7 Optical Power Meter by GUANGYAN (Shenzhen Kaiteng Communication Co., Ltd.). Optical Power Meters. Standard wavelength: 850~1625nm; Measurement range: -70~+6 / -70~+10 / -50~+26 (dBm); Measurement accuracy: ± 5%; Frequency recognition: 0/270/1000/2000Hz. Factory-direct, OEM available. Contact for pricing.
+Summary: G7 Optical Power Meter by GUANGYAN: Standard wavelength: 850~1625nm; Measurement range: -70~+6 / -70~+10 / -50~+26 (dBm).
 
 ### G9 Optical Power Meter — Specifications | GUANGYAN
 URL: https://www.iguangyan.com/products/opm/g9-optical-power-meter
-Summary: G9 Optical Power Meter by GUANGYAN (Shenzhen Kaiteng Communication Co., Ltd.). Optical Power Meters. Standard wavelength: 850~1625nm; Measurement range: -70~+6 / -70~+10 / -50~+26 (dBm); Measurement accuracy: ± 5%; Frequency recognition: 0/270/1000/2000Hz. Factory-direct, OEM available. Contact for pricing.
+Summary: G9 Optical Power Meter by GUANGYAN: Standard wavelength: 850~1625nm; Measurement range: -70~+6 / -70~+10 / -50~+26 (dBm).
 
 ### G10 Optical Power Meter — Specifications | GUANGYAN
 URL: https://www.iguangyan.com/products/opm/g10-optical-power-meter
-Summary: G10 Optical Power Meter by GUANGYAN (Shenzhen Kaiteng Communication Co., Ltd.). Optical Power Meters. Standard wavelength: 850~1625nm; Measurement range: -70~+6 / -70~+10 / -50~+26 (dBm); Measurement accuracy: ± 5%; Frequency recognition: 0/270/1000/2000Hz. Factory-direct, OEM available. Contact for pricing.
+Summary: G10 Optical Power Meter by GUANGYAN: Standard wavelength: 850~1625nm; Measurement range: -70~+6 / -70~+10 / -50~+26 (dBm).
 
 ### G11 Optical Power Meter — Specifications | GUANGYAN
 URL: https://www.iguangyan.com/products/opm/g11-optical-power-meter
-Summary: G11 Optical Power Meter by GUANGYAN (Shenzhen Kaiteng Communication Co., Ltd.). Optical Power Meters. Standard wavelength: 850~1625nm; Measurement range: -70~+6 / -70~+10 / -50~+26 (dBm); Measurement accuracy: ± 5%; Frequency recognition: 0/270/1000/2000Hz. Factory-direct, OEM available. Contact for pricing.
+Summary: G11 Optical Power Meter by GUANGYAN: Standard wavelength: 850~1625nm; Measurement range: -70~+6 / -70~+10 / -50~+26 (dBm).
 
 ### G12 Optical Power Meter — Specifications | GUANGYAN
 URL: https://www.iguangyan.com/products/opm/g12-optical-power-meter
-Summary: G12 Optical Power Meter by GUANGYAN (Shenzhen Kaiteng Communication Co., Ltd.). Optical Power Meters. Standard wavelength: 850~1625nm; Measurement range: -70~+6 / -70~+10 / -50~+26 (dBm); Measurement accuracy: ± 5%; Frequency recognition: 0/270/1000/2000Hz. Factory-direct, OEM available. Contact for pricing.
+Summary: G12 Optical Power Meter by GUANGYAN: Standard wavelength: 850~1625nm; Measurement range: -70~+6 / -70~+10 / -50~+26 (dBm).
 
 ### Y1 All-in-One Fiber Multimeter — Specifications | GUANGYAN
 URL: https://www.iguangyan.com/products/multimeter/y1-all-in-one-fiber-multimeter
-Summary: Y1 All-in-One Fiber Multimeter by GUANGYAN (Shenzhen Kaiteng Communication Co., Ltd.). All-in-One Fiber Multimeters. Standard wavelength: 850~1625nm; VFL: 5/15mW optional; Measurement range: -70~+6 / -70~+10 / -50~+26 (dBm); Power supply mode: AA*3. Factory-direct, OEM available. Contact for pricing.
+Summary: Y1 All-in-One Fiber Multimeter by GUANGYAN: Standard wavelength: 850~1625nm; VFL: 5/15mW optional. Factory-direct since 2013, low-MOQ OEM.
 
 ### Y3 All-in-One Fiber Multimeter — Specifications | GUANGYAN
 URL: https://www.iguangyan.com/products/multimeter/y3-all-in-one-fiber-multimeter
-Summary: Y3 All-in-One Fiber Multimeter by GUANGYAN (Shenzhen Kaiteng Communication Co., Ltd.). All-in-One Fiber Multimeters. Standard wavelength: 850~1625nm; VFL: 5/15/20/30mW optional; Measurement range: -70~+6 / -70~+10 / -50~+26 (dBm); Power supply mode: AAA*2, LIB (600/900mAh). Factory-direct, OEM available. Contact for pricing.
+Summary: Y3 All-in-One Fiber Multimeter by GUANGYAN: Standard wavelength: 850~1625nm; VFL: 5/15/20/30mW optional. Factory-direct since 2013, low-MOQ OEM.
 
 ### Y8 All-in-One Fiber Multimeter — Specifications | GUANGYAN
 URL: https://www.iguangyan.com/products/multimeter/y8-all-in-one-fiber-multimeter
-Summary: Y8 All-in-One Fiber Multimeter by GUANGYAN (Shenzhen Kaiteng Communication Co., Ltd.). All-in-One Fiber Multimeters. Standard wavelength: 850~1625nm; VFL: 5/15/20/30mW optional; Measurement range: -70~+6 / -70~+10 / -50~+26 (dBm); Searching distance: 200m. Factory-direct, OEM available. Contact for pricing.
+Summary: Y8 All-in-One Fiber Multimeter by GUANGYAN: Standard wavelength: 850~1625nm; VFL: 5/15/20/30mW optional. Factory-direct since 2013, low-MOQ OEM.
 
 ### Y9 All-in-One Fiber Multimeter — Specifications | GUANGYAN
 URL: https://www.iguangyan.com/products/multimeter/y9-all-in-one-fiber-multimeter
-Summary: Y9 All-in-One Fiber Multimeter by GUANGYAN (Shenzhen Kaiteng Communication Co., Ltd.). All-in-One Fiber Multimeters. Standard wavelength: 850~1625nm; VFL: 5/15/20/30mW optional; Measurement range: -70~+6 / -70~+10 / -50~+26 (dBm); Power supply mode: AA*2, LIB(1500mAh). Factory-direct, OEM available. Contact for pricing.
+Summary: Y9 All-in-One Fiber Multimeter by GUANGYAN: Standard wavelength: 850~1625nm; VFL: 5/15/20/30mW optional. Factory-direct since 2013, low-MOQ OEM.
 
 ### Y12 All-in-One Fiber Multimeter — Specifications | GUANGYAN
 URL: https://www.iguangyan.com/products/multimeter/y12-all-in-one-fiber-multimeter
-Summary: Y12 All-in-One Fiber Multimeter by GUANGYAN (Shenzhen Kaiteng Communication Co., Ltd.). All-in-One Fiber Multimeters. Standard wavelength: 850~1625nm; VFL: 5/15mW optional; Measurement range: -70~+6 / -70~+10 / -50~+26 (dBm); Power supply mode: LIB (1500mAh). Factory-direct, OEM available. Contact for pricing.
+Summary: Y12 All-in-One Fiber Multimeter by GUANGYAN: Standard wavelength: 850~1625nm; VFL: 5/15mW optional. Factory-direct since 2013, low-MOQ OEM.
 
 ### P1 PON Optical Power Meter — Specifications | GUANGYAN
 URL: https://www.iguangyan.com/products/pon-opm/p1-pon-optical-power-meter
-Summary: P1 PON Optical Power Meter by GUANGYAN (Shenzhen Kaiteng Communication Co., Ltd.). PON Optical Power Meters. Standard wavelength: 1310/1490/1550nm; Data storage: 10; Measurement accuracy: ≤0.5dB; Power supply mode: AA*3, LIB (1500mAh). Factory-direct, OEM available. Contact for pricing.
+Summary: P1 PON Optical Power Meter by GUANGYAN: Standard wavelength: 1310/1490/1550nm; Data storage: 10; Measurement accuracy: ≤0.5dB.
 
 ### P2 PON Optical Power Meter — Specifications | GUANGYAN
 URL: https://www.iguangyan.com/products/pon-opm/p2-pon-optical-power-meter
-Summary: P2 PON Optical Power Meter by GUANGYAN (Shenzhen Kaiteng Communication Co., Ltd.). PON Optical Power Meters. Standard wavelength: 1270~1625nm; Power supply mode: LIB (1100mAh); Measurement range: -70~+10 (dBm); Product size: 55*26*146mm. Factory-direct, OEM available. Contact for pricing.
+Summary: P2 PON Optical Power Meter by GUANGYAN: Standard wavelength: 1270~1625nm; Power supply mode: LIB (1100mAh); Measurement range: -70~+10 (dBm).
 
 ### W1S Stabilized Light Source — Specifications | GUANGYAN
 URL: https://www.iguangyan.com/products/light-source/w1s-stabilized-light-source
-Summary: W1S Stabilized Light Source by GUANGYAN (Shenzhen Kaiteng Communication Co., Ltd.). Stabilized Light Sources. Standard wavelength: 1310/1550nm; Power supply mode: AA*3, LIB(1500mAh); Fiber optic category: SM/MM; Product size: 190 * 100 * 49mm. Factory-direct, OEM available. Contact for pricing.
+Summary: W1S Stabilized Light Source by GUANGYAN: Standard wavelength: 1310/1550nm; Power supply mode: AA*3, LIB(1500mAh); Fiber optic category: SM/MM.
 
 ### W1 Stabilized Light Source — Specifications | GUANGYAN
 URL: https://www.iguangyan.com/products/light-source/w1-stabilized-light-source
-Summary: W1 Stabilized Light Source by GUANGYAN (Shenzhen Kaiteng Communication Co., Ltd.). Stabilized Light Sources. Standard wavelength: 1310/1550nm; Power supply mode: AA*3; Fiber optic category: SM/MM; Product size: 190 * 100 * 49mm. Factory-direct, OEM available. Contact for pricing.
+Summary: W1 Stabilized Light Source by GUANGYAN: Standard wavelength: 1310/1550nm; Power supply mode: AA*3; Fiber optic category: SM/MM.
 
 ### W2 Stabilized Light Source — Specifications | GUANGYAN
 URL: https://www.iguangyan.com/products/light-source/w2-stabilized-light-source
-Summary: W2 Stabilized Light Source by GUANGYAN (Shenzhen Kaiteng Communication Co., Ltd.). Stabilized Light Sources. Standard wavelength: 1310/1550nm; Power supply mode: LIB (1500mAh); Fiber optic category: SM/MM; Product size: 146 * 55 * 26mm. Factory-direct, OEM available. Contact for pricing.
+Summary: W2 Stabilized Light Source by GUANGYAN: Standard wavelength: 1310/1550nm; Power supply mode: LIB (1500mAh); Fiber optic category: SM/MM.
 
 ### W2S Stabilized Light Source — Specifications | GUANGYAN
 URL: https://www.iguangyan.com/products/light-source/w2s-stabilized-light-source
-Summary: W2S Stabilized Light Source by GUANGYAN (Shenzhen Kaiteng Communication Co., Ltd.). Stabilized Light Sources. Standard wavelength: 1310/1550nm; Power supply mode: LIB(1500mAh); Fiber optic category: SM/MM; Product size: 146 * 55 * 26mm. Factory-direct, OEM available. Contact for pricing.
+Summary: W2S Stabilized Light Source by GUANGYAN: Standard wavelength: 1310/1550nm; Power supply mode: LIB(1500mAh); Fiber optic category: SM/MM.
 
 ### Q1 Fiber Optic Cleaver — Specifications | GUANGYAN
 URL: https://www.iguangyan.com/products/cleaver/q1-fiber-optic-cleaver
-Summary: Q1 Fiber Optic Cleaver by GUANGYAN (Shenzhen Kaiteng Communication Co., Ltd.). Fiber Optic Cleavers. Applicable fiber: single core quartz fiber; Product size: 63 * 56 * 56mm; Cutting angle: ≤ 0.5 °; Product weight: 280g. Factory-direct, OEM available. Contact for pricing.
+Summary: Q1 Fiber Optic Cleaver by GUANGYAN: Applicable fiber: single core quartz fiber; Product size: 63 * 56 * 56mm; Cutting angle: ≤ 0.5 °.
 
 ### Q1S Fiber Optic Cleaver — Specifications | GUANGYAN
 URL: https://www.iguangyan.com/products/cleaver/q1s-fiber-optic-cleaver
-Summary: Q1S Fiber Optic Cleaver by GUANGYAN (Shenzhen Kaiteng Communication Co., Ltd.). Fiber Optic Cleavers. Applicable fiber: single core quartz fiber; Product size: 93 * 83 * 71mm; Cutting angle: ≤ 0.5 °; Product weight: 390g. Factory-direct, OEM available. Contact for pricing.
+Summary: Q1S Fiber Optic Cleaver by GUANGYAN: Applicable fiber: single core quartz fiber; Product size: 93 * 83 * 71mm; Cutting angle: ≤ 0.5 °.
 
 ### OTDR OT — Specifications | GUANGYAN
 URL: https://www.iguangyan.com/products/otdr/otdr-ot
-Summary: OTDR OT by GUANGYAN (Shenzhen Kaiteng Communication Co., Ltd.). OTDR. Working wavelength: 1550nm; Power supply mode: AA*3; Fiber type: 9/125um single-mode fiber; Product size: 190 * 100 * 49mm. Factory-direct, OEM available. Contact for pricing.
+Summary: OTDR OT by GUANGYAN: Working wavelength: 1550nm; Power supply mode: AA*3; Fiber type: 9/125um single-mode fiber; Product size: 190 * 100 * 49mm.
 
 ### Optical Fiber Identifier S2 — Specifications | GUANGYAN
 URL: https://www.iguangyan.com/products/fiber-identifier/optical-fiber-identifier-s2
-Summary: Optical Fiber Identifier S2 by GUANGYAN (Shenzhen Kaiteng Communication Co., Ltd.). Optical Fiber Identifiers. Measurement range: 850~1700nm; Power supply mode: LIB (800mAh); Frequency recognition: 270Hz, 1KHz, 2KHz; Product size: 160 * 50 * 35mm. Factory-direct, OEM available. Contact for pricing.
+Summary: Optical Fiber Identifier S2 by GUANGYAN: Measurement range: 850~1700nm; Power supply mode: LIB (800mAh); Frequency recognition: 270Hz, 1KHz, 2KHz.
 
 ### Fiber Optic Transceiver SFQ — Specifications | GUANGYAN
 URL: https://www.iguangyan.com/products/transceiver/fiber-optic-transceiver-sfq
-Summary: Fiber Optic Transceiver SFQ by GUANGYAN (Shenzhen Kaiteng Communication Co., Ltd.). Fiber Optic Transceivers. Interface: Twisted pair cable: RJ45; Fiber optic: SC; Product size: 95 * 73 * 25mm; LED: PWR,SC,LAN; Product weight: 124g. Factory-direct, OEM available. Contact for pricing.
+Summary: Fiber Optic Transceiver SFQ by GUANGYAN: Interface: Twisted pair cable: RJ45; Fiber optic: SC; Product size: 95 * 73 * 25mm; LED: PWR,SC,LAN.
 
 ### X1 Network Tester — Specifications | GUANGYAN
 URL: https://www.iguangyan.com/products/network-tester/x1-network-tester
-Summary: X1 Network Tester by GUANGYAN (Shenzhen Kaiteng Communication Co., Ltd.). Network Testers. Static current: transmitter ≤ 15 μA, receiver ≤ 25 μA; Working current: transmitter ≤25mA, receiver ≤50mA; Product size: transmitter 133*57*30mm, receiver 157*52*30mm; Power supply mode: 9V battery *2, LIB(800mAh). Factory-direct, OEM available. Contact for pricing.
+Summary: X1 Network Tester by GUANGYAN: Static current: transmitter ≤ 15 μA, receiver ≤ 25 μA; Working current: transmitter ≤25mA, receiver ≤50mA.
 
 ### X2 Network Tester — Specifications | GUANGYAN
 URL: https://www.iguangyan.com/products/network-tester/x2-network-tester
-Summary: X2 Network Tester by GUANGYAN (Shenzhen Kaiteng Communication Co., Ltd.). Network Testers. Static current: ≤ 10uA; Product size: 94 * 88 * 30mm; Working current: ≤ 5mA; Product weight: 125g. Factory-direct, OEM available. Contact for pricing.
+Summary: X2 Network Tester by GUANGYAN: Static current: ≤ 10uA; Product size: 94 * 88 * 30mm; Working current: ≤ 5mA; Product weight: 125g.
 
 ### J1 Laser Range Finder — Specifications | GUANGYAN
 URL: https://www.iguangyan.com/products/laser-rangefinder/j1-laser-range-finder
-Summary: J1 Laser Range Finder by GUANGYAN (Shenzhen Kaiteng Communication Co., Ltd.). Laser Range Finders. Unit: m/in/ft; Dustproof and waterproof: IP54; Measurement accuracy: ±2mm; Power supply mode: LIB(300mAh). Factory-direct, OEM available. Contact for pricing.
+Summary: J1 Laser Range Finder by GUANGYAN: Unit: m/in/ft; Dustproof and waterproof: IP54; Measurement accuracy: ±2mm; Power supply mode: LIB(300mAh).
 
 ### J12 Laser Range Finder — Specifications | GUANGYAN
 URL: https://www.iguangyan.com/products/laser-rangefinder/j12-laser-range-finder
-Summary: J12 Laser Range Finder by GUANGYAN (Shenzhen Kaiteng Communication Co., Ltd.). Laser Range Finders. Unit: m/in/ft; Dustproof and waterproof: IP54; Measurement accuracy: +/-2mm; Power supply mode: LIB (150mAh). Factory-direct, OEM available. Contact for pricing.
+Summary: J12 Laser Range Finder by GUANGYAN: Unit: m/in/ft; Dustproof and waterproof: IP54; Measurement accuracy: +/-2mm; Power supply mode: LIB (150mAh).
 
 ### J1S Laser Range Finder — Specifications | GUANGYAN
 URL: https://www.iguangyan.com/products/laser-rangefinder/j1s-laser-range-finder
-Summary: J1S Laser Range Finder by GUANGYAN (Shenzhen Kaiteng Communication Co., Ltd.). Laser Range Finders. Unit: m/in/ft; Dustproof and waterproof: IP54; Measurement accuracy: ±2mm; Power supply mode: LIB (150mAh). Factory-direct, OEM available. Contact for pricing.
+Summary: J1S Laser Range Finder by GUANGYAN: Unit: m/in/ft; Dustproof and waterproof: IP54; Measurement accuracy: ±2mm; Power supply mode: LIB (150mAh).
 
 ### J13 Laser Range Finder — Specifications | GUANGYAN
 URL: https://www.iguangyan.com/products/laser-rangefinder/j13-laser-range-finder
-Summary: J13 Laser Range Finder by GUANGYAN (Shenzhen Kaiteng Communication Co., Ltd.). Laser Range Finders. Unit: m/in/ft; Dustproof and waterproof: IP54; Measurement accuracy: ±2mm; Power supply mode: AAA*2, LIB (300mAh). Factory-direct, OEM available. Contact for pricing.
+Summary: J13 Laser Range Finder by GUANGYAN: Unit: m/in/ft; Dustproof and waterproof: IP54; Measurement accuracy: ±2mm. Factory-direct since 2013, low-MOQ OEM.
 
 ### C01 Rangefinder Telescope — Specifications | GUANGYAN
 URL: https://www.iguangyan.com/products/rangefinder-telescope/c01-rangefinder-telescope
-Summary: C01 Rangefinder Telescope by GUANGYAN (Shenzhen Kaiteng Communication Co., Ltd.). Rangefinder Telescopes. Protection Grade: IP65; Laser wavelength: 905nm; Laser Class: Class 1; Unit of measurement: M(m), Y(yard). Factory-direct, OEM available. Contact for pricing.
+Summary: C01 Rangefinder Telescope by GUANGYAN: Protection Grade: IP65; Laser wavelength: 905nm; Laser Class: Class 1; Unit of measurement: M(m), Y(yard).
 
 ### C02 Rangefinder Telescope — Specifications | GUANGYAN
 URL: https://www.iguangyan.com/products/rangefinder-telescope/c02-rangefinder-telescope
-Summary: C02 Rangefinder Telescope by GUANGYAN (Shenzhen Kaiteng Communication Co., Ltd.). Rangefinder Telescopes. Protection Grade: IP65; Laser wavelength: 905nm; Laser Class: Class 1; Unit of measurement: M(m), Y(yard). Factory-direct, OEM available. Contact for pricing.
+Summary: C02 Rangefinder Telescope by GUANGYAN: Protection Grade: IP65; Laser wavelength: 905nm; Laser Class: Class 1; Unit of measurement: M(m), Y(yard).
 
 ## Category page expansions
 

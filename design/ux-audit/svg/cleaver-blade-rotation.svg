@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="svgTitle svgDesc">
+<title id="svgTitle">Fiber cleaver 16-position blade rotation and cleave angle geometry</title>
+<desc id="svgDesc">Diagram showing a 16-position tungsten-steel circular cleaver blade rotation wheel alongside good square cleave angle at or below 0.5 degrees versus angled or chipped bad end-faces.</desc>
+
+  <rect width="1200" height="760" fill="#FFFFFF"/>
+  <rect x="0" y="0" width="1200" height="8" fill="#1B5AA8"/>
+  <text x="48" y="60" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="30" font-weight="bold" fill="#0F2743" text-anchor="start">Fiber Cleaver Blade Rotation &amp; End-Face Geometry</text>
+  <text x="48" y="92" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="19" font-weight="normal" fill="#475569" text-anchor="start">Index the circular tungsten-steel blade on schedule to hold ≤0.5° cleave angles and low splice loss</text>
+  <rect x="1000" y="34" width="152" height="38" rx="19" fill="#EFF6FF"/>
+  <text x="1076" y="61" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="18" font-weight="bold" fill="#1B5AA8" text-anchor="middle">GUANGYAN</text>
+  <line x1="48" y1="112" x2="1152" y2="112" stroke="#E2E8F0" stroke-width="1.5"/>
+
+  <!-- Left Panel: 16-Position Blade Wheel -->
+  <rect x="48" y="136" width="520" height="484" rx="14" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.8"/>
+  <text x="76" y="176" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="22" font-weight="bold" fill="#0F2743" text-anchor="start">16-Position Circular Blade Indexing</text>
+  <text x="76" y="206" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="18" font-weight="normal" fill="#475569" text-anchor="start">Rotate 1 step when angle drifts or chips appear</text>
+
+  <!-- Wheel Graphics centered at (308, 390) -->
+  <circle cx="308" cy="390" r="142" fill="#FFFFFF" stroke="#1B5AA8" stroke-width="4"/>
+  <circle cx="308" cy="390" r="102" fill="#EFF6FF" stroke="#93C5FD" stroke-width="2" stroke-dasharray="6 4"/>
+  <circle cx="308" cy="390" r="34" fill="#12243D"/>
+  <circle cx="308" cy="390" r="10" fill="#FFFFFF"/>
+
+  <!-- Radial ticks (8 major axes = 16 positions) -->
+  <line x1="308" y1="248" x2="308" y2="288" stroke="#1B5AA8" stroke-width="3"/>
+  <line x1="308" y1="492" x2="308" y2="532" stroke="#64748B" stroke-width="2"/>
+  <line x1="166" y1="390" x2="206" y2="390" stroke="#64748B" stroke-width="2"/>
+  <line x1="410" y1="390" x2="450" y2="390" stroke="#64748B" stroke-width="2"/>
+  <line x1="208" y1="290" x2="236" y2="318" stroke="#64748B" stroke-width="2"/>
+  <line x1="380" y1="462" x2="408" y2="490" stroke="#64748B" stroke-width="2"/>
+  <line x1="408" y1="290" x2="380" y2="318" stroke="#64748B" stroke-width="2"/>
+  <line x1="236" y1="462" x2="208" y2="490" stroke="#64748B" stroke-width="2"/>
+
+  <!-- Active Position 1 Highlight -->
+  <circle cx="308" cy="248" r="18" fill="#1B5AA8"/>
+  <text x="308" y="255" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="18" font-weight="bold" fill="#FFFFFF" text-anchor="middle">1</text>
+  <text x="456" y="396" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="18" font-weight="bold" fill="#475569" text-anchor="start">5</text>
+  <text x="308" y="556" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="18" font-weight="bold" fill="#475569" text-anchor="middle">9</text>
+  <text x="150" y="396" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="18" font-weight="bold" fill="#475569" text-anchor="end">13</text>
+
+  <!-- Rotation Arrow -->
+  <path d="M 358 262 A 136 136 0 0 1 428 326" fill="none" stroke="#B45309" stroke-width="4" stroke-linecap="round"/>
+  <polygon points="434,316 432,336 416,324" fill="#B45309"/>
+  <text x="424" y="294" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="18" font-weight="bold" fill="#B45309" text-anchor="start">Next edge</text>
+
+  <text x="308" y="598" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="18" font-weight="bold" fill="#1B5AA8" text-anchor="middle">GUANGYAN Q1 / Q1S · Tungsten-Steel Blade</text>
+
+  <!-- Right Panel: Good vs Bad Cleave End-Face -->
+  <rect x="600" y="136" width="552" height="230" rx="14" fill="#DCFCE7" stroke="#15803D" stroke-width="2"/>
+  <text x="628" y="176" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="22" font-weight="bold" fill="#15803D" text-anchor="start">PASS · Square Cleave (≤ 0.5°)</text>
+
+  <!-- Good Fiber Side View -->
+  <rect x="628" y="198" width="230" height="72" rx="6" fill="#FFFFFF" stroke="#15803D" stroke-width="1.5"/>
+  <rect x="646" y="218" width="160" height="32" fill="#CBD5E1" stroke="#475569" stroke-width="1.5"/>
+  <rect x="646" y="229" width="160" height="10" fill="#1B5AA8"/>
+  <line x1="806" y1="206" x2="806" y2="262" stroke="#15803D" stroke-width="3" stroke-dasharray="4 3"/>
+  <text x="822" y="241" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="18" font-weight="bold" fill="#15803D" text-anchor="start">90°</text>
+
+  <text x="880" y="224" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="18" font-weight="bold" fill="#0F2743" text-anchor="start">Mirror-flat glass face</text>
+  <text x="880" y="252" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="18" font-weight="normal" fill="#334155" text-anchor="start">• Low splice loss</text>
+  <text x="880" y="280" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="18" font-weight="normal" fill="#334155" text-anchor="start">• First-pass arc fusion</text>
+  <text x="628" y="338" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="18" font-weight="normal" fill="#0F2743" text-anchor="start">Verify cleave angle on splicer X/Y camera.</text>
+
+  <!-- Bad Fiber Card -->
+  <rect x="600" y="390" width="552" height="230" rx="14" fill="#FEF2F2" stroke="#B91C1C" stroke-width="2"/>
+  <text x="628" y="430" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="22" font-weight="bold" fill="#B91C1C" text-anchor="start">FAIL · Angled / Chipped (&gt; 1.0°)</text>
+
+  <rect x="628" y="452" width="230" height="72" rx="6" fill="#FFFFFF" stroke="#B91C1C" stroke-width="1.5"/>
+  <polygon points="646,472 794,472 818,504 646,504" fill="#CBD5E1" stroke="#475569" stroke-width="1.5"/>
+  <polygon points="646,483 802,483 809,493 646,493" fill="#B91C1C"/>
+  <line x1="794" y1="460" x2="794" y2="516" stroke="#B91C1C" stroke-width="2" stroke-dasharray="4 3"/>
+  <text x="822" y="495" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="18" font-weight="bold" fill="#B91C1C" text-anchor="start">Bad</text>
+
+  <text x="880" y="478" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="18" font-weight="bold" fill="#0F2743" text-anchor="start">Worn blade or dirt</text>
+  <text x="880" y="506" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="18" font-weight="normal" fill="#334155" text-anchor="start">• Causes bubbles / high dB</text>
+  <text x="880" y="534" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="18" font-weight="normal" fill="#334155" text-anchor="start">• Triggers splicer reject</text>
+  <text x="628" y="592" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="18" font-weight="normal" fill="#0F2743" text-anchor="start">Fix: clean clamp pads &amp; rotate blade 1 step.</text>
+
+  <!-- Bottom Strip -->
+  <rect x="48" y="644" width="1104" height="84" rx="12" fill="#12243D"/>
+  <text x="600" y="680" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="19" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Maintenance Rule: Clean clamp pads &amp; blade track with isopropyl alcohol before rotating;</text>
+  <text x="600" y="710" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="18" font-weight="normal" fill="#BFDBFE" text-anchor="middle">replace the blade once all positions are used and re-check with 5 test cleaves.</text>
+</svg>

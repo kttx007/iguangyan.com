@@ -1,0 +1,173 @@
+{
+  "model_recommendation": "gpt-image-1 (or gpt-image-1.5 when available) via OpenAI Images API /images/generations and /images/edits",
+  "workflow": [
+    "1. Pure scene/background generation: call /images/generations with scene_prompt (no product model text logos baked in).",
+    "2. Product lock-shape (critical): for images featuring GUANGYAN hardware, use /images/edits with mask around the hardware area + reference photo of the actual GUANGYAN model (K5/M6/OTDR OT) and prompt 'integrate the referenced exact product into the scene with matching cinematic rim lighting, keep product housing geometry, buttons, screen bezel and proportions 100% unchanged'.",
+    "3. Post-process: resize/crop to target WebP, check <120KB hero / <45KB card thumb, verify no garbled text/artifacts, set descriptive alt text in CMS/JSON payload (not inside pixels)."
+  ],
+  "safety_and_quality_gates": [
+    "Never pass customer PII or CRM data into image prompts.",
+    "Never write price, warranty numbers or specific model specs into generated pixels; overlay HTML text instead.",
+    "Store OPENAI_API_KEY only in a chmod 600 file outside git or in DSH credentials service; never paste into chat groups or commit to repo."
+  ],
+  "blog_covers_14": {
+    "how-to-choose-fiber-optic-fusion-splicer": {
+      "scene_prompt": "Close-up over-the-shoulder view of a field telecom engineer in a clean navy work jacket holding a modern rugged six-motor core-alignment fiber fusion splicer open on a rooftop FTTH junction table, glowing LCD screen showing two aligned optical fiber cores (generic abstract alignment graphic only, no text), splice protection sleeves neatly arranged beside it, urban fiber cabinets softly blurred in background. Cinematic commercial B2B industrial photography style, shot on 35mm lens, shallow depth of field, clean cool daylight with subtle warm rim light, color palette anchored in deep navy blue (#12243D) and clean optical blue (#1B5AA8), ultra-sharp fiber optic detail, realistic clean modern environment, no text, no letters, no watermark, no brand logos, no distorted hands, composition leaves a clean uncluttered negative space on the left 35% for HTML headline overlay.",
+      "size": "1536x1024",
+      "crop_webp": {
+        "hero": "1200x630 q82",
+        "card_thumb": "640x360 q82"
+      },
+      "alt_hint": "Technical illustration scene for how to choose fiber optic fusion splicer",
+      "negative_overlay_zone": "left 35% kept darker/cleaner; headline rendered in HTML overlay, never baked into image"
+    },
+    "fusion-splicer-vs-mechanical-splice": {
+      "scene_prompt": "Split-depth composition on an engineered workbench: on the right a precision electric arc fusion splice point glowing with a tiny blue-white spark inside ceramic electrodes; on the far right foreground a mechanical splice alignment sleeve held with precision tweezers; clean laboratory-grade fiber optic light streaks connecting both, high-tech industrial still life. Cinematic commercial B2B industrial photography style, shot on 35mm lens, shallow depth of field, clean cool daylight with subtle warm rim light, color palette anchored in deep navy blue (#12243D) and clean optical blue (#1B5AA8), ultra-sharp fiber optic detail, realistic clean modern environment, no text, no letters, no watermark, no brand logos, no distorted hands, composition leaves a clean uncluttered negative space on the left 35% for HTML headline overlay.",
+      "size": "1536x1024",
+      "crop_webp": {
+        "hero": "1200x630 q82",
+        "card_thumb": "640x360 q82"
+      },
+      "alt_hint": "Technical illustration scene for fusion splicer vs mechanical splice",
+      "negative_overlay_zone": "left 35% kept darker/cleaner; headline rendered in HTML overlay, never baked into image"
+    },
+    "opm-vs-pon-power-meter": {
+      "scene_prompt": "Field fiber technician kneeling beside an open outdoor fiber distribution cabinet testing live optical fiber with a compact handheld optical power meter connected to yellow single-mode patch cords with green SC/APC connectors, sunlit suburban fiber street cabinet background, crisp blue and yellow accents. Cinematic commercial B2B industrial photography style, shot on 35mm lens, shallow depth of field, clean cool daylight with subtle warm rim light, color palette anchored in deep navy blue (#12243D) and clean optical blue (#1B5AA8), ultra-sharp fiber optic detail, realistic clean modern environment, no text, no letters, no watermark, no brand logos, no distorted hands, composition leaves a clean uncluttered negative space on the left 35% for HTML headline overlay.",
+      "size": "1536x1024",
+      "crop_webp": {
+        "hero": "1200x630 q82",
+        "card_thumb": "640x360 q82"
+      },
+      "alt_hint": "Technical illustration scene for opm vs pon power meter",
+      "negative_overlay_zone": "left 35% kept darker/cleaner; headline rendered in HTML overlay, never baked into image"
+    },
+    "otdr-vs-vfl-fiber-testing": {
+      "scene_prompt": "Dramatic close-up of a single optical fiber glowing at its end-face and along a controlled micro-bend inside a dark fiber inspection pad, emitting intense visible red laser light alongside a cool blue OTDR test pulse light trail traveling down a transparent glass fiber strand, futuristic yet physically accurate macro photography. Cinematic commercial B2B industrial photography style, shot on 35mm lens, shallow depth of field, clean cool daylight with subtle warm rim light, color palette anchored in deep navy blue (#12243D) and clean optical blue (#1B5AA8), ultra-sharp fiber optic detail, realistic clean modern environment, no text, no letters, no watermark, no brand logos, no distorted hands, composition leaves a clean uncluttered negative space on the left 35% for HTML headline overlay.",
+      "size": "1536x1024",
+      "crop_webp": {
+        "hero": "1200x630 q82",
+        "card_thumb": "640x360 q82"
+      },
+      "alt_hint": "Technical illustration scene for otdr vs vfl fiber testing",
+      "negative_overlay_zone": "left 35% kept darker/cleaner; headline rendered in HTML overlay, never baked into image"
+    },
+    "ftth-installation-tools-checklist": {
+      "scene_prompt": "Neatly organized flat-lay knolling of a complete professional FTTH fiber splicing toolkit inside an open rugged protective hard case on a clean engineering bench: fusion splicer, precision cleaver, optical power meter, visual fault locator, strippers, cleaning wipes, splice sleeves, all arranged in exact geometric rows with generous breathing room, studio top-down lighting. Cinematic commercial B2B industrial photography style, shot on 35mm lens, shallow depth of field, clean cool daylight with subtle warm rim light, color palette anchored in deep navy blue (#12243D) and clean optical blue (#1B5AA8), ultra-sharp fiber optic detail, realistic clean modern environment, no text, no letters, no watermark, no brand logos, no distorted hands, composition leaves a clean uncluttered negative space on the left 35% for HTML headline overlay.",
+      "size": "1536x1024",
+      "crop_webp": {
+        "hero": "1200x630 q82",
+        "card_thumb": "640x360 q82"
+      },
+      "alt_hint": "Technical illustration scene for ftth installation tools checklist",
+      "negative_overlay_zone": "left 35% kept darker/cleaner; headline rendered in HTML overlay, never baked into image"
+    },
+    "fiber-optic-loss-budget-basics": {
+      "scene_prompt": "Abstract architectural visualization of optical signal attenuation along a single-mode fiber optic cable route: a bright cyan-blue beam of light entering a pristine glass fiber strand on the right, gradually softening through glowing micro-nodes representing connectors and splitters, dark navy technical blueprint bokeh background on the left. Cinematic commercial B2B industrial photography style, shot on 35mm lens, shallow depth of field, clean cool daylight with subtle warm rim light, color palette anchored in deep navy blue (#12243D) and clean optical blue (#1B5AA8), ultra-sharp fiber optic detail, realistic clean modern environment, no text, no letters, no watermark, no brand logos, no distorted hands, composition leaves a clean uncluttered negative space on the left 35% for HTML headline overlay.",
+      "size": "1536x1024",
+      "crop_webp": {
+        "hero": "1200x630 q82",
+        "card_thumb": "640x360 q82"
+      },
+      "alt_hint": "Technical illustration scene for fiber optic loss budget basics",
+      "negative_overlay_zone": "left 35% kept darker/cleaner; headline rendered in HTML overlay, never baked into image"
+    },
+    "causes-of-high-splice-loss": {
+      "scene_prompt": "Macro scientific close-up comparison scene of two optical fiber end faces inside a fusion splicer: one perfectly aligned clean glass core glowing bright, the other slightly misaligned with a tiny microscopic particle of dust illuminated by dramatic side light, visible tension and precision of high-magnification inspection optics. Cinematic commercial B2B industrial photography style, shot on 35mm lens, shallow depth of field, clean cool daylight with subtle warm rim light, color palette anchored in deep navy blue (#12243D) and clean optical blue (#1B5AA8), ultra-sharp fiber optic detail, realistic clean modern environment, no text, no letters, no watermark, no brand logos, no distorted hands, composition leaves a clean uncluttered negative space on the left 35% for HTML headline overlay.",
+      "size": "1536x1024",
+      "crop_webp": {
+        "hero": "1200x630 q82",
+        "card_thumb": "640x360 q82"
+      },
+      "alt_hint": "Technical illustration scene for causes of high splice loss",
+      "negative_overlay_zone": "left 35% kept darker/cleaner; headline rendered in HTML overlay, never baked into image"
+    },
+    "fiber-cleaver-blade-replacement": {
+      "scene_prompt": "Extreme macro product-focused shot of a precision tungsten-steel fiber cleaver blade edge scoring a hair-thin 125-micron glass optical fiber, tiny clean glass flake catching sharp studio light, precision machined metal texture with fine CNC knurling in deep navy and steel gray tones. Cinematic commercial B2B industrial photography style, shot on 35mm lens, shallow depth of field, clean cool daylight with subtle warm rim light, color palette anchored in deep navy blue (#12243D) and clean optical blue (#1B5AA8), ultra-sharp fiber optic detail, realistic clean modern environment, no text, no letters, no watermark, no brand logos, no distorted hands, composition leaves a clean uncluttered negative space on the left 35% for HTML headline overlay.",
+      "size": "1536x1024",
+      "crop_webp": {
+        "hero": "1200x630 q82",
+        "card_thumb": "640x360 q82"
+      },
+      "alt_hint": "Technical illustration scene for fiber cleaver blade replacement",
+      "negative_overlay_zone": "left 35% kept darker/cleaner; headline rendered in HTML overlay, never baked into image"
+    },
+    "fusion-splicer-electrode-maintenance": {
+      "scene_prompt": "Close-up of two precision tungsten electrodes inside an open fiber fusion splicer striking a controlled, clean blue-white electric arc between two optical fiber ends, faint controlled glow, technician using lint-free cleaning swab on a second set of spare electrodes in soft-focus foreground. Cinematic commercial B2B industrial photography style, shot on 35mm lens, shallow depth of field, clean cool daylight with subtle warm rim light, color palette anchored in deep navy blue (#12243D) and clean optical blue (#1B5AA8), ultra-sharp fiber optic detail, realistic clean modern environment, no text, no letters, no watermark, no brand logos, no distorted hands, composition leaves a clean uncluttered negative space on the left 35% for HTML headline overlay.",
+      "size": "1536x1024",
+      "crop_webp": {
+        "hero": "1200x630 q82",
+        "card_thumb": "640x360 q82"
+      },
+      "alt_hint": "Technical illustration scene for fusion splicer electrode maintenance",
+      "negative_overlay_zone": "left 35% kept darker/cleaner; headline rendered in HTML overlay, never baked into image"
+    },
+    "how-to-use-visual-fault-locator": {
+      "scene_prompt": "Telecom maintenance engineer inside a dimly lit telecom rack room using a handheld pen-style visual fault locator emitting a vivid bright red laser beam through yellow fiber patch cords, the red light escaping brightly at a sharp bend in the fiber, racks and neat cable management softly lit in cool blue bokeh. Cinematic commercial B2B industrial photography style, shot on 35mm lens, shallow depth of field, clean cool daylight with subtle warm rim light, color palette anchored in deep navy blue (#12243D) and clean optical blue (#1B5AA8), ultra-sharp fiber optic detail, realistic clean modern environment, no text, no letters, no watermark, no brand logos, no distorted hands, composition leaves a clean uncluttered negative space on the left 35% for HTML headline overlay.",
+      "size": "1536x1024",
+      "crop_webp": {
+        "hero": "1200x630 q82",
+        "card_thumb": "640x360 q82"
+      },
+      "alt_hint": "Technical illustration scene for how to use visual fault locator",
+      "negative_overlay_zone": "left 35% kept darker/cleaner; headline rendered in HTML overlay, never baked into image"
+    },
+    "how-to-read-otdr-trace": {
+      "scene_prompt": "Engineer in a modern network operations lab studying a large rugged field OTDR screen displaying a clean glowing blue diagonal trace curve with distinct event spikes (abstract curve graphic only, no readable text), connected via yellow launch cable to a fiber patch panel, calm analytical lighting. Cinematic commercial B2B industrial photography style, shot on 35mm lens, shallow depth of field, clean cool daylight with subtle warm rim light, color palette anchored in deep navy blue (#12243D) and clean optical blue (#1B5AA8), ultra-sharp fiber optic detail, realistic clean modern environment, no text, no letters, no watermark, no brand logos, no distorted hands, composition leaves a clean uncluttered negative space on the left 35% for HTML headline overlay.",
+      "size": "1536x1024",
+      "crop_webp": {
+        "hero": "1200x630 q82",
+        "card_thumb": "640x360 q82"
+      },
+      "alt_hint": "Technical illustration scene for how to read otdr trace",
+      "negative_overlay_zone": "left 35% kept darker/cleaner; headline rendered in HTML overlay, never baked into image"
+    },
+    "gpon-vs-xgs-pon-testing": {
+      "scene_prompt": "Modern fiber-to-the-home OLT optical line terminal rack in a clean telecom central office, rows of glowing blue and green status LEDs and dense yellow SC/APC patch cords neatly routed in vertical managers, a pass-through PON power meter clipped inline on one fiber channel in crisp foreground focus. Cinematic commercial B2B industrial photography style, shot on 35mm lens, shallow depth of field, clean cool daylight with subtle warm rim light, color palette anchored in deep navy blue (#12243D) and clean optical blue (#1B5AA8), ultra-sharp fiber optic detail, realistic clean modern environment, no text, no letters, no watermark, no brand logos, no distorted hands, composition leaves a clean uncluttered negative space on the left 35% for HTML headline overlay.",
+      "size": "1536x1024",
+      "crop_webp": {
+        "hero": "1200x630 q82",
+        "card_thumb": "640x360 q82"
+      },
+      "alt_hint": "Technical illustration scene for gpon vs xgs pon testing",
+      "negative_overlay_zone": "left 35% kept darker/cleaner; headline rendered in HTML overlay, never baked into image"
+    },
+    "laser-rangefinder-vs-rangefinder-telescope": {
+      "scene_prompt": "Dual-environment wide shot: on the right a construction site layout engineer using a compact handheld laser distance meter projecting a fine laser dot onto an interior concrete wall; in the far right distance a surveyor using a 6X monocular laser rangefinder measuring across an open valley construction site, crisp daylight. Cinematic commercial B2B industrial photography style, shot on 35mm lens, shallow depth of field, clean cool daylight with subtle warm rim light, color palette anchored in deep navy blue (#12243D) and clean optical blue (#1B5AA8), ultra-sharp fiber optic detail, realistic clean modern environment, no text, no letters, no watermark, no brand logos, no distorted hands, composition leaves a clean uncluttered negative space on the left 35% for HTML headline overlay.",
+      "size": "1536x1024",
+      "crop_webp": {
+        "hero": "1200x630 q82",
+        "card_thumb": "640x360 q82"
+      },
+      "alt_hint": "Technical illustration scene for laser rangefinder vs rangefinder telescope",
+      "negative_overlay_zone": "left 35% kept darker/cleaner; headline rendered in HTML overlay, never baked into image"
+    },
+    "oem-custom-fiber-optic-instruments": {
+      "scene_prompt": "Clean modern electronics manufacturing and quality inspection facility for optical instruments, neat rows of unbranded matte-dark-blue fiber optic splicing and testing devices on an anti-static assembly bench, quality engineer with calipers inspecting precision housing in soft background, premium industrial brand narrative, generic unbranded housings without text. Cinematic commercial B2B industrial photography style, shot on 35mm lens, shallow depth of field, clean cool daylight with subtle warm rim light, color palette anchored in deep navy blue (#12243D) and clean optical blue (#1B5AA8), ultra-sharp fiber optic detail, realistic clean modern environment, no text, no letters, no watermark, no brand logos, no distorted hands, composition leaves a clean uncluttered negative space on the left 35% for HTML headline overlay.",
+      "size": "1536x1024",
+      "crop_webp": {
+        "hero": "1200x630 q82",
+        "card_thumb": "640x360 q82"
+      },
+      "alt_hint": "Technical illustration scene for oem custom fiber optic instruments",
+      "negative_overlay_zone": "left 35% kept darker/cleaner; headline rendered in HTML overlay, never baked into image"
+    }
+  },
+  "extra_banners_4": {
+    "homepage-hero-bg": {
+      "scene_prompt": "Wide cinematic panoramic scene inside a pristine fiber optic cable manufacturing and precision splicing test bay: long perspective lines of optical fiber spools glowing with soft blue light on the right, engineer in dark navy clean uniform inspecting a fiber link in sharp focus on the far right third, expansive clean dark navy negative space on the left half. Cinematic commercial B2B industrial photography style, shot on 35mm lens, shallow depth of field, clean cool daylight with subtle warm rim light, color palette anchored in deep navy blue (#12243D) and clean optical blue (#1B5AA8), ultra-sharp fiber optic detail, realistic clean modern environment, no text, no letters, no watermark, no brand logos, no distorted hands, composition leaves a clean uncluttered negative space on the left 35% for HTML headline overlay.",
+      "usage": "Homepage hero background layer with #0F2743 65% gradient overlay + real product cutout composited on right"
+    },
+    "category-fusion-splicer-banner": {
+      "scene_prompt": "Premium industrial hero banner scene on the right side: open six-motor core-alignment fusion splicer on a matte graphite engineering table with glowing electric arc between two perfectly aligned fibers, dramatic dark blue rim lighting, soft blue optical bokeh in deep background, wide clean dark space on left for category value proposition. Cinematic commercial B2B industrial photography style, shot on 35mm lens, shallow depth of field, clean cool daylight with subtle warm rim light, color palette anchored in deep navy blue (#12243D) and clean optical blue (#1B5AA8), ultra-sharp fiber optic detail, realistic clean modern environment, no text, no letters, no watermark, no brand logos, no distorted hands, composition leaves a clean uncluttered negative space on the left 35% for HTML headline overlay.",
+      "usage": "Category page hero (keep real K5/M6 product appearance via reference image + inpainting)"
+    },
+    "category-otdr-banner": {
+      "scene_prompt": "Field network troubleshooting hero scene: rugged field technician on a utility pole platform connecting a yellow optical launch cord from a modern OTDR instrument into a fiber distribution terminal, blue sky with soft clouds, crisp daylight, professional safety harness detail, clean left-side sky negative space for title text. Cinematic commercial B2B industrial photography style, shot on 35mm lens, shallow depth of field, clean cool daylight with subtle warm rim light, color palette anchored in deep navy blue (#12243D) and clean optical blue (#1B5AA8), ultra-sharp fiber optic detail, realistic clean modern environment, no text, no letters, no watermark, no brand logos, no distorted hands, composition leaves a clean uncluttered negative space on the left 35% for HTML headline overlay.",
+      "usage": "OTDR category hero"
+    },
+    "blog-index-featured-banner": {
+      "scene_prompt": "Editorial magazine-style technology header: translucent glass optical fibers carrying threads of blue and cyan light converging into a single luminous point above an engineered clean dark-navy background, minimalist high-end B2B industrial aesthetic, wide open negative space for title. Cinematic commercial B2B industrial photography style, shot on 35mm lens, shallow depth of field, clean cool daylight with subtle warm rim light, color palette anchored in deep navy blue (#12243D) and clean optical blue (#1B5AA8), ultra-sharp fiber optic detail, realistic clean modern environment, no text, no letters, no watermark, no brand logos, no distorted hands, composition leaves a clean uncluttered negative space on the left 35% for HTML headline overlay.",
+      "usage": "/blog index header visual to replace plain text header"
+    }
+  }
+}

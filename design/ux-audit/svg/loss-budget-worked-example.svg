@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="788" viewBox="0 0 1200 788" role="img" aria-labelledby="svgTitle svgDesc">
+<title id="svgTitle">Fiber link loss budget worked example</title>
+<desc id="svgDesc">Stacked loss budget showing 19.0 dB estimated loss including 3 dB reserve against a 28 dB link budget with 9 dB headroom.</desc>
+<defs>
+  <pattern id="hatch" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <rect width="10" height="10" fill="#F1F5F9"/>
+    <line x1="0" y1="0" x2="0" y2="10" stroke="#64748B" stroke-width="4"/>
+  </pattern>
+</defs>
+
+  <rect width="1200" height="100%" fill="#FFFFFF"/>
+  <rect x="0" y="0" width="1200" height="8" fill="#1B5AA8"/>
+  <text x="48" y="60" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="30" font-weight="bold" fill="#0F2743" text-anchor="start">Loss Budget Worked Example — 1310 nm</text>
+  <text x="48" y="92" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="19" font-weight="normal" fill="#475569" text-anchor="start">10 km SMF · 8 splices · 4 connector pairs · 1:8 splitter · 3 dB reserve</text>
+  <rect x="1000" y="34" width="152" height="38" rx="19" fill="#EFF6FF"/>
+  <text x="1076" y="61" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="18" font-weight="bold" fill="#1B5AA8" text-anchor="middle">GUANGYAN</text>
+  <line x1="48" y1="112" x2="1152" y2="112" stroke="#E2E8F0" stroke-width="1.5"/>
+
+<rect x="48" y="134" width="202" height="156" rx="12" fill="#EFF6FF" stroke="#1B5AA8" stroke-opacity="0.4"/>
+<rect x="48" y="134" width="202" height="6" rx="3" fill="#1B5AA8"/>
+<text x="149.0" y="176" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="20" font-weight="bold" fill="#0F2743" text-anchor="middle">Fiber Span</text>
+<text x="149.0" y="228" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="34" font-weight="bold" fill="#1B5AA8" text-anchor="middle">3.5 dB</text>
+<text x="149.0" y="266" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="18" font-weight="normal" fill="#475569" text-anchor="middle">10 km × 0.35 dB/km</text>
+<text x="261.5" y="222" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="28" font-weight="bold" fill="#64748B" text-anchor="middle">+</text>
+<rect x="273" y="134" width="202" height="156" rx="12" fill="#F8FAFC" stroke="#075985" stroke-opacity="0.4"/>
+<rect x="273" y="134" width="202" height="6" rx="3" fill="#075985"/>
+<text x="374.0" y="176" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="20" font-weight="bold" fill="#0F2743" text-anchor="middle">Splices (8×)</text>
+<text x="374.0" y="228" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="34" font-weight="bold" fill="#075985" text-anchor="middle">0.8 dB</text>
+<text x="374.0" y="266" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="18" font-weight="normal" fill="#475569" text-anchor="middle">Target 0.1 dB each</text>
+<text x="486.5" y="222" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="28" font-weight="bold" fill="#64748B" text-anchor="middle">+</text>
+<rect x="498" y="134" width="202" height="156" rx="12" fill="#F8FAFC" stroke="#075985" stroke-opacity="0.4"/>
+<rect x="498" y="134" width="202" height="6" rx="3" fill="#075985"/>
+<text x="599.0" y="176" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="20" font-weight="bold" fill="#0F2743" text-anchor="middle">Conn. (4 pairs)</text>
+<text x="599.0" y="228" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="34" font-weight="bold" fill="#075985" text-anchor="middle">1.2 dB</text>
+<text x="599.0" y="266" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="18" font-weight="normal" fill="#475569" text-anchor="middle">0.3 dB per pair</text>
+<text x="711.5" y="222" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="28" font-weight="bold" fill="#64748B" text-anchor="middle">+</text>
+<rect x="723" y="134" width="202" height="156" rx="12" fill="#FFFBEB" stroke="#B45309" stroke-opacity="0.4"/>
+<rect x="723" y="134" width="202" height="6" rx="3" fill="#B45309"/>
+<text x="824.0" y="176" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="20" font-weight="bold" fill="#0F2743" text-anchor="middle">1:8 Splitter</text>
+<text x="824.0" y="228" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="34" font-weight="bold" fill="#B45309" text-anchor="middle">10.5 dB</text>
+<text x="824.0" y="266" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="18" font-weight="normal" fill="#475569" text-anchor="middle">Main passive loss</text>
+<text x="936.5" y="222" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="28" font-weight="bold" fill="#64748B" text-anchor="middle">+</text>
+<rect x="948" y="134" width="202" height="156" rx="12" fill="#F1F5F9" stroke="#475569" stroke-opacity="0.4"/>
+<rect x="948" y="134" width="202" height="6" rx="3" fill="#475569"/>
+<text x="1049.0" y="176" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="20" font-weight="bold" fill="#0F2743" text-anchor="middle">Design Reserve</text>
+<text x="1049.0" y="228" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="34" font-weight="bold" fill="#475569" text-anchor="middle">3.0 dB</text>
+<text x="1049.0" y="266" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="18" font-weight="normal" fill="#475569" text-anchor="middle">Not measured loss</text>
+<rect x="48" y="312" width="1104" height="52" rx="8" fill="#12243D"/>
+<text x="600" y="346" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="22" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Estimated Loss  =  3.5 + 0.8 + 1.2 + 10.5 + 3.0  =  19.0 dB (incl. reserve)</text>
+<rect x="72.0" y="424" width="115.5" height="58" fill="#1B5AA8"/>
+<rect x="187.5" y="424" width="26.4" height="58" fill="#0284C7"/>
+<rect x="213.9" y="424" width="39.6" height="58" fill="#0EA5E9"/>
+<rect x="253.5" y="424" width="346.5" height="58" fill="#D97706"/>
+<rect x="600.0" y="424" width="99.0" height="58" fill="url(#hatch)"/>
+<rect x="699.0" y="424" width="297.0" height="58" fill="#DCFCE7" stroke="#15803D" stroke-width="1.5"/>
+<text x="847.5" y="461" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="20" font-weight="bold" fill="#15803D" text-anchor="middle">Headroom 9.0 dB</text>
+<line x1="72" y1="494" x2="1128" y2="494" stroke="#94A3B8" stroke-width="1.5"/>
+<line x1="72.0" y1="488" x2="72.0" y2="502" stroke="#64748B" stroke-width="2"/>
+<text x="72.0" y="526" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="18" font-weight="normal" fill="#475569" text-anchor="middle">0 dB</text>
+<line x1="336.0" y1="488" x2="336.0" y2="502" stroke="#64748B" stroke-width="2"/>
+<text x="336.0" y="526" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="18" font-weight="normal" fill="#475569" text-anchor="middle">8 dB</text>
+<line x1="600.0" y1="488" x2="600.0" y2="502" stroke="#64748B" stroke-width="2"/>
+<text x="600.0" y="526" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="18" font-weight="normal" fill="#475569" text-anchor="middle">16 dB</text>
+<line x1="864.0" y1="488" x2="864.0" y2="502" stroke="#64748B" stroke-width="2"/>
+<text x="864.0" y="526" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="18" font-weight="normal" fill="#475569" text-anchor="middle">24 dB</text>
+<line x1="1128.0" y1="488" x2="1128.0" y2="502" stroke="#64748B" stroke-width="2"/>
+<text x="1128.0" y="526" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="18" font-weight="normal" fill="#475569" text-anchor="middle">32 dB</text>
+<line x1="996.0" y1="398" x2="996.0" y2="490" stroke="#B91C1C" stroke-width="3.5"/>
+<text x="986.0" y="390" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="19" font-weight="bold" fill="#B91C1C" text-anchor="end">Budget 28 dB (Class B+)</text>
+<path d="M 187.5 490 V 546 H 253.5 V 490" fill="none" stroke="#075985" stroke-width="1.5" opacity="0"/>
+<text x="130" y="566" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="19" font-weight="bold" fill="#1B5AA8" text-anchor="middle">Fiber 3.5 dB</text>
+<text x="430" y="566" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="19" font-weight="bold" fill="#075985" text-anchor="middle">Splices 0.8 + Conn. 1.2 = 2.0 dB</text>
+<text x="760" y="566" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="19" font-weight="bold" fill="#B45309" text-anchor="middle">Splitter 10.5 dB (55%)</text>
+<text x="1050" y="566" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="18" font-weight="normal" fill="#475569" text-anchor="middle">Hatch = reserve</text>
+<rect x="48" y="624" width="352" height="138" rx="10" fill="#DCFCE7"/>
+<text x="68" y="658" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="20" font-weight="bold" fill="#0F2743" text-anchor="start">28 dB Budget (Class B+)</text>
+<text x="68" y="696" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="22" font-weight="bold" fill="#15803D" text-anchor="start">19.0 &lt; 28 dB  →  PASS</text>
+<text x="68" y="728" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="18" font-weight="normal" fill="#0F2743" text-anchor="start">9.0 dB headroom for repairs &amp;</text>
+<text x="68" y="752" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="18" font-weight="normal" fill="#0F2743" text-anchor="start">aging.</text>
+<rect x="424" y="624" width="352" height="138" rx="10" fill="#FFFBEB"/>
+<text x="444" y="658" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="20" font-weight="bold" fill="#0F2743" text-anchor="start">20 dB Tight Budget</text>
+<text x="444" y="696" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="22" font-weight="bold" fill="#B45309" text-anchor="start">19.0 ≈ 20 dB  →  TIGHT</text>
+<text x="444" y="728" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="18" font-weight="normal" fill="#0F2743" text-anchor="start">Only 1.0 dB margin; cut split</text>
+<text x="444" y="752" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="18" font-weight="normal" fill="#0F2743" text-anchor="start">or connectors.</text>
+<rect x="800" y="624" width="352" height="138" rx="10" fill="#EFF6FF"/>
+<text x="820" y="658" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="20" font-weight="bold" fill="#0F2743" text-anchor="start">Field Proof (Not Paper)</text>
+<text x="820" y="696" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="22" font-weight="bold" fill="#1B5AA8" text-anchor="start">OPM + Source / OTDR</text>
+<text x="820" y="728" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="18" font-weight="normal" fill="#0F2743" text-anchor="start">Measure real insertion &amp;</text>
+<text x="820" y="752" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="18" font-weight="normal" fill="#0F2743" text-anchor="start">per-event loss.</text>
+</svg>

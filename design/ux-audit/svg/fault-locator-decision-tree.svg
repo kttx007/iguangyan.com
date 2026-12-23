@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="780" viewBox="0 0 1200 780" role="img" aria-labelledby="svgTitle svgDesc">
+<title id="svgTitle">Fiber fault locator decision tree</title>
+<desc id="svgDesc">Symptom-to-tool decision matrix routing field technicians to VFL, OPM with light source, pass-through PON power meter, or OTDR.</desc>
+<defs>
+  <pattern id="hatch" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <rect width="10" height="10" fill="#F1F5F9"/>
+    <line x1="0" y1="0" x2="0" y2="10" stroke="#64748B" stroke-width="4"/>
+  </pattern>
+</defs>
+
+  <rect width="1200" height="100%" fill="#FFFFFF"/>
+  <rect x="0" y="0" width="1200" height="8" fill="#1B5AA8"/>
+  <text x="48" y="60" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="30" font-weight="bold" fill="#0F2743" text-anchor="start">Fiber Fault Locator Decision Tree</text>
+  <text x="48" y="92" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="19" font-weight="normal" fill="#475569" text-anchor="start">Match tool to symptom, live vs dark fiber, and need for distance-to-fault</text>
+  <rect x="1000" y="34" width="152" height="38" rx="19" fill="#EFF6FF"/>
+  <text x="1076" y="61" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="18" font-weight="bold" fill="#1B5AA8" text-anchor="middle">GUANGYAN</text>
+  <line x1="48" y1="112" x2="1152" y2="112" stroke="#E2E8F0" stroke-width="1.5"/>
+
+<rect x="88" y="132" width="1024" height="58" rx="29" fill="#12243D"/>
+<text x="600" y="169" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="20" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Fiber link down or failing test — match the symptom to the right tool</text>
+<rect x="48" y="218" width="388" height="104" rx="10" fill="#EFF6FF" stroke="#1B5AA8" stroke-opacity="0.35"/>
+<text x="66" y="250" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="18" font-weight="bold" fill="#1B5AA8" text-anchor="start">Symptom A</text>
+<text x="66" y="280" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="20" font-weight="bold" fill="#0F2743" text-anchor="start">No light / sudden complete</text>
+<text x="66" y="305" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="20" font-weight="bold" fill="#0F2743" text-anchor="start">outage on a span</text>
+<path d="M 446 270 H 486 M 478 262 L 488 270 L 478 278" stroke="#1B5AA8" stroke-width="3" fill="none" stroke-linecap="round"/>
+<rect x="496" y="218" width="316" height="104" rx="10" fill="#12243D"/>
+<text x="514" y="262" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="20" font-weight="bold" fill="#FFFFFF" text-anchor="start">VFL → then OTDR if</text>
+<text x="514" y="290" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="20" font-weight="bold" fill="#FFFFFF" text-anchor="start">invisible</text>
+<rect x="828" y="218" width="324" height="104" rx="10" fill="#FFFFFF" stroke="#CBD5E1"/>
+<text x="844" y="246" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="18" font-weight="normal" fill="#0F2743" text-anchor="start">VFL red glow spots breaks</text>
+<text x="844" y="270" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="18" font-weight="normal" fill="#0F2743" text-anchor="start">in patch cords &amp; cabinets;</text>
+<text x="844" y="294" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="18" font-weight="normal" fill="#0F2743" text-anchor="start">OTDR gives exact distance.</text>
+<rect x="48" y="340" width="388" height="104" rx="10" fill="#F8FAFC" stroke="#075985" stroke-opacity="0.35"/>
+<text x="66" y="372" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="18" font-weight="bold" fill="#075985" text-anchor="start">Symptom B</text>
+<text x="66" y="402" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="20" font-weight="bold" fill="#0F2743" text-anchor="start">Link works but power is low /</text>
+<text x="66" y="427" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="20" font-weight="bold" fill="#0F2743" text-anchor="start">loss too high</text>
+<path d="M 446 392 H 486 M 478 384 L 488 392 L 478 400" stroke="#1B5AA8" stroke-width="3" fill="none" stroke-linecap="round"/>
+<rect x="496" y="340" width="316" height="104" rx="10" fill="#12243D"/>
+<text x="514" y="384" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="20" font-weight="bold" fill="#FFFFFF" text-anchor="start">OPM + Light Source →</text>
+<text x="514" y="412" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="20" font-weight="bold" fill="#FFFFFF" text-anchor="start">OTDR</text>
+<rect x="828" y="340" width="324" height="104" rx="10" fill="#FFFFFF" stroke="#CBD5E1"/>
+<text x="844" y="368" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="18" font-weight="normal" fill="#0F2743" text-anchor="start">OPM + source checks total</text>
+<text x="844" y="392" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="18" font-weight="normal" fill="#0F2743" text-anchor="start">loss vs budget; OTDR pin-</text>
+<text x="844" y="416" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="18" font-weight="normal" fill="#0F2743" text-anchor="start">points the high-loss event.</text>
+<rect x="48" y="462" width="388" height="104" rx="10" fill="#FFFBEB" stroke="#B45309" stroke-opacity="0.35"/>
+<text x="66" y="494" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="18" font-weight="bold" fill="#B45309" text-anchor="start">Symptom C</text>
+<text x="66" y="524" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="20" font-weight="bold" fill="#0F2743" text-anchor="start">Live GPON / XGS-PON users</text>
+<text x="66" y="549" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="20" font-weight="bold" fill="#0F2743" text-anchor="start">dropping or slow</text>
+<path d="M 446 514 H 486 M 478 506 L 488 514 L 478 522" stroke="#1B5AA8" stroke-width="3" fill="none" stroke-linecap="round"/>
+<rect x="496" y="462" width="316" height="104" rx="10" fill="#12243D"/>
+<text x="514" y="506" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="20" font-weight="bold" fill="#FFFFFF" text-anchor="start">Pass-through PON Power</text>
+<text x="514" y="534" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="20" font-weight="bold" fill="#FFFFFF" text-anchor="start">Meter</text>
+<rect x="828" y="462" width="324" height="104" rx="10" fill="#FFFFFF" stroke="#CBD5E1"/>
+<text x="844" y="490" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="18" font-weight="normal" fill="#0F2743" text-anchor="start">Checks 1490/1577 nm down</text>
+<text x="844" y="514" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="18" font-weight="normal" fill="#0F2743" text-anchor="start">&amp; 1310/1270 nm up inline</text>
+<text x="844" y="538" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="18" font-weight="normal" fill="#0F2743" text-anchor="start">with zero customer outage.</text>
+<rect x="48" y="584" width="388" height="104" rx="10" fill="#DCFCE7" stroke="#15803D" stroke-opacity="0.35"/>
+<text x="66" y="616" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="18" font-weight="bold" fill="#15803D" text-anchor="start">Symptom D</text>
+<text x="66" y="646" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="20" font-weight="bold" fill="#0F2743" text-anchor="start">Need a signed test report or</text>
+<text x="66" y="671" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="20" font-weight="bold" fill="#0F2743" text-anchor="start">event table</text>
+<path d="M 446 636 H 486 M 478 628 L 488 636 L 478 644" stroke="#1B5AA8" stroke-width="3" fill="none" stroke-linecap="round"/>
+<rect x="496" y="584" width="316" height="104" rx="10" fill="#12243D"/>
+<text x="514" y="628" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="20" font-weight="bold" fill="#FFFFFF" text-anchor="start">OTDR OT (event mode)</text>
+<rect x="828" y="584" width="324" height="104" rx="10" fill="#FFFFFF" stroke="#CBD5E1"/>
+<text x="844" y="612" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="18" font-weight="normal" fill="#0F2743" text-anchor="start">Logs splice loss, connector</text>
+<text x="844" y="636" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="18" font-weight="normal" fill="#0F2743" text-anchor="start">reflectance &amp; span length</text>
+<text x="844" y="660" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="18" font-weight="normal" fill="#0F2743" text-anchor="start">for acceptance handover.</text>
+<rect x="48" y="714" width="1104" height="42" rx="8" fill="#EFF6FF"/>
+<text x="600" y="742" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="18" font-weight="bold" fill="#1B5AA8" text-anchor="middle">Safety: never look into a connector; never use VFL on a live PON port.</text>
+</svg>

@@ -1,0 +1,370 @@
+{
+  "guangyan-home": {
+    "url": "https://www.iguangyan.com/",
+    "scores": {
+      "visual": 83.0,
+      "ux": 65.0,
+      "conversion": 50.0,
+      "brand_trust": 90.0,
+      "seo_geo": 77.0
+    },
+    "overall": 71.3,
+    "metrics": {
+      "words": 954,
+      "h1_count": 1,
+      "h2_count": 7,
+      "h3_count": 17,
+      "content_imgs": 14,
+      "content_imgs_with_alt": 14,
+      "tables": 0,
+      "forms": 0,
+      "whatsapp_links": 0,
+      "anchor_links": 0
+    }
+  },
+  "guangyan-category": {
+    "url": "https://www.iguangyan.com/products/fusion-splicer",
+    "scores": {
+      "visual": 64.0,
+      "ux": 68.0,
+      "conversion": 85.0,
+      "brand_trust": 100.0,
+      "seo_geo": 100.0
+    },
+    "overall": 80.8,
+    "metrics": {
+      "words": 1313,
+      "h1_count": 1,
+      "h2_count": 13,
+      "h3_count": 0,
+      "content_imgs": 3,
+      "content_imgs_with_alt": 3,
+      "tables": 1,
+      "forms": 1,
+      "whatsapp_links": 1,
+      "anchor_links": 1
+    }
+  },
+  "guangyan-blog-index": {
+    "url": "https://www.iguangyan.com/blog",
+    "scores": {
+      "visual": 40.0,
+      "ux": 60.0,
+      "conversion": 62.5,
+      "brand_trust": 90.0,
+      "seo_geo": 44.0
+    },
+    "overall": 57.7,
+    "metrics": {
+      "words": 712,
+      "h1_count": 1,
+      "h2_count": 14,
+      "h3_count": 0,
+      "content_imgs": 0,
+      "content_imgs_with_alt": 0,
+      "tables": 0,
+      "forms": 0,
+      "whatsapp_links": 1,
+      "anchor_links": 0
+    }
+  },
+  "guangyan-blog-post": {
+    "url": "https://www.iguangyan.com/blog/how-to-choose-fiber-optic-fusion-splicer",
+    "scores": {
+      "visual": 40.0,
+      "ux": 68.0,
+      "conversion": 92.5,
+      "brand_trust": 100.0,
+      "seo_geo": 95.0
+    },
+    "overall": 76.0,
+    "metrics": {
+      "words": 1673,
+      "h1_count": 1,
+      "h2_count": 11,
+      "h3_count": 1,
+      "content_imgs": 0,
+      "content_imgs_with_alt": 0,
+      "tables": 3,
+      "forms": 1,
+      "whatsapp_links": 1,
+      "anchor_links": 1
+    }
+  },
+  "fujikura-cat": {
+    "url": "https://www.optic-product.fujikura.com/fusion-splicers/",
+    "scores": {
+      "visual": 60.9,
+      "ux": 90.0,
+      "conversion": 57.5,
+      "brand_trust": 75.0,
+      "seo_geo": 57.3
+    },
+    "overall": 67.4,
+    "metrics": {
+      "words": 1691,
+      "h1_count": 1,
+      "h2_count": 6,
+      "h3_count": 3,
+      "content_imgs": 17,
+      "content_imgs_with_alt": 9,
+      "tables": 0,
+      "forms": 0,
+      "whatsapp_links": 0,
+      "anchor_links": 78
+    }
+  },
+  "exfo-home": {
+    "url": "",
+    "scores": {
+      "visual": 60.5,
+      "ux": 73.0,
+      "conversion": 42.5,
+      "brand_trust": 50.0,
+      "seo_geo": 65.0
+    },
+    "overall": 57.6,
+    "metrics": {
+      "words": 1259,
+      "h1_count": 1,
+      "h2_count": 16,
+      "h3_count": 3,
+      "content_imgs": 16,
+      "content_imgs_with_alt": 8,
+      "tables": 0,
+      "forms": 6,
+      "whatsapp_links": 0,
+      "anchor_links": 1
+    }
+  },
+  "exfo-otdr-cat": {
+    "url": "",
+    "scores": {
+      "visual": 66.8,
+      "ux": 73.0,
+      "conversion": 42.5,
+      "brand_trust": 55.0,
+      "seo_geo": 84.2
+    },
+    "overall": 62.8,
+    "metrics": {
+      "words": 2410,
+      "h1_count": 1,
+      "h2_count": 6,
+      "h3_count": 28,
+      "content_imgs": 36,
+      "content_imgs_with_alt": 33,
+      "tables": 0,
+      "forms": 4,
+      "whatsapp_links": 0,
+      "anchor_links": 1
+    }
+  },
+  "exfo-blog-article": {
+    "url": "",
+    "scores": {
+      "visual": 63.4,
+      "ux": 73.0,
+      "conversion": 42.5,
+      "brand_trust": 55.0,
+      "seo_geo": 65.9
+    },
+    "overall": 59.2,
+    "metrics": {
+      "words": 2538,
+      "h1_count": 1,
+      "h2_count": 7,
+      "h3_count": 2,
+      "content_imgs": 13,
+      "content_imgs_with_alt": 9,
+      "tables": 0,
+      "forms": 4,
+      "whatsapp_links": 0,
+      "anchor_links": 1
+    }
+  },
+  "viavi-home": {
+    "url": "",
+    "scores": {
+      "visual": 77.0,
+      "ux": 83.0,
+      "conversion": 30.0,
+      "brand_trust": 65.0,
+      "seo_geo": 55.0
+    },
+    "overall": 61.4,
+    "metrics": {
+      "words": 1727,
+      "h1_count": 1,
+      "h2_count": 5,
+      "h3_count": 15,
+      "content_imgs": 23,
+      "content_imgs_with_alt": 23,
+      "tables": 0,
+      "forms": 0,
+      "whatsapp_links": 0,
+      "anchor_links": 1
+    }
+  },
+  "viavi-fiber-test": {
+    "url": "",
+    "scores": {
+      "visual": 75.4,
+      "ux": 83.0,
+      "conversion": 30.0,
+      "brand_trust": 80.0,
+      "seo_geo": 73.9
+    },
+    "overall": 66.0,
+    "metrics": {
+      "words": 3818,
+      "h1_count": 1,
+      "h2_count": 7,
+      "h3_count": 136,
+      "content_imgs": 98,
+      "content_imgs_with_alt": 68,
+      "tables": 0,
+      "forms": 0,
+      "whatsapp_links": 0,
+      "anchor_links": 1
+    }
+  },
+  "fluke-home": {
+    "url": "https://www.flukenetworks.com/",
+    "scores": {
+      "visual": 55.5,
+      "ux": 73.0,
+      "conversion": 35.0,
+      "brand_trust": 35.0,
+      "seo_geo": 53.7
+    },
+    "overall": 50.5,
+    "metrics": {
+      "words": 1274,
+      "h1_count": 1,
+      "h2_count": 7,
+      "h3_count": 9,
+      "content_imgs": 53,
+      "content_imgs_with_alt": 9,
+      "tables": 0,
+      "forms": 1,
+      "whatsapp_links": 0,
+      "anchor_links": 1
+    }
+  },
+  "fluke-article": {
+    "url": "",
+    "scores": {
+      "visual": 51.0,
+      "ux": 73.0,
+      "conversion": 35.0,
+      "brand_trust": 60.0,
+      "seo_geo": 77.0
+    },
+    "overall": 56.6,
+    "metrics": {
+      "words": 1963,
+      "h1_count": 1,
+      "h2_count": 7,
+      "h3_count": 7,
+      "content_imgs": 4,
+      "content_imgs_with_alt": 4,
+      "tables": 0,
+      "forms": 1,
+      "whatsapp_links": 0,
+      "anchor_links": 1
+    }
+  },
+  "comway-home": {
+    "url": "https://comwaytek.com/",
+    "scores": {
+      "visual": 78.6,
+      "ux": 83.0,
+      "conversion": 35.0,
+      "brand_trust": 80.0,
+      "seo_geo": 68.1
+    },
+    "overall": 67.2,
+    "metrics": {
+      "words": 894,
+      "h1_count": 1,
+      "h2_count": 9,
+      "h3_count": 17,
+      "content_imgs": 11,
+      "content_imgs_with_alt": 10,
+      "tables": 0,
+      "forms": 0,
+      "whatsapp_links": 0,
+      "anchor_links": 1
+    }
+  },
+  "signalfire-home": {
+    "url": "https://www.signalfiresplicer.com/",
+    "scores": {
+      "visual": 36.0,
+      "ux": 60.0,
+      "conversion": 35.0,
+      "brand_trust": 60.0,
+      "seo_geo": 41.3
+    },
+    "overall": 44.9,
+    "metrics": {
+      "words": 240,
+      "h1_count": 3,
+      "h2_count": 3,
+      "h3_count": 0,
+      "content_imgs": 15,
+      "content_imgs_with_alt": 2,
+      "tables": 0,
+      "forms": 1,
+      "whatsapp_links": 0,
+      "anchor_links": 0
+    }
+  },
+  "jilong-home": {
+    "url": "https://jilongot.com/",
+    "scores": {
+      "visual": 50.2,
+      "ux": 55.0,
+      "conversion": 52.5,
+      "brand_trust": 50.0,
+      "seo_geo": 35.1
+    },
+    "overall": 49.4,
+    "metrics": {
+      "words": 650,
+      "h1_count": 1,
+      "h2_count": 2,
+      "h3_count": 9,
+      "content_imgs": 54,
+      "content_imgs_with_alt": 33,
+      "tables": 0,
+      "forms": 0,
+      "whatsapp_links": 1,
+      "anchor_links": 0
+    }
+  },
+  "foa-splicing-guide": {
+    "url": "",
+    "scores": {
+      "visual": 52.0,
+      "ux": 15.0,
+      "conversion": 0.0,
+      "brand_trust": 25.0,
+      "seo_geo": 35.0
+    },
+    "overall": 25.0,
+    "metrics": {
+      "words": 3707,
+      "h1_count": 3,
+      "h2_count": 0,
+      "h3_count": 2,
+      "content_imgs": 23,
+      "content_imgs_with_alt": 23,
+      "tables": 4,
+      "forms": 0,
+      "whatsapp_links": 0,
+      "anchor_links": 0
+    }
+  }
+}

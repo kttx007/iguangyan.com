@@ -48,6 +48,114 @@ CLUSTER_CATEGORY_MAP = {
 
 TOOLKIT_CATEGORIES = {"fusion-splicer", "opm", "pon-opm", "otdr", "light-source", "vfl", "multimeter"}
 
+DIAGRAM_CATALOG = {
+    "loss-budget-worked-example": {
+        "src": "/images/diagrams/loss-budget-worked-example.svg",
+        "width": 1200,
+        "height": 774,
+        "alt": "Worked 1310 nm fiber optic link loss budget example totaling 19.0 dB vs 28 dB GPON Class B+ budget",
+        "caption": "Worked 1310 nm loss budget breakdown: 10 km SMF + 8 splices + 4 connector pairs + 1:8 splitter + 3 dB reserve = 19.0 dB.",
+    },
+    "otdr-trace-anatomy": {
+        "src": "/images/diagrams/otdr-trace-anatomy.svg",
+        "width": 1200,
+        "height": 790,
+        "alt": "OTDR trace anatomy showing launch dead zone, connector spike, fusion splice step, fiber end drop and ghost reflection",
+        "caption": "OTDR trace event shapes: reflective connector spike, non-reflective splice step, end-of-fiber drop and ghost reflection.",
+    },
+    "fusion-splicing-6-steps": {
+        "src": "/images/diagrams/fusion-splicing-6-steps.svg",
+        "width": 1200,
+        "height": 740,
+        "alt": "Six-step fiber optic fusion splicing workflow from stripping and cleaving to arc fusion and verification",
+        "caption": "Six-step fusion splicing field workflow: Strip, Clean, Cleave (≤0.5°), Core-Align & Fuse, Protect, and Verify.",
+    },
+    "pon-test-points": {
+        "src": "/images/diagrams/pon-test-points.svg",
+        "width": 1200,
+        "height": 774,
+        "alt": "GPON and XGS-PON wavelengths (1490, 1310, 1577, 1270 nm) and live inline test points T1, T2, T3",
+        "caption": "GPON & XGS-PON ODN test points: use a pass-through PON meter inline on live links and OPM + source on dark fiber.",
+    },
+    "fault-locator-decision-tree": {
+        "src": "/images/diagrams/fault-locator-decision-tree.svg",
+        "width": 1200,
+        "height": 780,
+        "alt": "Fiber fault locator decision tree matching symptoms to VFL, OPM + light source, PON power meter or OTDR",
+        "caption": "Field fault-location decision matrix: match the link symptom to VFL, OPM + light source, PON meter, or OTDR.",
+    },
+    "fusion-vs-mechanical-splice": {
+        "src": "/images/diagrams/fusion-vs-mechanical-splice.svg",
+        "width": 1200,
+        "height": 760,
+        "alt": "Cross-section and FTTH comparison of core-alignment arc fusion splicing vs mechanical splicing",
+        "caption": "Core-alignment arc fusion (0.02–0.10 dB, permanent glass bond) vs mechanical splice (0.20–0.50 dB, index-matching gel).",
+    },
+    "opm-vs-pon-connection": {
+        "src": "/images/diagrams/opm-vs-pon-connection.svg",
+        "width": 1200,
+        "height": 760,
+        "alt": "Connection comparison between standard offline OPM and pass-through inline PON power meter",
+        "caption": "Standard OPM terminates dark fiber for single-port testing; a pass-through PON meter sits inline between OLT and ONT.",
+    },
+    "cleaver-blade-rotation": {
+        "src": "/images/diagrams/cleaver-blade-rotation.svg",
+        "width": 1200,
+        "height": 760,
+        "alt": "16-position tungsten-steel cleaver blade rotation wheel and good ≤0.5 degree vs bad angled cleave end-face",
+        "caption": "16-position circular tungsten-steel blade indexing and square ≤0.5° cleave geometry vs chipped or angled end-faces.",
+    },
+    "oem-customization-flow": {
+        "src": "/images/diagrams/oem-customization-flow.svg",
+        "width": 1200,
+        "height": 740,
+        "alt": "GUANGYAN 6-step factory-direct OEM workflow from 10 units in Shenzhen",
+        "caption": "GUANGYAN factory-direct OEM workflow (from 10 units): model selection, branding, sample sign-off, 3-line production, QC & 3-year warranty.",
+    },
+}
+
+BLOG_DIAGRAM_MAP = {
+    "how-to-choose-fiber-optic-fusion-splicer": ["fusion-splicing-6-steps", "fusion-vs-mechanical-splice"],
+    "fusion-splicer-vs-mechanical-splice": ["fusion-vs-mechanical-splice", "fusion-splicing-6-steps"],
+    "causes-of-high-splice-loss": ["fusion-splicing-6-steps", "cleaver-blade-rotation"],
+    "fiber-cleaver-blade-replacement": ["cleaver-blade-rotation", "fusion-splicing-6-steps"],
+    "fusion-splicer-electrode-maintenance": ["fusion-splicing-6-steps", "cleaver-blade-rotation"],
+    "fiber-optic-loss-budget-basics": ["loss-budget-worked-example", "opm-vs-pon-connection"],
+    "how-to-read-otdr-trace": ["otdr-trace-anatomy", "fault-locator-decision-tree"],
+    "gpon-vs-xgs-pon-testing": ["pon-test-points", "opm-vs-pon-connection"],
+    "opm-vs-pon-power-meter": ["opm-vs-pon-connection", "pon-test-points"],
+    "otdr-vs-vfl-fiber-testing": ["fault-locator-decision-tree", "otdr-trace-anatomy"],
+    "how-to-use-visual-fault-locator": ["fault-locator-decision-tree"],
+    "ftth-installation-tools-checklist": ["fusion-splicing-6-steps", "pon-test-points"],
+    "oem-custom-fiber-optic-instruments": ["oem-customization-flow"],
+    "laser-rangefinder-vs-rangefinder-telescope": ["oem-customization-flow"],
+}
+
+CATEGORY_DIAGRAM_MAP = {
+    "fusion-splicer": "fusion-splicing-6-steps",
+    "cleaver": "cleaver-blade-rotation",
+    "otdr": "otdr-trace-anatomy",
+    "pon-opm": "pon-test-points",
+    "opm": "opm-vs-pon-connection",
+    "light-source": "loss-budget-worked-example",
+    "vfl": "fault-locator-decision-tree",
+    "multimeter": "fault-locator-decision-tree",
+    "fiber-identifier": "pon-test-points",
+    "network-tester": "oem-customization-flow",
+    "transceiver": "loss-budget-worked-example",
+    "laser-rangefinder": "oem-customization-flow",
+    "rangefinder-telescope": "oem-customization-flow",
+}
+
+
+def extract_toc(html_str: str) -> list[dict]:
+    items = []
+    for hid, inner in re.findall(r'<h2 id="([^"]+)">(.*?)</h2>', html_str):
+        plain = html.unescape(re.sub(r"<[^>]+>", "", inner)).strip()
+        if plain:
+            items.append({"id": hid, "text": plain})
+    return items
+
 
 def _slugify(text: str) -> str:
     s = re.sub(r"[^a-z0-9]+", "-", text.lower()).strip("-")
@@ -272,6 +380,9 @@ def build_blog_payload(blog_dir: Path, jsonld_dir: Path) -> list[dict]:
         sec_kw = fm.get("secondary_keywords", [])
         if isinstance(sec_kw, str):
             sec_kw = [s.strip() for s in sec_kw.split(",") if s.strip()]
+        diag_keys = BLOG_DIAGRAM_MAP.get(slug, ["oem-customization-flow"])
+        diagrams = [DIAGRAM_CATALOG[k] for k in diag_keys if k in DIAGRAM_CATALOG]
+        toc = extract_toc(body_html)
         raw_posts.append({
             "slug": slug,
             "title": html.unescape(fm.get("title", slug)),
@@ -286,6 +397,10 @@ def build_blog_payload(blog_dir: Path, jsonld_dir: Path) -> list[dict]:
             "words": words,
             "readingMinutes": max(3, math.ceil(words / 220)),
             "answerBlock": answer_block(body),
+            "coverImage": diagrams[0]["src"] if diagrams else None,
+            "coverAlt": diagrams[0]["alt"] if diagrams else html.unescape(fm.get("title", slug)),
+            "diagrams": diagrams,
+            "toc": toc,
             "html": body_html,
             "faq": faq_pairs,
             "jsonLd": jsonld_obj,
@@ -337,6 +452,7 @@ def build_category_payload(pages_dir: Path) -> dict[str, dict]:
                     for item in faq_pairs
                 ],
             }
+        diag_key = CATEGORY_DIAGRAM_MAP.get(slug)
         out[slug] = {
             "slug": slug,
             "title": html.unescape(fm.get("title", slug)),
@@ -344,6 +460,8 @@ def build_category_payload(pages_dir: Path) -> dict[str, dict]:
             "url": url,
             "cluster": fm.get("cluster", ""),
             "answerBlock": answer_block(body),
+            "diagram": DIAGRAM_CATALOG.get(diag_key) if diag_key else None,
+            "toc": extract_toc(body_html),
             "html": body_html,
             "faq": faq_pairs,
             "faqJsonLd": faq_jsonld,

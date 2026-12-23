@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="790" viewBox="0 0 1200 790" role="img" aria-labelledby="svgTitle svgDesc">
+<title id="svgTitle">OTDR trace anatomy and event types</title>
+<desc id="svgDesc">Annotated OTDR trace showing launch dead zone, reflective connector spike, non-reflective splice step, fiber end drop into noise floor, and ghost reflection.</desc>
+<defs>
+  <pattern id="hatch" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <rect width="10" height="10" fill="#F1F5F9"/>
+    <line x1="0" y1="0" x2="0" y2="10" stroke="#64748B" stroke-width="4"/>
+  </pattern>
+</defs>
+
+  <rect width="1200" height="100%" fill="#FFFFFF"/>
+  <rect x="0" y="0" width="1200" height="8" fill="#1B5AA8"/>
+  <text x="48" y="60" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="30" font-weight="bold" fill="#0F2743" text-anchor="start">OTDR Trace Anatomy — Event Shapes</text>
+  <text x="48" y="92" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="19" font-weight="normal" fill="#475569" text-anchor="start">Slope = fiber loss · Spike = reflection · Step = event loss · Drop = end</text>
+  <rect x="1000" y="34" width="152" height="38" rx="19" fill="#EFF6FF"/>
+  <text x="1076" y="61" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="18" font-weight="bold" fill="#1B5AA8" text-anchor="middle">GUANGYAN</text>
+  <line x1="48" y1="112" x2="1152" y2="112" stroke="#E2E8F0" stroke-width="1.5"/>
+
+<rect x="112" y="458.9" width="688" height="83.1" fill="#E2E8F0"/>
+<text x="490.40000000000003" y="499.25" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="18" font-weight="bold" fill="#475569" text-anchor="middle">Noise floor (~ -28 dB)</text>
+<rect x="112" y="162" width="31.0" height="296.9" fill="#FEF2F2" opacity="0.7"/>
+<line x1="143.0" y1="162" x2="143.0" y2="458.9" stroke="#B91C1C" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="116" y="140" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="18" font-weight="bold" fill="#B91C1C" text-anchor="start">Launch dead zone</text>
+<line x1="112" y1="162.0" x2="800" y2="162.0" stroke="#E2E8F0" stroke-dasharray="3 4"/>
+<text x="102" y="168.0" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="18" font-weight="normal" fill="#475569" text-anchor="end">0</text>
+<line x1="112" y1="257.0" x2="800" y2="257.0" stroke="#E2E8F0" stroke-dasharray="3 4"/>
+<text x="102" y="263.0" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="18" font-weight="normal" fill="#475569" text-anchor="end">-8</text>
+<line x1="112" y1="352.0" x2="800" y2="352.0" stroke="#E2E8F0" stroke-dasharray="3 4"/>
+<text x="102" y="358.0" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="18" font-weight="normal" fill="#475569" text-anchor="end">-16</text>
+<line x1="112" y1="447.0" x2="800" y2="447.0" stroke="#E2E8F0" stroke-dasharray="3 4"/>
+<text x="102" y="453.0" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="18" font-weight="normal" fill="#475569" text-anchor="end">-24</text>
+<line x1="112" y1="542.0" x2="800" y2="542.0" stroke="#E2E8F0" stroke-dasharray="3 4"/>
+<text x="102" y="548.0" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="18" font-weight="normal" fill="#475569" text-anchor="end">-32</text>
+<text x="112.0" y="588" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="18" font-weight="normal" fill="#475569" text-anchor="middle">0</text>
+<text x="249.6" y="588" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="18" font-weight="normal" fill="#475569" text-anchor="middle">4</text>
+<text x="387.2" y="588" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="18" font-weight="normal" fill="#475569" text-anchor="middle">8</text>
+<text x="524.8" y="588" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="18" font-weight="normal" fill="#475569" text-anchor="middle">12</text>
+<text x="662.4" y="588" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="18" font-weight="normal" fill="#475569" text-anchor="middle">16</text>
+<text x="800.0" y="588" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="18" font-weight="normal" fill="#475569" text-anchor="middle">20</text>
+<text x="456.0" y="620" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="20" font-weight="bold" fill="#0F2743" text-anchor="middle">Distance (km)</text>
+<text x="40" y="350" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="20" font-weight="bold" fill="#0F2743" text-anchor="middle" transform="rotate(-90 40 350)">Power (dB)</text>
+<polyline points="132.6,233.2 221.4,259.4 222.1,202.4 223.5,276.0 403.7,314.0 405.1,328.2 620.4,375.8 621.8,286.7 626.3,480.2 708.8,486.2 712.3,432.8 715.7,486.2 800.0,492.1" fill="none" stroke="#1B5AA8" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="222.1" y1="202.4" x2="360.0" y2="168.0" stroke="#B91C1C" stroke-width="1.6"/>
+<circle cx="222.1" cy="202.4" r="5" fill="#B91C1C"/>
+<text x="320" y="178" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="20" font-weight="bold" fill="#B91C1C" text-anchor="start">1  Spike</text>
+<line x1="404.4" y1="321.1" x2="344.6" y2="358.0" stroke="#15803D" stroke-width="1.6"/>
+<circle cx="404.4" cy="321.1" r="5" fill="#15803D"/>
+<text x="304.64" y="368" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="20" font-weight="bold" fill="#15803D" text-anchor="start">2  Step down</text>
+<line x1="621.8" y1="286.7" x2="530.4" y2="232.0" stroke="#B45309" stroke-width="1.6"/>
+<circle cx="621.8" cy="286.7" r="5" fill="#B45309"/>
+<text x="490.40000000000003" y="242" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="20" font-weight="bold" fill="#B45309" text-anchor="start">3  End drop</text>
+<line x1="712.3" y1="432.8" x2="732.0" y2="394.0" stroke="#6D28D9" stroke-width="1.6"/>
+<circle cx="712.3" cy="432.8" r="5" fill="#6D28D9"/>
+<text x="690" y="384" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="20" font-weight="bold" fill="#6D28D9" text-anchor="start">4  Ghost</text>
+<rect x="830" y="140" width="322" height="114" rx="10" fill="#F8FAFC" stroke="#E2E8F0"/>
+<circle cx="860" cy="171" r="16" fill="#B91C1C"/>
+<text x="860" y="178" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="19" font-weight="bold" fill="#FFFFFF" text-anchor="middle">1</text>
+<text x="884" y="178" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="19" font-weight="bold" fill="#0F2743" text-anchor="start">Connector (Spike)</text>
+<text x="846" y="210" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="18" font-weight="normal" fill="#475569" text-anchor="start">Air gap spike + step</text>
+<text x="846" y="233" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="18" font-weight="normal" fill="#475569" text-anchor="start">down. High = dirty</text>
+<rect x="830" y="266" width="322" height="114" rx="10" fill="#F8FAFC" stroke="#E2E8F0"/>
+<circle cx="860" cy="297" r="16" fill="#15803D"/>
+<text x="860" y="304" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="19" font-weight="bold" fill="#FFFFFF" text-anchor="middle">2</text>
+<text x="884" y="304" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="19" font-weight="bold" fill="#0F2743" text-anchor="start">Fusion Splice (Step)</text>
+<text x="846" y="336" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="18" font-weight="normal" fill="#475569" text-anchor="start">No spike. Target ≤0.1 dB;</text>
+<text x="846" y="359" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="18" font-weight="normal" fill="#475569" text-anchor="start">big step = bend.</text>
+<rect x="830" y="392" width="322" height="114" rx="10" fill="#F8FAFC" stroke="#E2E8F0"/>
+<circle cx="860" cy="423" r="16" fill="#B45309"/>
+<text x="860" y="430" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="19" font-weight="bold" fill="#FFFFFF" text-anchor="middle">3</text>
+<text x="884" y="430" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="19" font-weight="bold" fill="#0F2743" text-anchor="start">Fiber End (Drop)</text>
+<text x="846" y="462" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="18" font-weight="normal" fill="#475569" text-anchor="start">Last reflection then</text>
+<text x="846" y="485" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="18" font-weight="normal" fill="#475569" text-anchor="start">plunge to noise floor.</text>
+<rect x="830" y="518" width="322" height="114" rx="10" fill="#F8FAFC" stroke="#E2E8F0"/>
+<circle cx="860" cy="549" r="16" fill="#6D28D9"/>
+<text x="860" y="556" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="19" font-weight="bold" fill="#FFFFFF" text-anchor="middle">4</text>
+<text x="884" y="556" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="19" font-weight="bold" fill="#0F2743" text-anchor="start">Ghost (Echo)</text>
+<text x="846" y="588" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="18" font-weight="normal" fill="#475569" text-anchor="start">Repeats at distance</text>
+<text x="846" y="611" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="18" font-weight="normal" fill="#475569" text-anchor="start">multiples; test pulse.</text>
+<rect x="48" y="652" width="1104" height="112" rx="10" fill="#12243D"/>
+<text x="70" y="690" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="19" font-weight="bold" fill="#FFFFFF" text-anchor="start">Event Table Cross-Check:</text>
+<text x="350" y="690" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="18" font-weight="normal" fill="#FFFFFF" text-anchor="start">Event 1 · 3.20 km · Connector · -45 dB   |   Event 2 · 8.50 km · Splice · 0.12 dB</text>
+<text x="70" y="732" font-family="system-ui, 'Segoe UI', Roboto, 'DejaVu Sans', Arial, sans-serif" font-size="18" font-weight="normal" fill="#BFDBFE" text-anchor="start">Always verify on event table: Event 3 · 14.82 km · Fiber End   |   Event 4 · Ghost (not real)</text>
+</svg>
