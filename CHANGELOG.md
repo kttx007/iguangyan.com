@@ -6,6 +6,23 @@
 
 格式参考 Keep a Changelog；日期为北京时间（UTC+8）。
 
+## 2026-12-23 — 站点发布日志（第一阶段正式上线，岩羊统筹 / 毕宿新加坡落地 / 河鼓与北落协同）
+
+### 线上部署（`https://www.iguangyan.com`，生产 commit `fc1cb17`，回滚标签 `pre-seo-geo-20261223`）
+- 上线 `/blog` 与 14 篇已发布长文（`2026-11-17`～`2026-12-21`，含 `BlogPosting` + `BreadcrumbList` + `FAQPage` JSON-LD、工厂信任锚点、WhatsApp/Email/页内 `InquiryForm`）。
+- 13 个品类页全量上线选购指南、对比表、可见 FAQ 手风琴与 `FAQPage` JSON-LD，保留全部 45 款产品卡片。
+- 全站 64 页 Meta Title & Description 替换为人工审校压缩稿，并新增 RSS `<link>` 声明。
+- 上线 `/tools/fiber-toolkit/` 免费光纤计算器，顶部导航新增 `Blog` / `Tools`，页脚新增 `Resources`，`/contact?product=` 支持产品预填。
+- `/llms-full.txt`、`/feed.xml` 上线 200；`/sitemap.xml` 扩展至 80 URL（含 160 条产品图）；`/llms.txt` 纳入博客与计算器索引。
+- 服务器轻量清理：旧备份目录 62M → 1.3M，回收日志 1.5G，系统盘使用率 80% → 76%（可用 16G）。
+
+### 上线前后实测对比（`audit_site.py` + `geo_radar.py`，2026-12-22 vs 2026-12-23）
+- Sitemap 页面：64 → **80**（80/80 HTTP 200，0 断链，80/80 JSON-LD 覆盖）。
+- 平均正文词数：297.6 → **718.9**（+141.6%）；13 个品类页薄页归零（13 → **0**）。
+- Meta Description > 160 字符：63 页 → **0 页**；实际渲染 Title > 60 字符：7 页 → **0 页**。
+- GEO 可提取性雷达均值（38 核心页）：53.0 → **85.8**（`/products/fusion-splicer` 46 → **95**，高于 Fujikura/Wikipedia 基准 72；14 篇博客 95–100 分；13 个品类页 92–95 分）。
+- 询盘接口 `POST /api/public/inquiry` 公网实测校验正常。
+
 ## 2026-12-23 — 仓库维护日志（麋鹿 / claude）
 
 ### Added
