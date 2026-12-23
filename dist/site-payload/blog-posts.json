@@ -17,8 +17,10 @@
     "words": 1572,
     "readingMinutes": 8,
     "answerBlock": "OEM fiber optic instruments from GUANGYAN start at 10 units, with custom logo, boot screen and housing color, while standard retail orders start at 1 piece. As a factory-direct manufacturer in Shenzhen since 2013, GUANGYAN supports private-label projects across fusion splicers, testers and related fiber optic tools.",
-    "coverImage": "/images/diagrams/oem-customization-flow.svg",
-    "coverAlt": "GUANGYAN 6-step factory-direct OEM workflow from 10 units in Shenzhen",
+    "coverImage": "/images/covers/oem-custom-fiber-optic-instruments.webp",
+    "coverThumb": "/images/covers/oem-custom-fiber-optic-instruments-640x360.webp",
+    "hasPhotoCover": true,
+    "coverAlt": "OEM Fiber Optic Instruments: Process, MOQ and Options — GUANGYAN technical guide",
     "diagrams": [
       {
         "src": "/images/diagrams/oem-customization-flow.svg",
@@ -201,6 +203,8 @@
     "readingMinutes": 10,
     "answerBlock": "A laser rangefinder is a handheld distance meter built for short-range, millimeter-level measurement in layout, renovation and construction work. A rangefinder telescope adds a magnifying monocular to laser ranging, letting you see and measure distant outdoor targets. GUANGYAN offers both as separate laser measurement product families.",
     "coverImage": "/images/diagrams/oem-customization-flow.svg",
+    "coverThumb": "/images/diagrams/oem-customization-flow.svg",
+    "hasPhotoCover": false,
     "coverAlt": "GUANGYAN 6-step factory-direct OEM workflow from 10 units in Shenzhen",
     "diagrams": [
       {
@@ -393,6 +397,8 @@
     "readingMinutes": 9,
     "answerBlock": "GPON testing reads 1490 nm downstream and 1310 nm upstream light, while XGS-PON uses 1577 nm downstream and 1270 nm upstream at 10 Gbps. Both are measured on live fiber with a pass-through PON power meter that reports each wavelength separately without disconnecting subscribers.",
     "coverImage": "/images/diagrams/pon-test-points.svg",
+    "coverThumb": "/images/diagrams/pon-test-points.svg",
+    "hasPhotoCover": false,
     "coverAlt": "GPON and XGS-PON wavelengths (1490, 1310, 1577, 1270 nm) and live inline test points T1, T2, T3",
     "diagrams": [
       {
@@ -593,6 +599,8 @@
     "readingMinutes": 11,
     "answerBlock": "To read an OTDR trace, start at the launch level and follow the baseline left to right: the downward slope shows fiber attenuation, each step down marks an event such as a splice or connector, and each spike marks a reflection. Use the event table for distance, event loss and cumulative loss.",
     "coverImage": "/images/diagrams/otdr-trace-anatomy.svg",
+    "coverThumb": "/images/diagrams/otdr-trace-anatomy.svg",
+    "hasPhotoCover": false,
     "coverAlt": "OTDR trace anatomy showing launch dead zone, connector spike, fusion splice step, fiber end drop and ghost reflection",
     "diagrams": [
       {
@@ -804,6 +812,8 @@
     "readingMinutes": 10,
     "answerBlock": "To use a visual fault locator, confirm the fiber is not carrying live traffic, clean and connect the VFL to one end, switch on continuous or pulsed visible light, then inspect the cable, splices, patch panels and connectors along the route for a glowing red or green point that marks a break, tight bend or damaged connector.",
     "coverImage": "/images/diagrams/fault-locator-decision-tree.svg",
+    "coverThumb": "/images/diagrams/fault-locator-decision-tree.svg",
+    "hasPhotoCover": false,
     "coverAlt": "Fiber fault locator decision tree matching symptoms to VFL, OPM + light source, PON power meter or OTDR",
     "diagrams": [
       {
@@ -1000,6 +1010,8 @@
     "readingMinutes": 8,
     "answerBlock": "Clean electrodes and a stable arc are what let a core-alignment splicer hold low splice loss across a long field run.",
     "coverImage": "/images/diagrams/fusion-splicing-6-steps.svg",
+    "coverThumb": "/images/diagrams/fusion-splicing-6-steps.svg",
+    "hasPhotoCover": false,
     "coverAlt": "Six-step fiber optic fusion splicing workflow from stripping and cleaving to arc fusion and verification",
     "diagrams": [
       {
@@ -1195,6 +1207,8 @@
     "readingMinutes": 8,
     "answerBlock": "A sharp blade is what keeps the cleave angle within the ≤0.5° range that low-loss fusion splicing requires.",
     "coverImage": "/images/diagrams/cleaver-blade-rotation.svg",
+    "coverThumb": "/images/diagrams/cleaver-blade-rotation.svg",
+    "hasPhotoCover": false,
     "coverAlt": "16-position tungsten-steel cleaver blade rotation wheel and good ≤0.5 degree vs bad angled cleave end-face",
     "diagrams": [
       {
@@ -1386,6 +1400,8 @@
     "readingMinutes": 10,
     "answerBlock": "Each leaves a different trace in the splicer's end-face image, loss estimate and test results, so a technician can narrow it down in a few checks without re-splicing.",
     "coverImage": "/images/diagrams/fusion-splicing-6-steps.svg",
+    "coverThumb": "/images/diagrams/fusion-splicing-6-steps.svg",
+    "hasPhotoCover": false,
     "coverAlt": "Six-step fiber optic fusion splicing workflow from stripping and cleaving to arc fusion and verification",
     "diagrams": [
       {
@@ -1593,6 +1609,8 @@
     "readingMinutes": 7,
     "answerBlock": "If the estimated loss is lower than the budget, the link should work; if it is higher, the design needs changing before installation.",
     "coverImage": "/images/diagrams/loss-budget-worked-example.svg",
+    "coverThumb": "/images/diagrams/loss-budget-worked-example.svg",
+    "hasPhotoCover": false,
     "coverAlt": "Worked 1310 nm fiber optic link loss budget example totaling 19.0 dB vs 28 dB GPON Class B+ budget",
     "diagrams": [
       {
@@ -1783,6 +1801,8 @@
     "readingMinutes": 7,
     "answerBlock": "An OTDR is added for link characterization and fault distance. Choosing instruments with overlapping test functions reduces the number of devices a technician carries without giving up the measurements the job requires.",
     "coverImage": "/images/diagrams/fusion-splicing-6-steps.svg",
+    "coverThumb": "/images/diagrams/fusion-splicing-6-steps.svg",
+    "hasPhotoCover": false,
     "coverAlt": "Six-step fiber optic fusion splicing workflow from stripping and cleaving to arc fusion and verification",
     "diagrams": [
       {
@@ -1962,6 +1982,8 @@
     "readingMinutes": 9,
     "answerBlock": "A VFL sends visible red or green light down a fiber so you can see a break or bend by eye; an OTDR sends invisible test pulses and measures backscattered light to report distance, loss and event type along the link. Use a VFL for quick visual checks and an OTDR for distance-to-fault measurement.",
     "coverImage": "/images/diagrams/fault-locator-decision-tree.svg",
+    "coverThumb": "/images/diagrams/fault-locator-decision-tree.svg",
+    "hasPhotoCover": false,
     "coverAlt": "Fiber fault locator decision tree matching symptoms to VFL, OPM + light source, PON power meter or OTDR",
     "diagrams": [
       {
@@ -2164,6 +2186,8 @@
     "readingMinutes": 7,
     "answerBlock": "A PON optical power meter is a pass-through instrument inserted inline on a live GPON, EPON or XGS-PON link to measure downstream and upstream power simultaneously without interrupting service. Use an OPM for insertion-loss testing with a light source; use a PON power meter for live access-network commissioning and troubleshooting.",
     "coverImage": "/images/diagrams/opm-vs-pon-connection.svg",
+    "coverThumb": "/images/diagrams/opm-vs-pon-connection.svg",
+    "hasPhotoCover": false,
     "coverAlt": "Connection comparison between standard offline OPM and pass-through inline PON power meter",
     "diagrams": [
       {
@@ -2342,6 +2366,8 @@
     "readingMinutes": 7,
     "answerBlock": "Fusion generally delivers lower loss, better long-term stability and lower consumable cost per joint, but requires a capital investment in a splicer and cleaver. Mechanical splicing needs less equipment and is useful for quick repairs or temporary restorations, at the cost of higher per-splice consumables and more sensitivity to handling.",
     "coverImage": "/images/diagrams/fusion-vs-mechanical-splice.svg",
+    "coverThumb": "/images/diagrams/fusion-vs-mechanical-splice.svg",
+    "hasPhotoCover": false,
     "coverAlt": "Cross-section and FTTH comparison of core-alignment arc fusion splicing vs mechanical splicing",
     "diagrams": [
       {
@@ -2519,8 +2545,10 @@
     "words": 1647,
     "readingMinutes": 8,
     "answerBlock": "For FTTH drops and backbone work, six-motor core-alignment models give the most consistent low-loss results; a 6–8 s splice cycle and built-in optical power meter plus visual fault locator reduce the number of tools a technician carries. GUANGYAN builds five fusion splicer models (K5, M5, K3S, K6/K6A, M6/M6A) in Shenzhen, with factory-direct supply and low-MOQ OEM from 10 units.",
-    "coverImage": "/images/diagrams/fusion-splicing-6-steps.svg",
-    "coverAlt": "Six-step fiber optic fusion splicing workflow from stripping and cleaving to arc fusion and verification",
+    "coverImage": "/images/covers/how-to-choose-fiber-optic-fusion-splicer.webp",
+    "coverThumb": "/images/covers/how-to-choose-fiber-optic-fusion-splicer-640x360.webp",
+    "hasPhotoCover": true,
+    "coverAlt": "How to Choose a Fiber Optic Fusion Splicer for FTTH — GUANGYAN technical guide",
     "diagrams": [
       {
         "src": "/images/diagrams/fusion-splicing-6-steps.svg",

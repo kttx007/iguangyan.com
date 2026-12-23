@@ -358,8 +358,9 @@ def _infer_cta_category(cluster: str, body: str) -> str:
     return CLUSTER_CATEGORY_MAP.get(cluster, "fusion-splicer")
 
 
-def build_blog_payload(blog_dir: Path, jsonld_dir: Path) -> list[dict]:
+def build_blog_payload(blog_dir: Path, jsonld_dir: Path, visuals_dir: Path | None = None) -> list[dict]:
     raw_posts: list[dict] = []
+    covers_dir = (visuals_dir / "covers") if visuals_dir else None
     for f in sorted(blog_dir.glob("*.md")):
         text = f.read_text(encoding="utf-8")
         fm = parse_frontmatter(text)
@@ -383,9 +384,16 @@ def build_blog_payload(blog_dir: Path, jsonld_dir: Path) -> list[dict]:
         diag_keys = BLOG_DIAGRAM_MAP.get(slug, ["oem-customization-flow"])
         diagrams = [DIAGRAM_CATALOG[k] for k in diag_keys if k in DIAGRAM_CATALOG]
         toc = extract_toc(body_html)
+        custom_cover = f"/images/covers/{slug}.webp" if (covers_dir and (covers_dir / f"{slug}.webp").is_file()) else None
+        custom_thumb = (
+            f"/images/covers/{slug}-640x360.webp"
+            if (covers_dir and (covers_dir / f"{slug}-640x360.webp").is_file())
+            else custom_cover
+        )
+        title_text = html.unescape(fm.get("title", slug))
         raw_posts.append({
             "slug": slug,
-            "title": html.unescape(fm.get("title", slug)),
+            "title": title_text,
             "description": html.unescape(fm.get("description", "")),
             "date": fm.get("date", ""),
             "updated": fm.get("updated") or fm.get("date", ""),
@@ -397,8 +405,10 @@ def build_blog_payload(blog_dir: Path, jsonld_dir: Path) -> list[dict]:
             "words": words,
             "readingMinutes": max(3, math.ceil(words / 220)),
             "answerBlock": answer_block(body),
-            "coverImage": diagrams[0]["src"] if diagrams else None,
-            "coverAlt": diagrams[0]["alt"] if diagrams else html.unescape(fm.get("title", slug)),
+            "coverImage": custom_cover or (diagrams[0]["src"] if diagrams else None),
+            "coverThumb": custom_thumb or (diagrams[0]["src"] if diagrams else None),
+            "hasPhotoCover": bool(custom_cover),
+            "coverAlt": f"{title_text} — GUANGYAN technical guide" if custom_cover else (diagrams[0]["alt"] if diagrams else title_text),
             "diagrams": diagrams,
             "toc": toc,
             "html": body_html,
@@ -426,8 +436,9 @@ def build_blog_payload(blog_dir: Path, jsonld_dir: Path) -> list[dict]:
     return raw_posts
 
 
-def build_category_payload(pages_dir: Path) -> dict[str, dict]:
+def build_category_payload(pages_dir: Path, visuals_dir: Path | None = None) -> dict[str, dict]:
     out: dict[str, dict] = {}
+    banners_dir = (visuals_dir / "banners") if visuals_dir else None
     for f in sorted(pages_dir.glob("*.md")):
         text = f.read_text(encoding="utf-8")
         fm = parse_frontmatter(text)
@@ -453,6 +464,8 @@ def build_category_payload(pages_dir: Path) -> dict[str, dict]:
                 ],
             }
         diag_key = CATEGORY_DIAGRAM_MAP.get(slug)
+        banner_name = f"category-{slug}-banner.webp"
+        banner_img = f"/images/banners/{banner_name}" if (banners_dir and (banners_dir / banner_name).is_file()) else None
         out[slug] = {
             "slug": slug,
             "title": html.unescape(fm.get("title", slug)),
@@ -460,6 +473,7 @@ def build_category_payload(pages_dir: Path) -> dict[str, dict]:
             "url": url,
             "cluster": fm.get("cluster", ""),
             "answerBlock": answer_block(body),
+            "bannerImage": banner_img,
             "diagram": DIAGRAM_CATALOG.get(diag_key) if diag_key else None,
             "toc": extract_toc(body_html),
             "html": body_html,
@@ -499,10 +513,11 @@ def export_all(
     meta_csv: Path,
     jsonld_dir: Path,
     out_dir: Path,
+    visuals_dir: Path | None = None,
 ) -> dict:
     out_dir.mkdir(parents=True, exist_ok=True)
-    blogs = build_blog_payload(blog_dir, jsonld_dir)
-    categories = build_category_payload(pages_dir)
+    blogs = build_blog_payload(blog_dir, jsonld_dir, visuals_dir)
+    categories = build_category_payload(pages_dir, visuals_dir)
     seo_meta = build_seo_meta_payload(meta_csv)
 
     files = {
@@ -540,9 +555,10 @@ def main() -> int:
     ap.add_argument("--pages", default=str(root / "content/pages"))
     ap.add_argument("--meta", default=str(root / "dist/meta-rewrite.csv"))
     ap.add_argument("--jsonld", default=str(root / "dist/jsonld"))
+    ap.add_argument("--visuals", default=str(root / "design/web-visuals"))
     ap.add_argument("--out", default=str(root / "dist/site-payload"))
     a = ap.parse_args()
-    manifest = export_all(Path(a.blog), Path(a.pages), Path(a.meta), Path(a.jsonld), Path(a.out))
+    manifest = export_all(Path(a.blog), Path(a.pages), Path(a.meta), Path(a.jsonld), Path(a.out), Path(a.visuals))
     print(
         f"OK: exported site payload -> {a.out} "
         f"(blogs={manifest['counts']['blogs']}, "

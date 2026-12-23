@@ -6,6 +6,7 @@
     "url": "https://www.iguangyan.com/products/cleaver",
     "cluster": "fusion-splicing",
     "answerBlock": "Two models, the compact Q1 and the larger Q1S, prepare flat, square end faces for low-loss fusion splicing with six-motor core-alignment splicers.",
+    "bannerImage": null,
     "diagram": {
       "src": "/images/diagrams/cleaver-blade-rotation.svg",
       "width": 1200,
@@ -94,6 +95,7 @@
     "url": "https://www.iguangyan.com/products/fiber-identifier",
     "cluster": "fiber-testing",
     "answerBlock": "GUANGYAN's Optical Fiber Identifier S2 identifies live fiber with direction and frequency detection across 850–1700 nm. It recognises 270 Hz, 1 kHz and 2 kHz signals, runs on an 800 mAh lithium battery and measures 160 × 50 × 35 mm. It is a single-model category for fiber testing and maintenance work.",
+    "bannerImage": null,
     "diagram": {
       "src": "/images/diagrams/pon-test-points.svg",
       "width": 1200,
@@ -178,6 +180,7 @@
     "url": "https://www.iguangyan.com/products/fusion-splicer",
     "cluster": "fusion-splicing",
     "answerBlock": "Five models — K5, M5, K3S, K6/K6A and M6/M6A — cover FTTH, backbone and field repair, supplied factory-direct from Shenzhen.",
+    "bannerImage": "/images/banners/category-fusion-splicer-banner.webp",
     "diagram": {
       "src": "/images/diagrams/fusion-splicing-6-steps.svg",
       "width": 1200,
@@ -266,6 +269,7 @@
     "url": "https://www.iguangyan.com/products/laser-rangefinder",
     "cluster": "laser-measurement",
     "answerBlock": "GUANGYAN laser rangefinders are handheld distance meters with ±2 mm accuracy, IP54 protection and m/in/ft units. The line includes four models, J1, J12, J1S and J13, which differ in battery configuration. They suit interior layout, construction estimating and site measurement, with retail MOQ 1 piece and OEM from 10 units.",
+    "bannerImage": null,
     "diagram": {
       "src": "/images/diagrams/oem-customization-flow.svg",
       "width": 1200,
@@ -350,6 +354,7 @@
     "url": "https://www.iguangyan.com/products/light-source",
     "cluster": "fiber-testing",
     "answerBlock": "A stabilized light source launches a steady optical signal at 1310 nm or 1550 nm into a fiber so an optical power meter can measure end-to-end insertion loss. GUANGYAN offers 4 stabilized light source models, W1S, W1, W2 and W2S, for field and lab link testing.",
+    "bannerImage": null,
     "diagram": {
       "src": "/images/diagrams/loss-budget-worked-example.svg",
       "width": 1200,
@@ -438,6 +443,7 @@
     "url": "https://www.iguangyan.com/products/multimeter",
     "cluster": "fiber-testing",
     "answerBlock": "Five models — Y1, Y3, Y8, Y9 and Y12 — cover 850–1625 nm power measurement with VFL options from 5 mW to 30 mW for FTTH installation and field maintenance.",
+    "bannerImage": null,
     "diagram": {
       "src": "/images/diagrams/fault-locator-decision-tree.svg",
       "width": 1200,
@@ -526,6 +532,7 @@
     "url": "https://www.iguangyan.com/products/network-tester",
     "cluster": "fiber-testing",
     "answerBlock": "GUANGYAN network testers are two models, X1 and X2, for cable tracing, wire-map and PoE live testing. The X1 is a transmitter and receiver pair; the X2 is a compact single unit. Both are supplied factory-direct with retail MOQ 1 piece and OEM orders from 10 units.",
+    "bannerImage": null,
     "diagram": {
       "src": "/images/diagrams/oem-customization-flow.svg",
       "width": 1200,
@@ -614,6 +621,7 @@
     "url": "https://www.iguangyan.com/products/opm",
     "cluster": "fiber-testing",
     "answerBlock": "The G1, G2, G5, G7, G9, G10, G11 and G12 offer three measurement range options between −70 and +26 dBm and frequency recognition at 0, 270, 1000 and 2000 Hz.",
+    "bannerImage": null,
     "diagram": {
       "src": "/images/diagrams/opm-vs-pon-connection.svg",
       "width": 1200,
@@ -702,6 +710,7 @@
     "url": "https://www.iguangyan.com/products/otdr",
     "cluster": "fiber-testing",
     "answerBlock": "An OTDR (optical time-domain reflectometer) sends test pulses into a fiber and measures the light that returns, producing a trace of distance, loss and reflections. GUANGYAN's OTDR OT reports fiber length, faults and event location; check the model specification page for its wavelengths and functions.",
+    "bannerImage": null,
     "diagram": {
       "src": "/images/diagrams/otdr-trace-anatomy.svg",
       "width": 1200,
@@ -786,6 +795,7 @@
     "url": "https://www.iguangyan.com/products/pon-opm",
     "cluster": "pon-maintenance",
     "answerBlock": "A PON optical power meter is a pass-through instrument that measures downstream and upstream power on live GPON, EPON and XGS-PON networks without disconnecting subscribers. GUANGYAN offers 2 PON power meter models, the P1 and P2, for access-network commissioning and maintenance.",
+    "bannerImage": null,
     "diagram": {
       "src": "/images/diagrams/pon-test-points.svg",
       "width": 1200,
@@ -874,6 +884,7 @@
     "url": "https://www.iguangyan.com/products/rangefinder-telescope",
     "cluster": "laser-measurement",
     "answerBlock": "GUANGYAN rangefinder telescopes are 6X HD rangefinder monoculars with IP65 protection and a 905 nm Class 1 laser. The category lists two models, C01 and C02, measuring in metres or yards, with a category range up to 2000 m. They are built for seeing and measuring distant outdoor targets.",
+    "bannerImage": null,
     "diagram": {
       "src": "/images/diagrams/oem-customization-flow.svg",
       "width": 1200,
@@ -958,6 +969,7 @@
     "url": "https://www.iguangyan.com/products/transceiver",
     "cluster": "fiber-testing",
     "answerBlock": "GUANGYAN's Fiber Optic Transceiver SFQ is a media converter bridging RJ45 copper twisted-pair cable and SC fiber, with a data rate up to 1000 Mbps. It measures 95 × 73 × 25 mm, weighs 124 g and has PWR, SC and LAN indicator LEDs. It is a single-model category for copper-to-fiber connection.",
+    "bannerImage": null,
     "diagram": {
       "src": "/images/diagrams/loss-budget-worked-example.svg",
       "width": 1200,
@@ -1042,6 +1054,7 @@
     "url": "https://www.iguangyan.com/products/vfl",
     "cluster": "fiber-testing",
     "answerBlock": "A visual fault locator sends visible red or green laser light into a fiber so technicians can see breaks, tight bends and damaged connectors as a bright glow. GUANGYAN offers 8 VFL models for fast fiber fault finding during installation, splicing and maintenance.",
+    "bannerImage": null,
     "diagram": {
       "src": "/images/diagrams/fault-locator-decision-tree.svg",
       "width": 1200,
