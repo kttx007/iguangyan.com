@@ -7,3 +7,6 @@ node_modules/
 *.log
 .env
 .env.*
+
+# 本地派单草稿（含暗号/邮箱，不进公开仓）
+agent-dispatch/

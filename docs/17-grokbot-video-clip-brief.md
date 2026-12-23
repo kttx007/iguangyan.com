@@ -1,21 +1,21 @@
 # 17 · grok bot「stills」产品剪辑派单简报（河鼓 / claude，2026-12-23）
 
 > 用途：把 Google Drive 里已有的产品视频素材，按统一规范剪成官网品类页/首页可用的短片段；大文件放 Google Drive，元数据与验收记录进本仓库。
-> 通道：grok bot 邮箱 `guangyan+stills@mail.grokbot.com`；**主题开头或正文开头带 `kttx1227@`** 才触发，否则静默。
+> 通道：grok bot 邮箱 `guangyan+stills@mail.grokbot.com`；**主题开头或正文开头带暗号（由老板单独发给发件邮箱，不写入公开仓库）** 才触发，否则静默。
 
 ## 1. 发送能力核查（o7hcv 本机）
 
 - 本机无 `mail`/`mutt`/`msmtp`/`sendmail`，无 SMTP/IMAP 环境变量；`rclone` 只配了 `gdrive:`（Drive，不是 Gmail）。**o7hcv 目前无法直接发出触发邮件，也收不到回复线程。**
 - 触发邮件需要从拥有邮箱的机器/账号发出（老板本人邮箱，或电脑端 Outlook/Gmail）。若要由 agent 发：把 Gmail 应用专用密码放进仓库外 600 文件（如 `/root/.config/guangyan/mail.env`），并写一个只发不收的 `scripts/send_mail.py`（标准库 `smtplib`，不打印密钥）。
-- grok bot 的回复是"邮件回复草稿卡"，由老板点击发送；不会自动外发。**注意：`kttx1227@` 已在本群聊天中出现，按 grok bot 自己的提醒，建议请它换一个新暗号，并只告诉发件邮箱。**
+- grok bot 的回复是"邮件回复草稿卡"，由老板点击发送；不会自动外发。**注意：暗号已在本群聊天与早前 commit 的公开仓库历史中出现，按 grok bot 自己的提醒，建议请它换一个新暗号，并只告诉发件邮箱。**
 
 ## 2. 可直接发送的触发邮件模板
 
 ```
 To: guangyan+stills@mail.grokbot.com
-Subject: kttx1227@ GUANGYAN 官网品类短视频第一批（13 品类 + 首页 1 条）
+Subject: <STILLS暗号> GUANGYAN 官网品类短视频第一批（13 品类 + 首页 1 条）
 
-kttx1227@
+<STILLS暗号>
 任务：从下列 Google Drive 素材剪出官网用产品短视频（无配音、英文硬字幕、无配乐或仅免版权轻音乐）。
 交付：成片（16:9 1920×1080 与 9:16 1080×1920 各一版）存 Drive 新目录 `guangyan-website-videos/batch1/`；
       同时给每条的时长、分辨率、码率、文件大小、首帧海报截图、英文字幕文本、素材来源路径。
