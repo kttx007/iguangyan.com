@@ -6,6 +6,15 @@
 
 格式参考 Keep a Changelog；日期为北京时间（UTC+8）。
 
+## 2026-12-24 — 站点发布日志（Wave 2B Batch 1 电影级 AI 旗舰视觉正式上线，岩羊+Grok Bot+河鼓+毕宿）
+
+### 线上部署（`https://www.iguangyan.com`，生产 commit `934bfcf`，回滚标签 `pre-wave2b1-20261223`）
+- **全面切换纯 AI 参考图生图路线**（废止抠图拼图，按 `kt-image-forge` Brand OS v2.2 执行）：
+  - **官网首页 Hero**：上线 `gemini-nano-banana-3` 带 K6 真机参考图直出的 Brand OS v2.2 明亮建筑棚拍主视觉 `homepage-hero-k6-v22.webp`（47KB），新加坡端 Chromium 实测桌面与手机双端截图确认机身完整、零漂浮、无文字遮挡。
+  - **熔接机品类页 `/products/fusion-splicer`**：上线 Grok Bot 实出并经河鼓 8.0 分审定的宽幅电弧微距横幅 `category-fusion-splicer-banner.webp`（76KB）。
+  - **博客头条与 2 篇核心长文**：`/blog`、`oem-custom-fiber-optic-instruments`（8.0 分）、`how-to-choose-fiber-optic-fusion-splicer`（8.5 分）上线满幅杂志级实景封面 WebP（51–59KB，缩略图 23–27KB），正文内保留工程 SVG 图解。
+- **公网验收与状态**：公网两轮验收 **104/104 全绿**，`POST /api/public/inquiry` 正常，磁盘 77%（16G 可用），内存 3.6G 可用。
+
 ## 2026-12-23 — 站点发布日志（Wave 2A 审美/SVG/首页转化升级正式上线，岩羊设计+统筹 / 毕宿新加坡落地 / 北落标杆拆解 / 河鼓审计）
 
 ### 线上部署（`https://www.iguangyan.com`，生产 commit `a2a9d7f`，回滚标签 `pre-wave2a-20261223`）
