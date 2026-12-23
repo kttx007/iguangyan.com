@@ -6,6 +6,18 @@
 
 格式参考 Keep a Changelog；日期为北京时间（UTC+8）。
 
+## 2026-12-23 — 站点发布日志（Wave 2A 审美/SVG/首页转化升级正式上线，岩羊设计+统筹 / 毕宿新加坡落地 / 北落标杆拆解 / 河鼓审计）
+
+### 线上部署（`https://www.iguangyan.com`，生产 commit `a2a9d7f`，回滚标签 `pre-wave2a-20261223`）
+- **首页 `/` 止漏询盘**：首屏 H1 下新增 4 枚工厂量化信任徽章（Since 2013 · 2,600 m² · OEM from 10 Units · 3-Year Warranty）；品类区下新增双栏「Factory-Direct Quote & OEM Customization」转化区，嵌入 `oem-customization-flow.svg`、WhatsApp 直达按钮、Email Sales 与 `<InquiryForm>`（修复原首页 0 表单 / 0 WhatsApp 断点）。
+- **9 张品牌蓝工程矢量 SVG 全站入驻**（`/images/diagrams/*.svg`，全部通过 XML 无障碍 + 最小字号 18px + PIL 字体宽度零溢出单测）：
+  - 5 张由北落按河鼓一轮评审重做 + 岩羊复检微调：`loss-budget-worked-example.svg`、`otdr-trace-anatomy.svg`、`fusion-splicing-6-steps.svg`、`pon-test-points.svg`、`fault-locator-decision-tree.svg`。
+  - 4 张由岩羊（Gemini 设计席）按统一视觉规范补齐：`fusion-vs-mechanical-splice.svg`、`opm-vs-pon-connection.svg`、`cleaver-blade-rotation.svg`、`oem-customization-flow.svg`。
+- **博客详情模板升级（1 处改动覆盖 14 篇）**：桌面 ≥1280px 升级为 `70ch + 300px` 双栏阅读（右栏 Sticky TOC 共 114 个实测锚点 + Sticky 询价/WhatsApp 卡），正文加具名工程审核卡与 1–2 张匹配技术 SVG，表头改为 `#EFF6FF` 极简工业风 + 首列 sticky，移动端增加轻量吸底双按钮询盘条。
+- **博客列表 `/blog` 升级**：新增顶部双栏 Featured Guide 头条卡、全部 14 张卡片配 16:9 视觉缩略图区（后续可无缝切 GPT 锁型场景 WebP），并注入 `CollectionPage` + `ItemList` JSON-LD。
+- **13 个品类页 + 工具页打磨**：品类页新增对应技术图解与结构化选购指南区块；`/tools/fiber-toolkit/` 补齐显式 `<h1>`（消除全站最后 1 条审计告警）。
+- **验收与资源**：公网两轮验收 **98/98 全绿**（含 9 张 SVG），`POST /api/public/inquiry` 校验正常，磁盘稳定 76%（16G 可用），内存 3.7G 可用。
+
 ## 2026-12-23 — 站点发布日志（第一阶段正式上线，岩羊统筹 / 毕宿新加坡落地 / 河鼓与北落协同）
 
 ### 线上部署（`https://www.iguangyan.com`，生产 commit `fc1cb17`，回滚标签 `pre-seo-geo-20261223`）
