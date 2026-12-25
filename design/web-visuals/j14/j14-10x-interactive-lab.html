@@ -465,8 +465,8 @@ button{font-family:inherit;cursor:pointer}
           <img src="./j14-interior-scene-interactive.webp" width="1280" height="720" alt="Real sunlit architectural room canvas for glowing AR laser measurement visualization">
           <svg class="ar-svg" id="ar-svg" viewBox="0 0 1000 562" role="img" aria-label="Animated glowing laser beams and area/volume perspective overlay">
             <defs>
-              <!-- Real 635nm Red Laser Bloom Filter -->
-              <filter id="laserGlow" x="-30%" y="-30%" width="160%" height="160%">
+              <!-- Real 635nm Red Laser Bloom Filter (userSpaceOnUse so pure H/V lines never collapse bbox!) -->
+              <filter id="laserGlow" filterUnits="userSpaceOnUse" x="0" y="0" width="1000" height="562">
                 <feGaussianBlur stdDeviation="4.5" result="blur"/>
                 <feMerge>
                   <feMergeNode in="blur"/>
@@ -475,7 +475,7 @@ button{font-family:inherit;cursor:pointer}
                 </feMerge>
               </filter>
               <!-- Architectural Brand Blue Projection Glow -->
-              <filter id="blueGlow" x="-25%" y="-25%" width="150%" height="150%">
+              <filter id="blueGlow" filterUnits="userSpaceOnUse" x="0" y="0" width="1000" height="562">
                 <feGaussianBlur stdDeviation="3.5" result="b"/>
                 <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
               </filter>
@@ -579,7 +579,7 @@ button{font-family:inherit;cursor:pointer}
       <div class="drag-svg-box">
         <svg id="drag-svg" viewBox="0 0 960 360" role="img" aria-label="Direct-drag architectural laser cross-section">
           <defs>
-            <filter id="dotBloom" x="-50%" y="-50%" width="200%" height="200%">
+            <filter id="dotBloom" filterUnits="userSpaceOnUse" x="0" y="0" width="960" height="360">
               <feGaussianBlur stdDeviation="4" result="g"/>
               <feMerge><feMergeNode in="g"/><feMergeNode in="SourceGraphic"/></feMerge>
             </filter>
@@ -1292,7 +1292,7 @@ button{font-family:inherit;cursor:pointer}
     const sweep = dy >= 0 ? 0 : 1;
     document.getElementById('bp-arc').setAttribute('d', `M 210 220 A 82 82 0 0 ${sweep} ${ax.toFixed(1)} ${ay.toFixed(1)}`);
     document.getElementById('bp-ang-txt').textContent = `θ = ${deg >= 0 ? '+' : ''}${deg.toFixed(1)}°`;
-    document.getElementById('bp-ang-txt').setAttribute('y', dy >= 0 ? '206' : '242');
+    document.getElementById('bp-ang-txt').setAttribute('y', dy >= 0 ? Math.min(194, ay - 12).toFixed(1) : Math.max(252, ay + 20).toFixed(1));
 
     const midY = (220 + targetY) / 2 - 18;
     document.getElementById('bp-tag').setAttribute('transform', `translate(490,${Math.max(66, Math.min(286, midY)).toFixed(1)})`);
