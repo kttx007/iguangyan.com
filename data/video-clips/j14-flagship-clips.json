@@ -1,0 +1,41 @@
+{
+  "product": "GUANGYAN J14 Handheld Laser Distance Meter",
+  "updated": "2026-12-25",
+  "web_delivery_policy": "Keep raw video files in Google Drive / CDN (not in git). Use WebP poster facade + preload='none' on iguangyan.com so LCP stays unaffected.",
+  "vetted_b2b_web_clips": [
+    {
+      "id": "j14-10s-carpentry-clean",
+      "drive_file_name": "J14-10s.mp4",
+      "drive_file_id": "17mPxr4OgO3FJ0KwzC-CKzJinhKKtWIPZ",
+      "aspect": "16:9",
+      "duration_sec": 10,
+      "size_mb": 3.5,
+      "language": "text-free",
+      "qc_status": "PASS_ZERO_DEFORMATION_TEXTFREE_COMMERCIAL",
+      "best_placement": "Product page & blog on-demand real-motion film facade (zero text, Leica/Apple carpentry tone)"
+    },
+    {
+      "id": "j14-reach15-en-commercial",
+      "drive_file_name": "J14-Reach15-EN.mp4",
+      "drive_file_id": "1b8ID9z8qHR5lFgbK39GFTF2mNvq7I9sz",
+      "aspect": "16:9",
+      "duration_sec": 15,
+      "size_mb": 5.0,
+      "language": "en",
+      "qc_status": "PASS_ZERO_DEFORMATION_EN_B2B_WITH_EXAMPLE_READING_LABEL",
+      "best_placement": "English B2B solo-ceiling showcase & overseas social/landing hero"
+    }
+  ],
+  "drive_operation_footage_catalog": [
+    { "name": "4fb53d1e_J14激光测距仪模式切换.mp4", "drive_file_id": "1gyZc1n902opn7MfMX6aP-rftfCuwQv2x", "topic": "Real hand mode switching (raw source for future EN edit)" },
+    { "name": "7f24a833_J14激光测距仪App连接演示.mp4", "drive_file_id": "1JmV4zKBQT9Q_e1-ILeJFXuG4FznKTE0e", "topic": "GY-mfdmt Wi-Fi app connection real demo" },
+    { "name": "1061d032_J14校准操作演示.mp4", "drive_file_id": "1LTs5pxL3_azoLBTNpJBKdnMWCQDA1pTB", "topic": "b00k-CAL.0 field calibration demo" },
+    { "name": "3c4d2a4c_J14背光开关演示.mp4", "drive_file_id": "1x9LtbsvFrP8vE7B9KmxwOXOJtARYYXDw", "topic": "LCD backlight toggle demo" },
+    { "name": "J14-Solo16.mp4", "drive_file_id": "1jz6_B_MizL8Lm1zzHTHQqI7ZHBqti07Q", "topic": "Solo measuring clip" },
+    { "name": "J14-The-Fit.mp4", "drive_file_id": "1RG5YUyIDRzgPy80noA8_7MUy06d7WhQA", "topic": "Interior fit-out clip" }
+  ],
+  "rejected_for_en_b2b_web": [
+    { "name": "j14-screen-cut-v2.mp4", "drive_file_id": "1VJFKA8o1PpzpQKdWKeZO1IoUTDRLOrWH", "reason": "Chinese Douyin text + non-compliant drop-proof/6063 copy" },
+    { "name": "j14-range-cut.mp4", "drive_file_id": "1piongILnN5KXfQ-HfeEvXjPP3wSIPIbs", "reason": "Chinese captions + claims voice broadcast standard on all models (Manual V1.1 marks optional)" }
+  ]
+}
