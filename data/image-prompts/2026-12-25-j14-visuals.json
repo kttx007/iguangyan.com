@@ -76,15 +76,6 @@
     "alt": "Macro close-up of GUANGYAN J14 brushed aluminum housing, CLR/OFF, Mode/UNIT rocker, and orange circular DIST key"
   },
   {
-    "id": "j14-ceiling-beam-s01",
-    "method": "verified_existing_drive_asset",
-    "source_drive_file": "J14-S01.png",
-    "source_drive_id": "1xaQD0N31-Ec7VIe4ffY3RxS3iChJVXb2",
-    "output_webp": "design/web-visuals/j14/j14-ceiling-beam-s01.webp",
-    "hardware_qc": "PASS_5_OF_5_ZERO_DEFORMATION_AND_VERIFIED_TOP_OPTICS",
-    "alt": "Overhead ceiling height measurement with GUANGYAN J14 projecting a vertical red laser beam from the left emitter aperture at 2.650 m"
-  },
-  {
     "id": "j14-task-modes-diagram",
     "method": "verified_existing_drive_asset",
     "source_drive_file": "j14-task-diagram.png",
@@ -128,5 +119,29 @@
     "output_webp": "design/web-visuals/j14/j14-interior-scene-interactive.webp",
     "hardware_qc": "PASS_NO_HARDWARE_IN_FRAME",
     "alt": "Wide straight-on architectural renovation room canvas for interactive laser measurement demonstration"
+  },
+  {
+    "id": "j14-ip54-fullbleed",
+    "method": "two_stage_textfree_fullbleed_3x2_gpt",
+    "model": "gpt-image-2.6-sunburst",
+    "output_webp": "design/web-visuals/j14/j14-ip54-fullbleed.webp",
+    "hardware_qc": "PASS_5_OF_5_ZERO_DEFORMATION_TEXTFREE_FULLBLEED",
+    "alt": "Full-bleed macro of brushed aluminum GUANGYAN J14 resting on wet steel with water droplets and mineral dust illustrating IP54 splash and dust resistance"
+  },
+  {
+    "id": "j14-ceiling-realpersp",
+    "method": "two_stage_textfree_fullbleed_3x2_gpt_real_camera_perspective",
+    "model": "gpt-image-2.6-sunburst",
+    "output_webp": "design/web-visuals/j14/j14-ceiling-realpersp.webp",
+    "hardware_qc": "PASS_5_OF_5_ZERO_DEFORMATION_REAL_EYELEVEL_PERSPECTIVE",
+    "alt": "Eye-level photograph of hand holding GUANGYAN J14 strictly vertical projecting a straight red laser beam onto a sunlit plaster ceiling at 2.650 m with top lenses naturally hidden above eye level"
+  },
+  {
+    "id": "j14-keypad-fullbleed",
+    "method": "two_stage_textfree_fullbleed_3x2_gpt",
+    "model": "gpt-image-2.6-sunburst",
+    "output_webp": "design/web-visuals/j14/j14-keypad-fullbleed.webp",
+    "hardware_qc": "PASS_5_OF_5_ZERO_DEFORMATION_TEXTFREE_FULLBLEED",
+    "alt": "Full-bleed Leica-style macro of GUANGYAN J14 micro-blasted aluminum keypad, orange DIST button, USB-C port, and lanyard cutout"
   }
 ]
