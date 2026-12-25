@@ -30,7 +30,7 @@ Designed for interior remodeling contractors, flooring and tile estimators, cabi
 | **J14-Y** | J14-Y60A / Y80A / Y100A / Y120A | 60 / 80 / 100 / 120 m | 1100 mAh Li-ion (Type-C) | Yes (A-series) | — |
 | **J14-YS** | J14-Y60AS / Y80AS / Y100AS / Y120AS | 60 / 80 / 100 / 120 m | 1100 mAh Li-ion (Type-C) | Yes (A-series) | Yes (direct Wi-Fi `KT-J14`) |
 
-*Note:* Voice broadcast availability is variant-dependent (marked optional in Manual V1.1). Confirm exact SKU configuration, per-model certifications, warranty terms, and MOQ with our sales engineering team before ordering.
+*Note:* Voice broadcast availability is variant-dependent (marked optional in Manual V1.1). Standard baseline terms follow GUANGYAN Brand Guidelines V3.0 (1 pc stock MOQ, 10 pcs OEM MOQ, 3-year factory warranty); confirm exact SKU configuration, pricing, lead time, and destination-market compliance docs with our sales engineering team before ordering.
 
 ## Verified technical specifications (J14 User Manual V1.1)
 
@@ -51,7 +51,7 @@ Designed for interior remodeling contractors, flooring and tile estimators, cabi
 
 ## Factory-direct supply & OEM customization
 
-GUANGYAN (Shenzhen Kaiteng Communication Co., Ltd., Shenzhen, China, since 2013) operates a 2,600 m² manufacturing facility with 3 production lines, supporting payment via **T/T, Alibaba Trade Assurance, and PayPal**. OEM/private-label options for the J14 include custom logo laser engraving and English color-box packaging—exact minimum order quantities, unit pricing, warranty coverage, and lead time are confirmed per SKU within 24 hours via our [contact page](https://www.iguangyan.com/contact) or [OEM solutions page](https://www.iguangyan.com/solutions).
+GUANGYAN (Shenzhen Kaiteng Communication Co., Ltd., Shenzhen, China, since 2013) operates a 2,600 m² manufacturing facility with 3 production lines, supporting payment via **T/T, Alibaba Trade Assurance, and PayPal**. Standard Brand Guidelines V3.0 terms include **1 pc stock MOQ, 10 pcs OEM customization MOQ** (custom logo laser engraving and English color-box packaging), and a **3-year factory warranty**—unit pricing, lead time, and destination-market docs are confirmed per SKU within 24 hours via our [contact page](https://www.iguangyan.com/contact) or [OEM solutions page](https://www.iguangyan.com/solutions).
 
 ## Frequently asked questions
 
@@ -62,7 +62,7 @@ A: The **J14-YS** series (`J14-Y60AS`, `Y80AS`, `Y100AS`, `Y120AS`) includes bui
 A: Compact models on the [laser rangefinder category page](https://www.iguangyan.com/products/laser-rangefinder) focus on ultra-slim 40–60 m everyday carry with 150–300 mAh batteries, whereas the J14 adds up to 120 m range options, a 1100 mAh Type-C Li-ion option, Auto-Horizontal/Auto-Vertical tilt modes, `b00k-CAL.0` self-calibration, and optional Wi-Fi remote triggering.
 
 **Q3: Can I order J14 samples or OEM branded batches?**
-A: Yes. Send your target SKU (D / Y / YS), range tier (60–120 m), quantity, destination country, and any OEM logo or packaging needs through the [contact page](https://www.iguangyan.com/contact) for confirmed per-model datasheet terms, MOQ, warranty, and quotation within 24 hours.
+A: Yes. Under our Brand Guidelines V3.0 baseline, standard stock units start at **1 pc MOQ**, OEM logo/packaging batches start at **10 pcs MOQ**, and coverage includes a **3-year factory warranty**. Send your target SKU (D / Y / YS), range tier (60–120 m), quantity, destination country, and any OEM needs through the [contact page](https://www.iguangyan.com/contact) for a confirmed datasheet and quotation within 24 hours.
 
 **Q4: Should I choose the J14 or a rangefinder telescope for outdoor measuring?**
 A: The J14 uses a 635 nm red laser rated IP54 for interior layout and sheltered construction work up to 120 m. For bright open-air outdoor targets between 500 m and 2000 m, choose an IP65 magnifying optic from our [rangefinder telescope category](https://www.iguangyan.com/products/rangefinder-telescope).
