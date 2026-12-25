@@ -64,10 +64,10 @@
 
 | 体裁 | 目标 | 独立骨架与核心组件 | 当前进展 |
 |---|---|---|---|
-| **① 产品旗舰落地页** | 3 秒建厂信、收 B2B RFQ | `1280px` 12 栏建筑展台 + 六屏信任动线（首屏展台 → 能力矩阵 → 20% 深空微距 → 一线工况 → 参数与认证分列 → 询盘页脚） | 轻量样板已落库：[j14-brand-v3-product-prototype.html](../design/web-visuals/j14/j14-brand-v3-product-prototype.html)（52 KB，无 base64） |
-| **② 技术科普 / GEO 诊断长文** | 拿 Google 与 AI 引擎权威引用 | `68–72ch` 阅读主栏 + 侧栏浮动目录 + 首屏 40–60 词 Answer Block + 原创几何/光路 SVG + `FAQPage` | Markdown 事实稿已就绪：[laser-distance-meter-accuracy-field-guide.md](../content/blog/laser-distance-meter-accuracy-field-guide.md) |
-| **③ 功能讲解 / 实操上手指南** | 1 分钟上手、降售后 | 左真机四键 + LCD 联动模拟器，右分步任务卡与 `ERROR201–211` 速查 + `HowTo` Schema | Markdown 事实稿已就绪：[how-to-use-a-laser-distance-meter.md](../content/blog/how-to-use-a-laser-distance-meter.md) |
-| **④ 卖点强推 / 转化推文** | 快速拿样、OEM 小批成交 | 痛点 vs 爽点强对比 + 满出血工况视觉 + 核心差异钩子（单人 120 m 直连 Wi-Fi、10 台激光雕标 OEM）+ 快速询盘 | 规划于两篇博客专版之后展开 |
+| **① 产品旗舰落地页** | 3 秒建厂信、收 B2B RFQ | `1280px` 12 栏建筑展台 + 六屏信任动线（首屏展台 → 能力矩阵 → 20% 深空微距 → 一线工况 → 参数与认证分列 → 询盘页脚） | 轻量样板已落库：[j14-brand-v3-product-prototype.html](../design/web-visuals/j14/j14-brand-v3-product-prototype.html)（52 KB，四视口已验收） |
+| **② 技术科普 / GEO 诊断长文** | 拿 Google 与 AI 引擎权威引用 | `68–72ch` 阅读主栏 + 侧栏浮动目录 + 首屏 40–60 词 Answer Block + 实时容差/余弦曲线 SVG + 6 误差诊断台 + `FAQPage` | **专版已落库并通过四视口验收**：[blog-j14-accuracy-geo-editorial.html](../design/web-visuals/j14/blog-j14-accuracy-geo-editorial.html)（对应稿件：[laser-distance-meter-accuracy-field-guide.md](../content/blog/laser-distance-meter-accuracy-field-guide.md)） |
+| **③ 功能讲解 / 实操上手指南** | 1 分钟上手、降售后 | 左粘性 J14 真机四键 + LCD 联动模拟器，右 8 模式几何联动图 + `b00k-CAL.0` 步进 + `ERROR201–211` 排障 + `HowTo` | **专版已落库并通过四视口验收**：[blog-j14-how-to-interactive-guide.html](../design/web-visuals/j14/blog-j14-how-to-interactive-guide.html)（对应稿件：[how-to-use-a-laser-distance-meter.md](../content/blog/how-to-use-a-laser-distance-meter.md)） |
+| **④ 卖点强推 / 转化推文** | 快速拿样、OEM 小批成交 | 痛点 vs 爽点强对比 + 满出血工况视觉 + 核心差异钩子（单人 120 m 直连 Wi-Fi、10 台激光雕标 OEM）+ 快速询盘 | 下一阶段展开 |
 
 ---
 

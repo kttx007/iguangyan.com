@@ -1,0 +1,1088 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>How to Use a Laser Distance Meter: Modes, Tilt &amp; Wi-Fi | GUANGYAN Field Manual</title>
+<meta name="description" content="Learn how to use a laser distance meter step by step: datum switching, 8 modes (Pythagorean &amp; tilt), m/ft/in units, Wi-Fi remote app, b00k-CAL.0, and error codes.">
+<link rel="icon" type="image/svg+xml" href="../brand-v3/guangyan-badge.svg">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "HowTo",
+      "name": "How to Use a Laser Distance Meter (GUANGYAN J14 Step-by-Step Guide)",
+      "description": "Power on, confirm front-or-rear reference edge, choose m/ft/in units, and master all 8 measurement modes, direct Wi-Fi remote triggering (GY-mfdmt), and b00k-CAL.0 self-calibration.",
+      "totalTime": "PT2M",
+      "tool": [{ "@type": "HowToTool", "name": "GUANGYAN J14 Handheld Laser Distance Meter" }],
+      "step": [
+        { "@type": "HowToStep", "name": "Power on and choose units", "text": "Hold the orange DIST key to power on, then long-press +/- UNIT (~2 s) to cycle m, ft, or in." },
+        { "@type": "HowToStep", "name": "Confirm reference datum edge", "text": "Verify the top-left screen icon matches rear-edge (default, includes 115 mm body) or long-press Mode for front-edge." },
+        { "@type": "HowToStep", "name": "Aim and lock measurement", "text": "Tap DIST once to illuminate the 635 nm red dot, aim cleanly, and tap DIST again to capture (or hold DIST for Continuous MAX/MIN)." },
+        { "@type": "HowToStep", "name": "Select indirect or tilt modes", "text": "Short-press Mode to step through Area, Volume, Pythagorean, Auto-Horizontal, and Auto-Vertical modes." },
+        { "@type": "HowToStep", "name": "Optional solo Wi-Fi remote", "text": "On J14-YS, press CLR/OFF + Mode together, join KT-J14 Wi-Fi (password 12345678), and trigger live shots in GY-mfdmt." }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        { "@type": "Question", "name": "How do I switch between front-edge and rear-edge measurement on the GUANGYAN J14?", "acceptedAnswer": { "@type": "Answer", "text": "Long-press the Mode key (~2 s) to toggle between default rear-edge baseline (includes the 115 mm housing) and front-edge baseline (excludes the housing)." } },
+        { "@type": "Question", "name": "How do I switch units between metres, feet, and inches?", "acceptedAnswer": { "@type": "Answer", "text": "Long-press the +/- UNIT key to cycle m, ft, and in. Your selected unit saves automatically on power-off." } },
+        { "@type": "Question", "name": "How do I connect the GUANGYAN J14-YS to my phone over Wi-Fi?", "acceptedAnswer": { "@type": "Answer", "text": "Short-press CLR/OFF and Mode together to turn on the KT-J14 Wi-Fi hotspot, join with default password 12345678, then open GY-mfdmt and tap Connect Rangefinder." } },
+        { "@type": "Question", "name": "How do I review saved measurement history?", "acceptedAnswer": { "@type": "Answer", "text": "Short-press Mode and +/- UNIT simultaneously to open History. Press Mode to scroll up, +/- UNIT to scroll down, and CLR/OFF to exit." } },
+        { "@type": "Question", "name": "How do I enter b00k-CAL.0 self-calibration mode on the J14?", "acceptedAnswer": { "@type": "Answer", "text": "Power off completely first. Long-press DIST, then short-press DIST within 1 second until b00k-CAL.0 appears. Tap DIST to dial -9 to +9 mm, then long-press through bP (sound) and bL (backlight) to save." } }
+      ]
+    }
+  ]
+}
+</script>
+<style>
+:root{
+  --brand-blue:#2260AB;
+  --brand-blue-dark:#1B4E8C;
+  --eng-orange:#FF840C;
+  --paper:#F7F7F5;
+  --stage:#FFFFFF;
+  --deep:#14181D;
+  --graphite:#1E1E1E;
+  --muted:#555A62;
+  --line:#DEDEDC;
+  --sky:#78A8D8;
+  --font-display:"Space Grotesk","Inter","Noto Sans SC","PingFang SC",-apple-system,BlinkMacSystemFont,sans-serif;
+  --font-body:"Inter","Noto Sans SC","PingFang SC","Microsoft YaHei",-apple-system,BlinkMacSystemFont,sans-serif;
+  --font-mono:"IBM Plex Mono","Cascadia Mono","Consolas","SFMono-Regular",Menlo,monospace;
+}
+*,*::before,*::after{box-sizing:border-box;border-radius:0!important}
+html{scroll-behavior:smooth;background:var(--paper);color:var(--graphite)}
+body{
+  margin:0;font-family:var(--font-body);font-size:16px;line-height:1.72;
+  color:var(--graphite);background:var(--paper);-webkit-font-smoothing:antialiased;
+  overflow-x:hidden;
+}
+img{display:block;max-width:100%}
+a{color:var(--brand-blue);text-decoration:none}
+a:hover{text-decoration:underline}
+.mono{font-family:var(--font-mono);font-variant-numeric:tabular-nums;white-space:nowrap}
+.nowrap{white-space:nowrap;font-variant-numeric:tabular-nums}
+.orange-dash{width:32px;height:3px;background:var(--eng-orange);margin:0 0 12px}
+
+/* Header & Task Utility Bar */
+.site-header{
+  position:sticky;top:0;z-index:100;background:var(--stage);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  max-width:1240px;margin:0 auto;padding:0 28px;height:76px;
+  display:flex;align-items:center;justify-content:space-between;gap:20px;
+}
+.logo-link{display:inline-flex;align-items:center;gap:14px;flex-shrink:0}
+.logo-a{height:50px;width:auto;display:block}
+.header-divider{width:1px;height:22px;background:var(--line)}
+.manual-label{font-size:13.5px;font-weight:600;color:var(--muted)}
+.task-nav{display:flex;align-items:center;gap:22px}
+.task-nav a{font-size:13.5px;font-weight:600;color:var(--graphite);padding:6px 0;border-bottom:2px solid transparent}
+.task-nav a:hover{color:var(--brand-blue);border-bottom-color:var(--eng-orange);text-decoration:none}
+.lang-toggle{
+  border:1px solid var(--line);background:var(--paper);color:var(--graphite);
+  padding:7px 12px;font-size:13px;font-weight:600;cursor:pointer;font-family:var(--font-body);
+}
+.lang-toggle:hover{border-color:var(--brand-blue);color:var(--brand-blue)}
+
+/* Mobile Quick-Jump Strip */
+.mobile-bar{
+  display:none;background:var(--paper);border-bottom:1px solid var(--line);
+  overflow-x:auto;-webkit-overflow-scrolling:touch;
+}
+.mobile-bar-inner{display:flex;gap:8px;padding:10px 18px;min-width:max-content}
+.mobile-bar a{
+  font-size:13px;font-weight:600;color:var(--graphite);background:var(--stage);
+  border:1px solid var(--line);padding:6px 11px;white-space:nowrap;
+}
+
+/* Opening Strip: Task-Oriented Manual Header */
+.guide-opener{background:var(--stage);border-bottom:1px solid var(--line);padding:36px 0 44px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 28px}
+.crumb{display:flex;flex-wrap:wrap;gap:8px;font-size:13px;color:var(--muted);margin:0 0 22px}
+.crumb a{color:var(--muted)}
+.opener-grid{
+  display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:40px;align-items:start;
+}
+.guide-opener h1{
+  font-family:var(--font-display);font-size:clamp(30px,3.6vw,44px);
+  line-height:1.16;letter-spacing:-.02em;margin:0 0 14px;color:var(--graphite);
+}
+.opener-lead{font-size:16px;color:var(--muted);margin:0 0 20px;max-width:60ch}
+.safety-strip{
+  display:flex;flex-wrap:wrap;gap:10px 20px;font-size:13px;color:var(--graphite);
+  padding:12px 16px;background:var(--paper);border:1px solid var(--line);
+}
+.quick-steps-box{
+  background:var(--paper);border:1px solid var(--line);border-top:2px solid var(--brand-blue);
+  padding:20px 22px;
+}
+.quick-steps-title{font-size:13px;font-weight:700;color:var(--brand-blue);margin:0 0 10px}
+.quick-steps-list{margin:0;padding-left:18px;font-size:14.5px;line-height:1.62;color:var(--graphite)}
+.quick-steps-list li{margin-bottom:5px}
+
+/* SIGNATURE SPLIT WORKBENCH: Sticky Real J14 Console (Left) + Synchronized 8-Mode Manual (Right) */
+.workbench-band{padding:48px 0 64px;border-bottom:1px solid var(--line)}
+.workbench-grid{
+  display:grid;grid-template-columns:360px minmax(0,1fr);gap:36px;align-items:start;
+}
+.device-dock{
+  position:sticky;top:96px;background:var(--stage);border:1px solid var(--line);padding:22px;
+}
+.dock-head{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:14px}
+.dock-head h2{font-family:var(--font-display);font-size:18px;margin:0;color:var(--graphite)}
+.unit-pill{display:flex;gap:4px}
+.mini-btn{
+  border:1px solid var(--line);background:var(--paper);color:var(--graphite);
+  padding:5px 9px;font-size:12px;font-weight:700;cursor:pointer;font-family:var(--font-mono);
+}
+.mini-btn.active{background:var(--brand-blue);border-color:var(--brand-blue);color:#FFFFFF}
+
+/* Real J14 Front Studio Photo + Calibrated Live LCD + 4 Physical Keys */
+.j14-stage{
+  position:relative;width:100%;max-width:260px;margin:0 auto 14px;background:#FFFFFF;
+}
+.j14-stage img{width:100%;height:auto}
+.j14-lcd{
+  position:absolute;left:35.92%;top:12.17%;width:28.25%;height:36.17%;
+  background:#F7F7F5;padding:5px 6px;
+  display:flex;flex-direction:column;justify-content:space-between;
+  font-family:var(--font-mono);color:var(--graphite);pointer-events:none;
+}
+.lcd-top{
+  display:flex;justify-content:space-between;font-size:8px;font-weight:700;
+  color:var(--brand-blue);border-bottom:1px solid var(--line);padding-bottom:2px;
+}
+.lcd-hist{font-size:8px;text-align:right;line-height:1.28;color:var(--muted)}
+.lcd-main{font-size:13px;font-weight:700;text-align:right;color:var(--graphite);line-height:1.1}
+.lcd-mode{font-size:7.5px;font-weight:700;text-align:right;color:var(--brand-blue)}
+.key-hit{position:absolute;background:transparent;border:2px solid transparent;cursor:pointer;transition:background .1s,border-color .1s}
+.key-hit:hover,.key-hit:focus-visible{border-color:var(--eng-orange);background:rgba(255,132,12,.2);outline:none}
+.key-dist{left:51.67%;top:61.50%;width:12.42%;height:12.50%}
+.key-clr{left:34%;top:60%;width:12%;height:10%}
+.key-mode{left:34%;top:71%;width:12%;height:9%}
+.key-unit{left:34%;top:80%;width:12%;height:9%}
+
+.lcd-feedback{
+  background:var(--paper);border:1px solid var(--line);padding:12px 14px;margin-bottom:12px;
+}
+.lcd-feedback strong{display:block;font-size:13.5px;color:var(--graphite);margin-bottom:3px}
+.lcd-feedback span{font-size:12.5px;color:var(--muted);line-height:1.5;display:block}
+.combo-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
+.combo-btn{
+  border:1px solid var(--line);background:var(--paper);color:var(--graphite);
+  padding:8px 8px;font-size:12px;font-weight:600;cursor:pointer;text-align:center;
+  font-family:var(--font-body);
+}
+.combo-btn:hover{border-color:var(--brand-blue);color:var(--brand-blue)}
+.combo-btn.active{background:var(--brand-blue);border-color:var(--brand-blue);color:#FFFFFF}
+
+/* Right Column: Operational Sections */
+.ops-col{display:flex;flex-direction:column;gap:48px}
+.ops-block{scroll-margin-top:96px}
+.ops-block h2{
+  font-family:var(--font-display);font-size:clamp(23px,2.4vw,30px);
+  line-height:1.22;margin:0 0 12px;color:var(--graphite);
+}
+.ops-intro{font-size:15.5px;color:var(--muted);margin:0 0 22px}
+
+/* 8-Mode Synchronized Selector + Geometry SVG */
+.mode-picker{
+  display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-bottom:16px;
+}
+.mode-card-btn{
+  text-align:left;border:1px solid var(--line);background:var(--stage);padding:11px 12px;
+  cursor:pointer;font-family:var(--font-body);
+}
+.mode-card-btn:hover{border-color:var(--brand-blue)}
+.mode-card-btn.active{background:var(--brand-blue);border-color:var(--brand-blue);color:#FFFFFF}
+.m-idx{display:block;font-family:var(--font-mono);font-size:11px;opacity:.75;margin-bottom:2px}
+.m-name{display:block;font-size:13px;font-weight:700;line-height:1.3}
+
+.mode-detail-card{
+  background:var(--stage);border:1px solid var(--line);
+  display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);align-items:stretch;
+}
+.mode-svg-pane{
+  background:var(--paper);border-right:1px solid var(--line);padding:18px;
+  display:flex;align-items:center;justify-content:center;
+}
+.mode-svg-pane svg{width:100%;max-width:300px;height:auto;display:block}
+.mode-copy-pane{padding:22px 24px;display:flex;flex-direction:column;justify-content:space-between}
+.mode-copy-pane h3{font-family:var(--font-display);font-size:20px;margin:0 0 8px}
+.mode-copy-pane p{margin:0 0 12px;font-size:14.5px;color:var(--muted);line-height:1.65}
+.mode-example{
+  background:var(--paper);border:1px solid var(--line);padding:12px 14px;
+  font-family:var(--font-mono);font-size:13px;color:var(--graphite);margin-bottom:12px;
+}
+.mode-tip{font-size:13.5px;color:var(--brand-blue);font-weight:600;margin:0}
+
+/* First-Minute Setup Step Cards */
+.setup-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.step-card{background:var(--stage);border:1px solid var(--line);padding:20px}
+.step-num{font-family:var(--font-mono);font-size:12px;font-weight:700;color:var(--brand-blue);margin-bottom:6px}
+.step-card h3{font-size:17px;margin:0 0 8px;font-family:var(--font-display)}
+.step-card p{margin:0;font-size:14px;color:var(--muted);line-height:1.65}
+
+/* Hidden Calibration Simulator */
+.cal-box{background:var(--stage);border:1px solid var(--line);padding:22px 24px}
+.cal-steps{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;margin:16px 0}
+.cal-step-btn{
+  border:1px solid var(--line);background:var(--paper);padding:10px 8px;text-align:center;
+  cursor:pointer;font-size:12.5px;font-weight:600;color:var(--graphite);font-family:var(--font-body);
+}
+.cal-step-btn.active{background:var(--brand-blue);border-color:var(--brand-blue);color:#FFFFFF}
+.cal-readout{
+  background:var(--paper);border:1px solid var(--line);padding:14px 16px;font-size:14.5px;line-height:1.65;
+}
+
+/* Interactive ERROR201-211 Diagnostic Bar */
+.err-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-bottom:14px}
+.err-btn{
+  text-align:left;border:1px solid var(--line);background:var(--stage);padding:14px 16px;
+  cursor:pointer;font-family:var(--font-body);
+}
+.err-btn:hover{border-color:var(--brand-blue)}
+.err-btn.active{border-color:var(--brand-blue);border-top:2px solid var(--brand-blue);background:var(--paper)}
+.err-code{display:block;font-family:var(--font-mono);font-size:14px;font-weight:700;color:var(--graphite)}
+.err-short{display:block;font-size:12.5px;color:var(--muted);margin-top:3px}
+.err-panel{
+  background:var(--stage);border:1px solid var(--line);padding:18px 20px;font-size:14.5px;
+}
+.err-panel strong{display:block;font-size:15.5px;margin-bottom:6px;color:var(--graphite)}
+.err-panel p{margin:0;color:var(--muted);line-height:1.65}
+
+/* DARK TACTICAL BREAK (~20% Dark Quota · Full-Bleed Keypad Macro + 4-Key + 2-Combo Map) */
+.dark-keypad-band{
+  background:var(--deep);color:#FFFFFF;padding:64px 0;
+  border-bottom:1px solid rgba(255,255,255,.12);
+}
+.dark-split{
+  display:grid;grid-template-columns:minmax(0,6fr) minmax(0,6fr);gap:48px;align-items:center;
+}
+.dark-photo{position:relative;overflow:hidden;background:#14181D}
+.dark-photo::after{content:"";position:absolute;inset:0;pointer-events:none;box-shadow:inset 0 0 42px 18px #14181D}
+.dark-photo img{width:100%;height:auto;aspect-ratio:3/2;object-fit:cover}
+.dark-keypad-band h2{
+  font-family:var(--font-display);font-size:clamp(24px,2.8vw,34px);line-height:1.22;margin:0 0 14px;
+}
+.dark-lead{color:#C8D1DC;font-size:15px;margin:0 0 24px}
+.key-map-table{width:100%;border-collapse:collapse;font-size:13.5px}
+.key-map-table th,.key-map-table td{
+  padding:11px 10px;border-bottom:1px solid rgba(255,255,255,.14);text-align:left;vertical-align:top;
+}
+.key-map-table th{color:var(--sky);font-size:12px;font-weight:700}
+.key-map-table td{color:#E4EAF1}
+.key-map-table tr:last-child td{border-bottom:none}
+
+/* Field Playbooks: Wi-Fi App, Ceiling Workflow & Daily Care (True Native Aspect Ratios) */
+.playbook-band{padding:64px 0;border-bottom:1px solid var(--line);background:var(--stage)}
+.wifi-split{
+  display:grid;grid-template-columns:minmax(0,6fr) minmax(0,6fr);gap:40px;align-items:center;
+  margin-bottom:56px;
+}
+.media-16x9{border:1px solid var(--line);overflow:hidden;background:var(--paper)}
+.media-16x9 img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+.numbered-flow{list-style:none;margin:16px 0 0;padding:0;display:flex;flex-direction:column;gap:12px}
+.numbered-flow li{
+  display:grid;grid-template-columns:32px minmax(0,1fr);gap:12px;align-items:start;
+  font-size:14.5px;line-height:1.6;color:var(--graphite);
+}
+.flow-n{
+  width:28px;height:28px;background:var(--paper);border:1px solid var(--line);
+  font-family:var(--font-mono);font-size:12.5px;font-weight:700;color:var(--brand-blue);
+  display:flex;align-items:center;justify-content:center;
+}
+
+.workflow-grid{
+  display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:32px;align-items:start;
+}
+.ceiling-card{border:1px solid var(--line);background:var(--paper);display:flex;flex-direction:column}
+.ceiling-media{aspect-ratio:3/2;overflow:hidden;background:var(--paper)}
+.ceiling-media img{width:100%;height:100%;object-fit:cover}
+.ceiling-body{padding:24px}
+.ceiling-body h3{font-family:var(--font-display);font-size:20px;margin:0 0 10px}
+.ceiling-body ul{margin:0;padding-left:18px;font-size:14.5px;line-height:1.7;color:var(--muted)}
+.ceiling-body li{margin-bottom:8px}
+
+/* True 2:3 Portrait Card for Handheld Daylight Photo + Daily Care */
+.care-card{
+  border:1px solid var(--line);background:var(--paper);
+  display:grid;grid-template-columns:210px minmax(0,1fr);align-items:stretch;
+}
+.care-photo{overflow:hidden;background:var(--paper);border-right:1px solid var(--line)}
+.care-photo img{width:100%;height:100%;object-fit:cover;aspect-ratio:2/3}
+.care-body{padding:22px}
+.care-body h3{font-family:var(--font-display);font-size:19px;margin:0 0 10px}
+.care-body ul{margin:0;padding-left:18px;font-size:14px;line-height:1.65;color:var(--muted)}
+.care-body li{margin-bottom:7px}
+
+/* FAQ & Closing Band */
+.closing-band{padding:56px 0 72px;background:var(--paper)}
+.closing-grid{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:48px;align-items:start}
+.faq-list{border-top:1px solid var(--line)}
+.faq-item{border-bottom:1px solid var(--line);background:var(--stage)}
+.faq-item summary{
+  list-style:none;cursor:pointer;padding:16px 18px;font-weight:700;font-size:15px;
+  display:flex;justify-content:space-between;align-items:center;gap:12px;
+}
+.faq-item summary::-webkit-details-marker{display:none}
+.faq-item summary::after{content:"+";font-family:var(--font-mono);font-size:18px;color:var(--brand-blue)}
+.faq-item[open] summary::after{content:"−"}
+.faq-body{padding:0 18px 16px;font-size:14.5px;color:var(--muted);line-height:1.68}
+
+.cta-box{
+  background:var(--stage);border:1px solid var(--line);border-top:2px solid var(--brand-blue);
+  padding:28px;
+}
+.cta-box h3{font-family:var(--font-display);font-size:21px;margin:0 0 10px}
+.cta-box p{font-size:14.5px;color:var(--muted);margin:0 0 18px;line-height:1.68}
+.btn-primary{
+  display:block;text-align:center;background:var(--brand-blue);color:#FFFFFF;
+  padding:13px 20px;font-size:14.5px;font-weight:600;border:1px solid var(--brand-blue);
+  margin-bottom:10px;
+}
+.btn-primary:hover{background:var(--brand-blue-dark);text-decoration:none}
+.btn-ghost{
+  display:block;text-align:center;background:var(--paper);color:var(--graphite);
+  padding:11px 18px;font-size:14px;font-weight:600;border:1px solid var(--line);
+}
+.btn-ghost:hover{border-color:var(--brand-blue);color:var(--brand-blue);text-decoration:none}
+.cta-footnote{font-size:12.5px;color:var(--muted);margin-top:14px;line-height:1.6}
+
+/* Footer */
+.site-footer{background:var(--deep);color:#C8D1DC;padding:52px 0 38px}
+.footer-grid{
+  display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px;
+  padding-bottom:28px;border-bottom:1px solid rgba(255,255,255,.12);
+}
+.footer-logo{width:96px;height:auto;margin-bottom:12px}
+.footer-slogan{font-size:14.5px;font-weight:600;color:#FFFFFF;margin:0 0 6px}
+.footer-col h3{font-size:13.5px;color:#FFFFFF;margin:0 0 10px}
+.footer-col p,.footer-col a{font-size:13.5px;color:#C8D1DC;line-height:1.7;display:block;margin:0}
+.footer-col a:hover{color:var(--sky)}
+.footer-bottom{
+  padding-top:18px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;
+  font-size:12.5px;color:#9AA6B5;
+}
+
+/* Responsive Breakpoints: 1120px (1024 laptop), 860px (768 tablet), 640px (390 mobile) */
+@media(max-width:1120px){
+  .workbench-grid{grid-template-columns:1fr;gap:28px}
+  .device-dock{position:static;display:grid;grid-template-columns:250px minmax(0,1fr);gap:24px;align-items:center}
+  .j14-stage{margin:0}
+  .mode-picker{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .workflow-grid{grid-template-columns:1fr}
+  .care-card{grid-template-columns:220px minmax(0,1fr)}
+}
+@media(max-width:860px){
+  .task-nav,.header-divider,.manual-label{display:none}
+  .mobile-bar{display:block}
+  .opener-grid,.dark-split,.wifi-split,.closing-grid,.footer-grid{grid-template-columns:1fr;gap:24px}
+  .mode-detail-card{grid-template-columns:1fr}
+  .mode-svg-pane{border-right:none;border-bottom:1px solid var(--line)}
+  .cal-steps{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .err-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:640px){
+  .wrap,.header-inner{padding-left:18px;padding-right:18px}
+  .guide-opener{padding:24px 0 32px}
+  .device-dock{grid-template-columns:1fr;padding:18px}
+  .j14-stage{max-width:230px;margin:0 auto 12px}
+  .setup-grid,.care-card{grid-template-columns:1fr}
+  .care-photo{border-right:none;border-bottom:1px solid var(--line);max-height:360px}
+  .care-photo img{aspect-ratio:4/3;object-position:center 25%}
+  .err-grid{grid-template-columns:1fr}
+  .workbench-band,.playbook-band,.dark-keypad-band,.closing-band{padding:44px 0}
+}
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo-link" href="#top" aria-label="GUANGYAN Field Manual">
+      <img class="logo-a" src="../brand-v3/guangyan-stacked-primary.svg" width="86" height="75" alt="GUANGYAN Official Logo">
+      <span class="header-divider" aria-hidden="true"></span>
+      <span class="manual-label" data-en="Interactive Field Manual" data-zh="真机交互操作手册">Interactive Field Manual</span>
+    </a>
+    <nav class="task-nav" aria-label="Manual sections">
+      <a href="#workbench" data-en="8 Modes Lab" data-zh="8 种模式实操">8 Modes Lab</a>
+      <a href="#keypad-map" data-en="4 Keys &amp; Combos" data-zh="四键与组合键">4 Keys &amp; Combos</a>
+      <a href="#wifi-guide" data-en="Wi-Fi App" data-zh="Wi-Fi 远控">Wi-Fi App</a>
+      <a href="#calibration" data-en="b00k-CAL.0" data-zh="自主校准">b00k-CAL.0</a>
+      <a href="#error-codes" data-en="Error Codes" data-zh="错误码速查">Error Codes</a>
+    </nav>
+    <button type="button" class="lang-toggle" id="lang-btn" aria-label="Toggle language">EN / 中文</button>
+  </div>
+</header>
+
+<nav class="mobile-bar" aria-label="Quick task jump">
+  <div class="mobile-bar-inner">
+    <a href="#workbench" data-en="Real J14 + 8 Modes" data-zh="真机 + 8 模式">Real J14 + 8 Modes</a>
+    <a href="#first-min" data-en="1-Min Setup" data-zh="1 分钟上手">1-Min Setup</a>
+    <a href="#calibration" data-en="b00k-CAL.0" data-zh="自校准">b00k-CAL.0</a>
+    <a href="#error-codes" data-en="ERROR201–211" data-zh="错误码速查">ERROR201–211</a>
+    <a href="#keypad-map" data-en="4 Keys Map" data-zh="四键精讲">4 Keys Map</a>
+    <a href="#wifi-guide" data-en="GY-mfdmt Wi-Fi" data-zh="Wi-Fi 远控">GY-mfdmt Wi-Fi</a>
+  </div>
+</nav>
+
+<div id="top"></div>
+
+<!-- TASK-ORIENTED OPENING STRIP -->
+<section class="guide-opener">
+  <div class="wrap">
+    <nav class="crumb" aria-label="Breadcrumb">
+      <a href="https://www.iguangyan.com/" data-en="Home" data-zh="首页">Home</a>
+      <span>/</span>
+      <a href="https://www.iguangyan.com/blog" data-en="Technical Journal" data-zh="技术专栏">Technical Journal</a>
+      <span>/</span>
+      <span data-en="How to Use a Laser Distance Meter" data-zh="激光测距仪实操上手">How to Use a Laser Distance Meter</span>
+    </nav>
+
+    <div class="opener-grid">
+      <div>
+        <div class="orange-dash"></div>
+        <h1 data-en="How to Use a Laser Distance Meter: Buttons, 8 Modes, Tilt &amp; Wi-Fi Remote" data-zh="激光测距仪保姆级上手指南：四键逻辑、8 种模式、倾角与 Wi-Fi 远控">How to Use a Laser Distance Meter: Buttons, 8&nbsp;Modes, Tilt &amp; Wi-Fi Remote</h1>
+        <p class="opener-lead" data-en="Press the real GUANGYAN J14 keypad on the left—or tap any of the 8 modes, hidden combos, and error codes on the right—to master every jobsite action in under two minutes (verified against J14 Manual V1.1)." data-zh="直接点击下方光衍 J14 真机物理四键，或点选右侧 8 种测量模式、隐藏组合键与错误码，两分钟彻底掌握全部现场操作（逐条核对 J14 说明书 V1.1）。">Press the real <strong>GUANGYAN J14</strong> keypad—or tap any of the 8&nbsp;modes, hidden combos, and error codes—to master every jobsite action in under two minutes (verified against <strong>J14 Manual V1.1</strong>).</p>
+        <div class="safety-strip">
+          <span><strong data-en="Laser Safety:" data-zh="激光安全：">Laser Safety:</strong> <span class="nowrap">Class II · 635&nbsp;nm · &lt;1&nbsp;mW</span> <span data-en="(never aim at eyes)" data-zh="（切勿直视光束）">(never aim at eyes)</span></span>
+          <span><strong data-en="Enclosure:" data-zh="防护边界：">Enclosure:</strong> <span class="nowrap">IP54</span> <span data-en="(dust &amp; splash, not drop-proof)" data-zh="（防尘防溅，非防摔/浸水）">(dust &amp; splash, not drop-proof)</span></span>
+        </div>
+      </div>
+
+      <aside class="quick-steps-box" aria-label="Quick 5-step answer">
+        <div class="quick-steps-title" data-en="30-Second Quick Start (Answer Block)" data-zh="30 秒极速上手流程">30-Second Quick Start (Answer Block)</div>
+        <ol class="quick-steps-list">
+          <li data-en="Hold orange DIST (~2 s) to power on." data-zh="长按橙色 DIST 键约 2 秒开机。">Hold orange <strong>DIST</strong> (~2&nbsp;s) to power on.</li>
+          <li data-en="Confirm Rear vs. Front datum icon (hold Mode to flip 115 mm)." data-zh="确认左上角前/后基准图标（长按 Mode 切换 115 mm 机身基准）。">Confirm Rear vs. Front datum icon (hold <strong>Mode</strong> to flip <span class="nowrap">115&nbsp;mm</span>).</li>
+          <li data-en="Hold +/- UNIT to pick m, ft, or in (auto-saved)." data-zh="长按 +/- UNIT 选择 m / ft / in（关机自动记忆）。">Hold <strong>+/- UNIT</strong> to pick <span class="nowrap">m / ft / in</span> (auto-saved).</li>
+          <li data-en="Tap DIST once to aim the red dot, tap DIST again to lock reading." data-zh="短按 DIST 亮起红点瞄准，再短按 DIST 锁定读数。">Tap <strong>DIST</strong> once to aim the red dot, tap <strong>DIST</strong> again to lock reading.</li>
+          <li data-en="Hold DIST for Continuous MAX/MIN, or press Mode to cycle 8 modes." data-zh="长按 DIST 进入连续 MAX/MIN 扫描，短按 Mode 切换 8 种模式。">Hold <strong>DIST</strong> for Continuous MAX/MIN, or tap <strong>Mode</strong> to cycle 8&nbsp;modes.</li>
+        </ol>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- SIGNATURE SPLIT WORKBENCH -->
+<section class="workbench-band" id="workbench">
+  <div class="wrap">
+    <div class="workbench-grid">
+      <!-- LEFT: STICKY REAL J14 4-KEY + LIVE LCD SIMULATOR -->
+      <aside class="device-dock" aria-label="Interactive GUANGYAN J14 real-device console">
+        <div>
+          <div class="dock-head">
+            <h2 data-en="Real J14 Console" data-zh="J14 真机联动台">Real J14 Console</h2>
+            <div class="unit-pill" role="group" aria-label="Unit toggle">
+              <button type="button" class="mini-btn active" id="u-m">m</button>
+              <button type="button" class="mini-btn" id="u-ft">ft</button>
+              <button type="button" class="mini-btn" id="u-in">in</button>
+            </div>
+          </div>
+          <div class="j14-stage">
+            <img src="./j14-studio-front-real.webp" width="1200" height="1200" alt="Official studio front photograph of GUANGYAN J14 with live interactive LCD and 4 tactile key hotspots">
+            <div class="j14-lcd" aria-live="polite">
+              <div class="lcd-top">
+                <span id="lcd-datum">REAR</span>
+                <span id="lcd-tilt">0.0°</span>
+                <span id="lcd-wifi">BAT</span>
+              </div>
+              <div class="lcd-hist" id="lcd-hist">3.000 m<br>4.000 m<br>5.000 m</div>
+              <div class="lcd-main" id="lcd-main">6.000 m</div>
+              <div class="lcd-mode" id="lcd-mode">1·SINGLE</div>
+            </div>
+            <button type="button" class="key-hit key-dist" id="k-dist" aria-label="Short press DIST to shoot"></button>
+            <button type="button" class="key-hit key-clr" id="k-clr" aria-label="Press CLR/OFF to undo"></button>
+            <button type="button" class="key-hit key-mode" id="k-mode" aria-label="Press Mode to cycle 8 modes"></button>
+            <button type="button" class="key-hit key-unit" id="k-unit" aria-label="Press +/- UNIT to toggle add/subtract"></button>
+          </div>
+        </div>
+
+        <div>
+          <div class="lcd-feedback">
+            <strong id="fb-title">Tap any key on the J14 photo or pick a mode →</strong>
+            <span id="fb-desc">Conceptual LCD simulation mapped 1:1 to J14 Manual V1.1. Click orange DIST to fire a reading, Mode to cycle 8 modes, or combos below.</span>
+          </div>
+          <div class="combo-grid">
+            <button type="button" class="combo-btn" id="c-datum" data-en="Hold Mode: Rear↔Front" data-zh="长按 Mode：前↔后基准">Hold Mode: Rear↔Front</button>
+            <button type="button" class="combo-btn" id="c-cont" data-en="Hold DIST: MAX/MIN" data-zh="长按 DIST：连续扫描">Hold DIST: MAX/MIN</button>
+            <button type="button" class="combo-btn" id="c-wifi" data-en="CLR + Mode: Wi-Fi" data-zh="CLR+Mode：开 Wi-Fi">CLR + Mode: Wi-Fi</button>
+            <button type="button" class="combo-btn" id="c-hist" data-en="Mode + UNIT: History" data-zh="Mode+UNIT：查记录">Mode + UNIT: History</button>
+          </div>
+        </div>
+      </aside>
+
+      <!-- RIGHT: SYNCHRONIZED STEP-BY-STEP OPERATIONS -->
+      <div class="ops-col">
+        <!-- BLOCK 1: ALL 8 MEASUREMENT MODES + LIVE VECTOR GEOMETRY -->
+        <div class="ops-block" id="eight-modes">
+          <div class="orange-dash"></div>
+          <h2 data-en="1. All 8 Measurement Modes (Synced to J14 LCD &amp; Geometry)" data-zh="1. 8 种测量模式全拆解（与左侧真机屏幕 &amp; 几何图实时联动）">1. All 8&nbsp;Measurement Modes (Synced to J14 LCD &amp; Geometry)</h2>
+          <p class="ops-intro" data-en="Short-press Mode to step through all eight modes in order. Watch the flashing orange leg in the diagram below—just like the flashing segment on the real J14 screen, it tells you which shot comes next." data-zh="短按 Mode 键按顺序循环 8 种模式。点击任意模式，即可同步在左侧真机屏幕与下方几何图中查看拍摄顺序和公英制算例：">Short-press <strong>Mode</strong> to step through all eight modes in order. Tap any mode card below to sync both the real J14 LCD and the exact leg-shooting geometry:</p>
+
+          <div class="mode-picker" role="tablist" aria-label="Select J14 measurement mode">
+            <button type="button" class="mode-card-btn active" data-mode="0" role="tab" aria-selected="true"><span class="m-idx">MODE 01</span><span class="m-name" data-en="Single Distance" data-zh="单次测距">Single Distance</span></button>
+            <button type="button" class="mode-card-btn" data-mode="1" role="tab" aria-selected="false"><span class="m-idx">MODE 02</span><span class="m-name" data-en="Area (L × W)" data-zh="面积测量">Area (L × W)</span></button>
+            <button type="button" class="mode-card-btn" data-mode="2" role="tab" aria-selected="false"><span class="m-idx">MODE 03</span><span class="m-name" data-en="Volume (L×W×H)" data-zh="体积测量">Volume (L×W×H)</span></button>
+            <button type="button" class="mode-card-btn" data-mode="3" role="tab" aria-selected="false"><span class="m-idx">MODE 04</span><span class="m-name" data-en="Single Pythagorean" data-zh="一次勾股">Single Pythagorean</span></button>
+            <button type="button" class="mode-card-btn" data-mode="4" role="tab" aria-selected="false"><span class="m-idx">MODE 05</span><span class="m-name" data-en="Dual Pyth (Add)" data-zh="二次勾股相加">Dual Pyth (Add)</span></button>
+            <button type="button" class="mode-card-btn" data-mode="5" role="tab" aria-selected="false"><span class="m-idx">MODE 06</span><span class="m-name" data-en="Dual Pyth (Sub)" data-zh="二次勾股相减">Dual Pyth (Sub)</span></button>
+            <button type="button" class="mode-card-btn" data-mode="6" role="tab" aria-selected="false"><span class="m-idx">MODE 07</span><span class="m-name" data-en="Auto-Horizontal" data-zh="自动水平（倾角）">Auto-Horizontal</span></button>
+            <button type="button" class="mode-card-btn" data-mode="7" role="tab" aria-selected="false"><span class="m-idx">MODE 08</span><span class="m-name" data-en="Auto-Vertical" data-zh="自动垂直（倾角）">Auto-Vertical</span></button>
+          </div>
+
+          <div class="mode-detail-card">
+            <div class="mode-svg-pane">
+              <svg id="mode-svg" viewBox="0 0 280 200" role="img" aria-label="Selected measurement mode geometric diagram"></svg>
+            </div>
+            <div class="mode-copy-pane">
+              <div>
+                <h3 id="md-title">1. Single Distance (1 Shot: D)</h3>
+                <p id="md-desc">Best for room widths, ceiling clearances, cabinet openings, and trim lengths. Tap DIST to aim, tap DIST again to lock within 0.1–3 s.</p>
+                <div class="mode-example" id="md-ex">Example: D = 6.000 m (19.69 ft / 236.2 in)</div>
+              </div>
+              <p class="mode-tip" id="md-tip">Jobsite tip: Hold DIST ~2 s for Continuous MAX/MIN sweep to capture true perpendicular width (MIN) or diagonal (MAX).</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- BLOCK 2: FIRST-MINUTE SETUP & ADD/SUBTRACT -->
+        <div class="ops-block" id="first-min">
+          <div class="orange-dash"></div>
+          <h2 data-en="2. First-Minute Setup: Datum, Continuous MAX/MIN &amp; Add/Subtract" data-zh="2. 第一分钟核心基本功：基准边、连续扫墙与加减运算">2. First-Minute Setup: Datum, Continuous MAX/MIN &amp; Add/Subtract</h2>
+          <div class="setup-grid">
+            <div class="step-card">
+              <div class="step-num">STEP 01</div>
+              <h3 data-en="Rear vs. Front Datum (115 mm)" data-zh="后基准 vs 前基准（115 mm）">Rear vs. Front Datum (<span class="nowrap">115&nbsp;mm</span>)</h3>
+              <p data-en="Default is Rear edge (seat the flat bottom against a wall/floor). When shooting outward from a window sill or counter lip, long-press Mode (~2 s) so the 115 mm housing is excluded." data-zh="开机默认后基准（底面贴墙/地面）。从窗台沿或桌面边缘向外测量时，长按 Mode 约 2 秒切换前基准以扣除 115 mm 机身长度。">Default is <strong>Rear edge</strong> (seat the flat bottom against a wall/floor). When shooting outward from a window sill or counter lip, long-press <strong>Mode</strong> (~2&nbsp;s) so the <span class="nowrap">115&nbsp;mm</span> housing is excluded.</p>
+            </div>
+            <div class="step-card">
+              <div class="step-num">STEP 02</div>
+              <h3 data-en="Continuous MAX/MIN Sweep" data-zh="连续扫描取 MAX / MIN">Continuous MAX/MIN Sweep</h3>
+              <p data-en="Hold DIST ~2 s while powered on (auto-stops after 1 min). Sweep slowly across an opposite wall and read MIN for true 90° perpendicular width; sweep into a corner and read MAX for room diagonal." data-zh="开机状态长按 DIST 约 2 秒（1 分钟自动停）。扫过对面墙面读 MIN 即真垂直净宽；扫进远墙角读 MAX 即真实对角线。">Hold <strong>DIST</strong> ~2&nbsp;s while powered on (auto-stops after 1&nbsp;min). Sweep slowly across an opposite wall and read <strong>MIN</strong> for true 90° width; sweep into a corner and read <strong>MAX</strong> for true diagonal.</p>
+            </div>
+            <div class="step-card">
+              <div class="step-num">STEP 03</div>
+              <h3 data-en="Add &amp; Subtract (+ / −) on Screen" data-zh="屏幕直接做加减（+ / −）">Add &amp; Subtract (<span class="nowrap">+ / −</span>) on Screen</h3>
+              <p data-en="After capturing any length, area, or volume, short-press +/- UNIT to choose + or −, then shoot the next span to sum wall perimeters or deduct kitchen islands and doorways." data-zh="测完任意长度、面积或体积后，短按 +/- UNIT 选择加或减，再测下一段即可自动累加踢脚线周长或扣除岛台/门洞面积。">After capturing any length, area, or volume, short-press <strong>+/- UNIT</strong> to choose <span class="nowrap">+</span> or <span class="nowrap">−</span>, then shoot the next span to sum wall perimeters or deduct islands and doorways.</p>
+            </div>
+            <div class="step-card">
+              <div class="step-num">STEP 04</div>
+              <h3 data-en="Avoiding Pythagorean ERROR202" data-zh="避开勾股模式 ERROR202">Avoiding Pythagorean <span class="nowrap">ERROR202</span></h3>
+              <p data-en="In Single/Dual Pythagorean modes, the slant hypotenuse (c) must exceed the horizontal base (b). If you overshoot or tilt off 90°, tap CLR/OFF to undo just the last leg—or switch to Auto-Horizontal tilt mode." data-zh="一次/二次勾股要求斜边 c 必须大于水平底边 b。误拍触发 ERROR202 时短按 CLR/OFF 仅撤回上一笔，或直接切至自动水平电子倾角模式。">In Single/Dual Pythagorean modes, the slant hypotenuse (<span class="nowrap">c</span>) must exceed the horizontal base (<span class="nowrap">b</span>). If you miss, tap <strong>CLR/OFF</strong> to undo just one leg—or switch to <strong>Auto-Horizontal</strong>.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- BLOCK 3: HIDDEN SETTINGS SIMULATOR (b00k-CAL.0) -->
+        <div class="ops-block" id="calibration">
+          <div class="orange-dash"></div>
+          <h2 data-en="3. Hidden Settings: b00k-CAL.0 Self-Calibration, Sound &amp; Backlight" data-zh="3. 隐藏设置菜单：b00k-CAL.0 自校准、蜂鸣与背光">3. Hidden Settings: <span class="nowrap">b00k-CAL.0</span> Self-Calibration, Sound &amp; Backlight</h2>
+          <p class="ops-intro" data-en="If a 1 m &amp; 5 m steel-tape check reveals a constant zero offset, step through the 5-stage hidden menu below—each click previews the exact J14 LCD code on the left." data-zh="若 1 m 与 5 m 钢尺复核发现恒定零点偏差，按下方 5 步走一遍隐藏菜单（点击每一步即可同步看左侧 J14 屏幕显示）：">If a <span class="nowrap">1&nbsp;m</span> &amp; <span class="nowrap">5&nbsp;m</span> steel-tape check reveals a constant zero offset, step through the 5-stage hidden menu below—each click previews the exact J14 LCD prompt:</p>
+
+          <div class="cal-box">
+            <div class="cal-steps" role="tablist">
+              <button type="button" class="cal-step-btn active" data-cal="0">1. Power OFF</button>
+              <button type="button" class="cal-step-btn" data-cal="1">2. Enter b00k-CAL</button>
+              <button type="button" class="cal-step-btn" data-cal="2">3. Dial −9..+9 mm</button>
+              <button type="button" class="cal-step-btn" data-cal="3">4. Sound (bP)</button>
+              <button type="button" class="cal-step-btn" data-cal="4">5. Backlight (bL)</button>
+            </div>
+            <div class="cal-readout" id="cal-readout">
+              <strong>Step 1 — Start Powered OFF:</strong> Long-press <code>CLR/OFF</code> until the J14 powers down completely. Hidden calibration can only be entered from an off state.
+            </div>
+          </div>
+        </div>
+
+        <!-- BLOCK 4: ERROR201-211 INSTANT DIAGNOSTIC -->
+        <div class="ops-block" id="error-codes">
+          <div class="orange-dash"></div>
+          <h2 data-en="4. J14 Error Codes &amp; Instant Field Fixes (Manual V1.1)" data-zh="4. J14 错误码与秒级现场排障（点击同步屏幕）">4. J14 Error Codes &amp; Instant Field Fixes (Manual V1.1)</h2>
+          <p class="ops-intro" data-en="Tap any error code below to see it on the J14 screen along with its exact cause and 1-line jobsite fix." data-zh="点击下方任意错误码，即可同步在真机屏幕预览并查看根因与一键解决动作：">Tap any error code below to preview it on the J14 display along with its exact cause and immediate fix:</p>
+
+          <div class="err-grid">
+            <button type="button" class="err-btn active" data-code="201"><span class="err-code">ERROR201</span><span class="err-short" data-en="Low Battery" data-zh="电量不足">Low Battery</span></button>
+            <button type="button" class="err-btn" data-code="202"><span class="err-code">ERROR202</span><span class="err-short" data-en="Impossible Triangle" data-zh="计算溢出/勾股超限">Impossible Triangle</span></button>
+            <button type="button" class="err-btn" data-code="207"><span class="err-code">ERROR207</span><span class="err-short" data-en="Signal Too Weak" data-zh="回波信号过弱">Signal Too Weak</span></button>
+            <button type="button" class="err-btn" data-code="208"><span class="err-code">ERROR208</span><span class="err-short" data-en="Signal Too Strong" data-zh="反光信号过强">Signal Too Strong</span></button>
+            <button type="button" class="err-btn" data-code="210"><span class="err-code">ERROR210</span><span class="err-short" data-en="Hardware Fault" data-zh="硬件故障告警">Hardware Fault</span></button>
+            <button type="button" class="err-btn" data-code="211"><span class="err-code">ERROR211</span><span class="err-short" data-en="Out of Range" data-zh="超出有效量程">Out of Range</span></button>
+          </div>
+          <div class="err-panel" id="err-panel">
+            <strong>ERROR201 · Low Battery Voltage</strong>
+            <p>Recharge via USB Type-C on J14-Y / J14-YS (1100 mAh Li-ion), or replace all three AAA dry cells together on J14-D. Weak voltage degrades return signal before shutdown.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 20% DARK TACTICAL BREAK: 4-KEY + 2-COMBO MACRO REFERENCE -->
+<section class="dark-keypad-band" id="keypad-map">
+  <div class="wrap">
+    <div class="dark-split">
+      <div class="dark-photo">
+        <img src="./j14-keypad-fullbleed.webp" width="1536" height="1024" alt="Dark-ground macro close-up of GUANGYAN J14 brushed aluminum keypad, orange DIST button, and Type-C port">
+      </div>
+      <div>
+        <div class="orange-dash"></div>
+        <h2 data-en="The 4-Key Layout &amp; Two Hidden Shortcuts" data-zh="四颗物理键与两组隐藏快捷组合">The 4-Key Layout &amp; Two Hidden Shortcuts</h2>
+        <p class="dark-lead" data-en="Every function in Manual V1.1 separates cleanly across short tap, ~2 s hold, and two-key press—so gloved hands never hunt through nested menus." data-zh="说明书 V1.1 的全部功能只靠短按、长按约 2 秒与双键同按三层动作区分，戴手套也能盲操。">Every function in Manual V1.1 separates cleanly across short tap, ~2&nbsp;s hold, and two-key press—so gloved hands never hunt through nested menus.</p>
+        <table class="key-map-table">
+          <thead>
+            <tr>
+              <th data-en="Key" data-zh="按键">Key</th>
+              <th data-en="Short Press" data-zh="短按（点按）">Short Press</th>
+              <th data-en="Long Press (~2 s)" data-zh="长按（约 2 秒）">Long Press (~2&nbsp;s)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>DIST</strong></td><td data-en="Laser dot ON → Take shot" data-zh="开红点瞄准 → 单次测距">Laser dot ON → Take shot</td><td data-en="Power ON / Continuous MAX-MIN" data-zh="开机 / 连续 MAX-MIN 扫描">Power ON / Continuous MAX-MIN</td></tr>
+            <tr><td><strong>CLR / OFF</strong></td><td data-en="Undo last leg / Clear" data-zh="撤回上一笔 / 清零">Undo last leg / Clear</td><td data-en="Power OFF" data-zh="关机">Power OFF</td></tr>
+            <tr><td><strong>Mode</strong></td><td data-en="Cycle 8 measurement modes" data-zh="顺序切换 8 种测量模式">Cycle 8 measurement modes</td><td data-en="Rear ↔ Front edge (115 mm)" data-zh="后基准 ↔ 前基准（115 mm）">Rear ↔ Front edge (<span class="nowrap">115&nbsp;mm</span>)</td></tr>
+            <tr><td><strong>+/- UNIT</strong></td><td data-en="Toggle Add (+) / Sub (−)" data-zh="切换加 (+) / 减 (−)">Toggle Add (+) / Sub (−)</td><td data-en="Cycle m → ft → in (saved)" data-zh="循环 m → ft → in（自动记忆）">Cycle <span class="nowrap">m → ft → in</span> (saved)</td></tr>
+            <tr><td><strong>CLR + Mode</strong></td><td colspan="2" data-en="Simultaneous press → Toggle KT-J14 Wi-Fi hotspot ON/OFF (J14-YS)" data-zh="同时短按 → 开启/关闭 KT-J14 直连 Wi-Fi 热点（J14-YS）">Simultaneous press → Toggle <span class="nowrap">KT-J14</span> Wi-Fi hotspot ON/OFF (J14-YS)</td></tr>
+            <tr><td><strong>Mode + UNIT</strong></td><td colspan="2" data-en="Simultaneous press → Open History (Mode up, UNIT down, CLR exit)" data-zh="同时短按 → 查阅历史记录（Mode 上翻，UNIT 下翻，CLR 退出）">Simultaneous press → Open History (Mode up, UNIT down, CLR exit)</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FIELD PLAYBOOKS: SOLO WI-FI APP, CEILING WORKFLOW & DAILY CARE -->
+<section class="playbook-band" id="wifi-guide">
+  <div class="wrap">
+    <!-- Wi-Fi 5-Step Flow -->
+    <div class="wifi-split">
+      <div>
+        <div class="orange-dash"></div>
+        <h2 style="font-family:var(--font-display);font-size:clamp(24px,2.6vw,32px);margin:0 0 12px" data-en="5. Solo Wi-Fi Remote Measuring with GY-mfdmt (J14-YS)" data-zh="5. 单人直连 Wi-Fi 远控实操：GY-mfdmt 五步法（J14-YS）">5. Solo Wi-Fi Remote Measuring with <span class="nowrap">GY-mfdmt</span> (J14-YS)</h2>
+        <p style="color:var(--muted);margin:0 0 8px" data-en="Leave the J14-YS resting flush at Edge A while you slide a carpentry stop, drywall track, or trim mark 5–60 m away—zero walking back, zero finger-press shake." data-zh="把 J14-YS 稳放 A 端不碰机身，单人走到 5–60 米外的 B 端边看手机读数边推靠山/龙骨，彻底告别来回跑动与按机身手抖。">Leave the J14-YS resting flush at Edge A while you slide a carpentry stop, drywall track, or trim mark <span class="nowrap">5–60&nbsp;m</span> away—zero walking back, zero finger-press shake.</p>
+        <ol class="numbered-flow">
+          <li><span class="flow-n">01</span><span data-en="Seat the J14-YS flat at Edge A (confirm Rear datum icon) and power on." data-zh="将 J14-YS 底面紧贴 A 端基准面开机，确认屏幕后基准图标。">Seat the J14-YS flat at Edge A (confirm Rear datum icon) and power on.</span></li>
+          <li><span class="flow-n">02</span><span data-en="Short-press CLR/OFF + Mode simultaneously until the Wi-Fi icon appears on the LCD." data-zh="同时短按 CLR/OFF + Mode，直至屏幕亮起 Wi-Fi 图标。">Short-press <strong>CLR/OFF + Mode</strong> simultaneously until the Wi-Fi icon appears on the LCD.</span></li>
+          <li><span class="flow-n">03</span><span data-en="In smartphone Wi-Fi settings, join KT-J14... with default password 12345678." data-zh="打开手机 Wi-Fi 列表，连接 KT-J14... 热点，默认密码 12345678。">In smartphone Wi-Fi settings, join <span class="nowrap">KT-J14...</span> with default password <span class="nowrap">12345678</span>.</span></li>
+          <li><span class="flow-n">04</span><span data-en="Open the GY-mfdmt app and tap Connect Rangefinder until status reads Connected." data-zh="打开 GY-mfdmt App，点击“连接测距仪”直至显示已连接。">Open the <span class="nowrap">GY-mfdmt</span> app and tap <strong>Connect Rangefinder</strong> until status reads Connected.</span></li>
+          <li><span class="flow-n">05</span><span data-en="Walk to Edge B: tap once for a single shot, or hold the on-screen button for live continuous tracking while clamping your mark." data-zh="走到 B 端：点按触发单次测距，长按屏幕触发键开启实时连续追踪，推到目标尺寸直接锁紧。">Walk to Edge B: tap once for a single shot, or hold the on-screen trigger for live continuous tracking while clamping your mark.</span></li>
+        </ol>
+      </div>
+      <div class="media-16x9">
+        <img src="./j14-wifi-phone-studio.webp" width="1344" height="756" alt="GUANGYAN J14 upright beside a smartphone running the GY-mfdmt Wi-Fi remote measurement app">
+      </div>
+    </div>
+
+    <!-- Workflows + True 2:3 Portrait Daily Care Card -->
+    <div class="workflow-grid">
+      <div class="ceiling-card">
+        <div class="ceiling-media">
+          <img src="./j14-ceiling-realpersp.webp" width="1536" height="1024" alt="Eye-level photograph of GUANGYAN J14 held strictly vertical measuring ceiling height at 2.650 m">
+        </div>
+        <div class="ceiling-body">
+          <h3 data-en="4 Fastest Daily Jobsite Workflows" data-zh="工长每天最高频的 4 套组合打法">4 Fastest Daily Jobsite Workflows</h3>
+          <ul>
+            <li data-en="Flooring net area (Area + Subtract): Shoot main room (18.5 × 14.2 ft = 262.7 ft²), tap +/- UNIT (−), then shoot an island (6.0 × 3.0 ft) to deduct directly on screen." data-zh="地板/瓷砖净面积（面积 + 减法）：先测主房面积，短按 +/- UNIT 切减号，再测中岛/壁炉直接屏内扣减。"><strong>Flooring net area (Area + Subtract):</strong> Shoot main room (<span class="nowrap">262.7&nbsp;ft²</span>), tap <span class="nowrap">−</span>, then deduct an island footprint on screen.</li>
+            <li data-en="Floor-to-ceiling clearance (Single + Rear Datum): Stand the flat bottom on finished floor, verify 0.0° tilt, and capture soffit height one-handed—no ladder." data-zh="定制柜层高净空（单次 + 后基准）：底面立于地面盯住 0.0° 电子水平，单手免梯直测吊顶净高。"><strong>Floor-to-ceiling clearance:</strong> Stand the flat rear edge on finished floor, hold <span class="nowrap">0.0°</span> tilt, and shoot one-handed—no ladder.</li>
+            <li data-en="HVAC volume &amp; trim perimeter: Use Volume (L × W × H) for instant m³ / ft³ airflow, or Single + Add (+) around every wall for running baseboard totals." data-zh="暖通体积与踢脚线周长：用体积模式一键出 m³ / ft³，或单次测距配加号累加全屋踢脚线总长。"><strong>HVAC volume &amp; trim perimeter:</strong> Use Volume (<span class="nowrap">L×W×H</span>) for <span class="nowrap">m³ / ft³</span> airflow, or Single + <span class="nowrap">+</span> for running baseboard totals.</li>
+            <li data-en="Solo bench-stop alignment (J14-YS Wi-Fi): Rest meter at left fence, walk to far end with GY-mfdmt continuous live readout, and lock clamp at exact cut length." data-zh="单人靠山/龙骨对齐（J14-YS）：机器贴左挡板静置，远端看 GY-mfdmt 实时读数推到精准下料长度直接锁紧。"><strong>Solo stop alignment (J14-YS):</strong> Rest meter at left fence, hold continuous remote trigger in <span class="nowrap">GY-mfdmt</span>, and lock at exact cut length.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="care-card">
+        <div class="care-photo">
+          <img src="./j14-handheld-scale-clean.webp" width="832" height="1248" alt="True palm scale of the 150 g GUANGYAN J14 held in one hand in natural architectural daylight">
+        </div>
+        <div class="care-body">
+          <h3 data-en="Daily Care &amp; Surface Habits" data-zh="日常保养与靶面习惯">Daily Care &amp; Surface Habits</h3>
+          <ul>
+            <li data-en="Respect 0 °C–40 °C operating window: Let a cold winter van meter warm 10–15 min before finish millwork." data-zh="遵守 0 °C–40 °C 工作温区：冬季车内冷机请先静置回温 10–15 分钟再测精装。"><strong>0&nbsp;°C–40&nbsp;°C window:</strong> Warm a cold van meter 10–15&nbsp;min before finish millwork.</li>
+            <li data-en="Wipe top optics dry: A smudged receiver lens is the #1 hidden cause of slow 3 s captures and ERROR207." data-zh="干布轻拭顶部镜窗：接收镜片沾灰沾油是响应变慢与 ERROR207 的隐形元凶。"><strong>Clean optics dry:</strong> A smudged receiver window causes slow <span class="nowrap">3&nbsp;s</span> shots and <span class="nowrap">ERROR207</span>.</li>
+            <li data-en="Charge at 1 bar: Recharge 1100 mAh Type-C (Y/YS) or swap all 3 AAA cells (D) early for strong beam SNR." data-zh="剩一格即充/换电：及时 Type-C 充电或整套换 3 节 AAA，保障满功率回波信噪比。"><strong>Charge at 1 bar:</strong> Keep <span class="nowrap">1100&nbsp;mAh</span> Type-C or 3×AAA fresh for peak laser SNR.</li>
+            <li data-en="Carry a matte white card: Essential for clear glass, brushed steel, dark stone, or sunlit exterior marks." data-zh="常备哑光白靶卡：遇到透明玻璃、不锈钢、黑石材或强光外墙一垫即准。"><strong>Carry a matte white card:</strong> Essential for glass, polished metal, dark stone, or sunlit marks.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ + COMPANION & FACTORY CTA -->
+<section class="closing-band" id="faq">
+  <div class="wrap">
+    <div class="closing-grid">
+      <div>
+        <div class="orange-dash"></div>
+        <h2 style="font-family:var(--font-display);font-size:clamp(22px,2.4vw,28px);margin:0 0 16px" data-en="Frequently Asked Operational Questions" data-zh="高频操作问答（FAQ）">Frequently Asked Operational Questions</h2>
+        <div class="faq-list">
+          <details class="faq-item" open>
+            <summary data-en="How do I switch between front-edge and rear-edge measurement?" data-zh="如何切换前基准和后基准？">How do I switch between front-edge and rear-edge measurement?</summary>
+            <div class="faq-body" data-en="Long-press Mode (~2 s) to toggle default rear-edge (includes 115 mm body) and front-edge (excludes body). Check the top-left LCD icon before every shot." data-zh="长按 Mode 键约 2 秒即可在默认后基准（含 115 mm 机身）与前基准之间切换，每次测量前看一眼左上角图标即可。">Long-press <strong>Mode</strong> (~2&nbsp;s) to toggle default rear-edge (includes <span class="nowrap">115&nbsp;mm</span> body) and front-edge. Check the top-left LCD icon before every shot.</div>
+          </details>
+          <details class="faq-item">
+            <summary data-en="How do I switch between metres, feet, and inches on J14?" data-zh="光衍 J14 怎么切换米、英尺和英寸？">How do I switch between metres, feet, and inches on J14?</summary>
+            <div class="faq-body" data-en="Long-press +/- UNIT (~2 s) to cycle m, ft, and in. The unit preference saves automatically on power-off." data-zh="长按 +/- UNIT 键约 2 秒即可循环切换 m / ft / in，关机后自动保存。">Long-press <strong>+/- UNIT</strong> (~2&nbsp;s) to cycle <span class="nowrap">m</span>, <span class="nowrap">ft</span>, and <span class="nowrap">in</span>. Your selection saves automatically on power-off.</div>
+          </details>
+          <details class="faq-item">
+            <summary data-en="How do I connect J14-YS to my phone over Wi-Fi?" data-zh="J14-YS 如何通过 Wi-Fi 连接手机？">How do I connect J14-YS to my phone over Wi-Fi?</summary>
+            <div class="faq-body" data-en="Short-press CLR/OFF + Mode together to enable KT-J14 Wi-Fi, join in phone settings with password 12345678, then open GY-mfdmt and tap Connect Rangefinder." data-zh="同时短按 CLR/OFF + Mode 开启 KT-J14 热点，手机用密码 12345678 连入后打开 GY-mfdmt 点击连接即可。">Short-press <strong>CLR/OFF + Mode</strong> together to enable <span class="nowrap">KT-J14</span> Wi-Fi, join with password <span class="nowrap">12345678</span>, then open <span class="nowrap">GY-mfdmt</span> and tap Connect Rangefinder.</div>
+          </details>
+          <details class="faq-item">
+            <summary data-en="How do I review saved measurement history?" data-zh="如何查看已保存的历史测量记录？">How do I review saved measurement history?</summary>
+            <div class="faq-body" data-en="Short-press Mode + +/- UNIT simultaneously. Tap Mode to scroll up, +/- UNIT to scroll down, and CLR/OFF to exit." data-zh="同时短按 Mode + +/- UNIT 进入历史记录，按 Mode 上翻、+/- UNIT 下翻、CLR/OFF 退出。">Short-press <strong>Mode + +/- UNIT</strong> simultaneously. Tap <strong>Mode</strong> to scroll up, <strong>+/- UNIT</strong> to scroll down, and <strong>CLR/OFF</strong> to exit.</div>
+          </details>
+          <details class="faq-item">
+            <summary data-en="How do I enter b00k-CAL.0 self-calibration mode?" data-zh="如何进入 b00k-CAL.0 自校准模式？">How do I enter b00k-CAL.0 self-calibration mode?</summary>
+            <div class="faq-body" data-en="Power OFF completely first. Long-press DIST, then short-press DIST within 1 second until b00k-CAL.0 appears. Tap DIST to step −9 to +9 mm, then long-press through sound (bP) and backlight (bL) to save." data-zh="先彻底关机，再长按橙色 DIST 键并于 1 秒内短按一次 DIST 出现 b00k-CAL.0；短按调 −9 至 +9 mm，长按依次确认声音与背光并保存。">Power OFF completely first. Long-press <strong>DIST</strong>, then short-press <strong>DIST</strong> within 1&nbsp;s until <span class="nowrap">b00k-CAL.0</span> appears. Tap <strong>DIST</strong> to step <span class="nowrap">−9..+9&nbsp;mm</span>, then long-press through sound (<span class="nowrap">bP</span>) and backlight (<span class="nowrap">bL</span>) to save.</div>
+          </details>
+        </div>
+      </div>
+
+      <aside class="cta-box">
+        <div class="orange-dash"></div>
+        <h3 data-en="Free Printable Quick-Card &amp; J14 Factory Supply" data-zh="免费索取单页速查卡 · 深圳源头供货与定制">Free Printable Quick-Card &amp; J14 Factory Supply</h3>
+        <p data-en="Equip your crew or retail channel with our printable J14 Calibration &amp; ERROR201–211 Quick-Card, or request evaluation samples across J14-D (AAA), J14-Y (Type-C), and J14-YS (Wi-Fi)." data-zh="免费领取可打印的 J14 校准与错误码速查卡，或直接联系深圳开腾工程团队索取 J14-D / Y / YS 样机与 OEM 激光雕标报价。">Equip your crew or retail channel with our printable J14 Calibration &amp; <span class="nowrap">ERROR201–211</span> Quick-Card, or request samples across J14-D (AAA), J14-Y (Type-C), and J14-YS (Wi-Fi).</p>
+        <a class="btn-primary" href="https://www.iguangyan.com/contact" data-en="Request Quick-Card / Factory Sample" data-zh="领取速查卡 / 申请工厂样机">Request Quick-Card / Factory Sample</a>
+        <a class="btn-ghost" href="./blog-j14-accuracy-geo-editorial.html" data-en="Read Companion: 6 Field Accuracy Errors →" data-zh="阅读姊妹篇：6 大现场误差诊断 →">Read Companion: 6 Field Accuracy Errors →</a>
+        <div class="cta-footnote" data-en="Shenzhen Kaiteng Communication (since 2013 · 2,600 m² · ISO 9001:2015 manufacturing) · Standard MOQ 1 pc / OEM MOQ 10 pcs · 3-year warranty · Li-ion battery UN38.3 + MSDS." data-zh="深圳市开腾通讯（始于 2013 · 2,600 m² · 工厂 ISO 9001:2015）· 现货 1 台 / OEM 10 台起订 · 3 年质保 · 锂电芯 UN38.3 + MSDS。">Shenzhen Kaiteng Communication (since 2013 · 2,600&nbsp;m² · ISO&nbsp;9001:2015 manufacturing) · Standard MOQ 1&nbsp;pc / OEM MOQ 10&nbsp;pcs · 3-year warranty · Li-ion battery UN38.3&nbsp;+&nbsp;MSDS.</div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <img class="footer-logo" src="../brand-v3/guangyan-stacked-reverse.svg" width="96" height="84" alt="GUANGYAN Reverse Official Logo">
+        <p class="footer-slogan" data-en="Made for light." data-zh="创享通讯，为光衍生。">Made for light.</p>
+        <p data-en="Shenzhen Kaiteng Communication Co., Ltd. — Precision optical measurement instruments since 2013." data-zh="深圳市开腾通讯有限公司 — 始于 2013 年的精密光学测量仪器制造商。">Shenzhen Kaiteng Communication Co., Ltd. — Precision optical measurement instruments since 2013.</p>
+      </div>
+      <div class="footer-col">
+        <h3 data-en="J14 Content Suite" data-zh="J14 系列专题">J14 Content Suite</h3>
+        <a href="./blog-j14-accuracy-geo-editorial.html" data-en="Laser Distance Meter Accuracy: 6 Field Errors" data-zh="激光测距仪精度诊断：6 大现场误差">Laser Distance Meter Accuracy: 6 Field Errors</a>
+        <a href="./j14-brand-v3-product-prototype.html" data-en="GUANGYAN J14 Product Flagship Page" data-zh="光衍 J14 产品旗舰页">GUANGYAN J14 Product Flagship Page</a>
+        <a href="https://www.iguangyan.com/products/laser-rangefinder" data-en="All GUANGYAN Laser Rangefinders" data-zh="光衍手持激光测距仪全系列">All GUANGYAN Laser Rangefinders</a>
+      </div>
+      <div class="footer-col">
+        <h3 data-en="Safety &amp; Compliance Boundary" data-zh="安全与认证边界">Safety &amp; Compliance Boundary</h3>
+        <p data-en="J14 uses Class II 635 nm (<1 mW) visible red laser; battery packs carry UN38.3 + MSDS. Factory ISO 9001:2015 does not substitute per-model safety certs." data-zh="J14 为二类 635 nm（<1 mW）可见红光，锂电芯具 UN38.3 + MSDS；工厂 ISO 9001 不替代单机安规认证。">J14 uses Class II <span class="nowrap">635&nbsp;nm (&lt;1&nbsp;mW)</span> visible red laser; Li-ion packs carry UN38.3&nbsp;+&nbsp;MSDS. Factory ISO&nbsp;9001:2015 does not substitute per-model safety certs.</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 GUANGYAN · Shenzhen Kaiteng Communication Co., Ltd.</span>
+      <span data-en="Interactive How-To Genre III · Brand Guidelines V3.0" data-zh="真机交互操作版式 · Brand Guidelines V3.0">Interactive How-To Genre III · Brand Guidelines V3.0</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  let lang = 'en';
+  let unit = 'm'; // m | ft | in
+  let datum = 'REAR';
+  let wifiOn = false;
+  let addSub = '';
+  let curMode = 0;
+
+  const langBtn = document.getElementById('lang-btn');
+  function applyLang(){
+    document.documentElement.lang = lang === 'en' ? 'en' : 'zh-CN';
+    document.querySelectorAll('[data-en]').forEach(el => {
+      el.innerHTML = el.getAttribute(lang === 'en' ? 'data-en' : 'data-zh');
+    });
+    langBtn.textContent = lang === 'en' ? '中文' : 'EN';
+    selectMode(curMode, false);
+    selectCal(curCal, false);
+    selectErr(curErrCode, false);
+  }
+  langBtn.addEventListener('click', () => { lang = lang === 'en' ? 'zh' : 'en'; applyLang(); });
+
+  function cvt(mVal, power){
+    if (power === 2) {
+      return unit === 'm' ? mVal.toFixed(2) + ' m²' : (mVal * 10.7639).toFixed(1) + ' ft²';
+    }
+    if (power === 3) {
+      return unit === 'm' ? mVal.toFixed(2) + ' m³' : Math.round(mVal * 35.3147).toLocaleString() + ' ft³';
+    }
+    if (unit === 'm') return mVal.toFixed(3) + ' m';
+    if (unit === 'ft') return (mVal * 3.28084).toFixed(2) + ' ft';
+    return (mVal * 39.3701).toFixed(1) + ' in';
+  }
+
+  const modes = [
+    {
+      code:'1·SINGLE', tilt:'0.0°', val:6.000, pow:1, hist:[3.000,4.000,5.000],
+      tEn:'1. Single Distance (1 Shot: D)', tZh:'1. 单次测距（1 枪：D）',
+      dEn:'Best for walls, ceilings, cabinet openings, and clearances. Tap DIST to light the red dot, tap DIST again to lock in 0.1–3 s.',
+      dZh:'适合墙距、层高、柜体洞口与净空。短按 DIST 亮红点瞄准，再短按 DIST 0.1–3 秒锁定读数。',
+      exEn:()=>`Worked example: D = ${cvt(6.000,1)} (rear datum includes 115 mm body)`,
+      exZh:()=>`实操算例：D = ${cvt(6.000,1)}（默认后基准含 115 mm 机身）`,
+      tipEn:'Jobsite tip: Hold DIST ~2 s for Continuous MAX/MIN sweep to capture true perpendicular width (MIN).',
+      tipZh:'现场技巧：长按 DIST 约 2 秒连续扫描，读 MIN 锁定真垂直净宽，读 MAX 锁定对角线。',
+      svg:`<rect x="24" y="138" width="24" height="32" fill="#FFFFFF" stroke="#1E1E1E" stroke-width="2"/><line x1="248" y1="36" x2="248" y2="176" stroke="#1E1E1E" stroke-width="3"/><line x1="48" y1="154" x2="246" y2="154" stroke="#FF840C" stroke-width="3.5"/><circle cx="246" cy="154" r="5" fill="#FF840C"/><text x="148" y="142" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="13" font-weight="700" fill="#2260AB">1st Shot: D = 6.000 m</text><text x="36" y="186" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="10" fill="#555A62">J14</text>`
+    },
+    {
+      code:'2·AREA', tilt:'0.0°', val:20.80, pow:2, hist:[5.200,4.000],
+      tEn:'2. Area Mode (2 Shots: L, W)', tZh:'2. 面积测量（2 枪：长 L、宽 W）',
+      dEn:'Measure room length (L), then width (W). J14 multiplies automatically—ideal for flooring, carpet, ceramic tile, and paint estimating.',
+      dZh:'依次测出长度 L 与宽度 W，J14 自动相乘输出面积——地板、瓷砖、地毯与刷漆算量神器。',
+      exEn:()=>`Worked example: ${cvt(5.2,1)} × ${cvt(4.0,1)} = ${cvt(20.80,2)}`,
+      exZh:()=>`实操算例：${cvt(5.2,1)} × ${cvt(4.0,1)} = ${cvt(20.80,2)}`,
+      tipEn:'Net area trick: Tap +/- UNIT (−) after room area, then shoot an island footprint to deduct it on screen.',
+      tipZh:'扣洞技巧：测完主房面积后短按 +/- UNIT 选减号，再测岛台或柱子直接屏内扣除。',
+      svg:`<rect x="52" y="42" width="176" height="112" fill="rgba(34,96,171,0.08)" stroke="#2260AB" stroke-width="2"/><line x1="52" y1="154" x2="228" y2="154" stroke="#FF840C" stroke-width="3.5"/><line x1="52" y1="42" x2="52" y2="154" stroke="#2260AB" stroke-width="3"/><text x="140" y="174" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="12" font-weight="700" fill="#FF840C">1: L = 5.20 m</text><text x="38" y="102" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="12" font-weight="700" fill="#2260AB" transform="rotate(-90 38 102)">2: W = 4.00 m</text><text x="140" y="104" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="14" font-weight="700" fill="#1E1E1E">20.80 m²</text>`
+    },
+    {
+      code:'3·VOL', tilt:'0.0°', val:58.24, pow:3, hist:[5.200,4.000,2.800],
+      tEn:'3. Volume Mode (3 Shots: L, W, H)', tZh:'3. 体积测量（3 枪：长 L、宽 W、高 H）',
+      dEn:'Shoot Length, Width, and Ceiling Height in three quick taps to get instant cubic metres or cubic feet for HVAC airflow sizing.',
+      dZh:'连测长、宽、层高三笔，瞬间输出立方米或立方英尺，暖通空调风量与仓储容积一步到位。',
+      exEn:()=>`Worked example: 5.20 × 4.00 × 2.80 m = ${cvt(58.24,3)}`,
+      exZh:()=>`实操算例：5.20 × 4.00 × 2.80 m = ${cvt(58.24,3)}`,
+      tipEn:'Jobsite tip: Mistap shot 3? Short-press CLR/OFF to redo only Height without losing L and W.',
+      tipZh:'防误触：第 3 枪测偏了？短按 CLR/OFF 只撤回层高，保留已测好的长和宽。',
+      svg:`<polygon points="56,74 166,74 218,44 108,44" fill="rgba(34,96,171,0.08)" stroke="#2260AB" stroke-width="1.8"/><rect x="56" y="74" width="110" height="86" fill="rgba(34,96,171,0.05)" stroke="#2260AB" stroke-width="2"/><polygon points="166,74 218,44 218,130 166,160" fill="rgba(34,96,171,0.12)" stroke="#2260AB" stroke-width="1.8"/><line x1="56" y1="160" x2="166" y2="160" stroke="#FF840C" stroke-width="3.5"/><text x="111" y="178" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="11.5" font-weight="700" fill="#FF840C">1: L 5.2m</text><text x="206" y="158" font-family="IBM Plex Mono,monospace" font-size="11" fill="#2260AB">2: W 4.0m</text><text x="24" y="122" font-family="IBM Plex Mono,monospace" font-size="11" fill="#2260AB">3: H</text><text x="111" y="122" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="13.5" font-weight="700" fill="#1E1E1E">58.24 m³</text>`
+    },
+    {
+      code:'4·PYTH1', tilt:'36.9°', val:3.000, pow:1, hist:[5.000,4.000],
+      tEn:'4. Single Pythagorean (2 Shots: c, b)', tZh:'4. 一次勾股（2 枪：斜边 c、水平底边 b）',
+      dEn:'Measure ceiling or eaves height over an obstacle: shoot slant hypotenuse (c) first, then the strictly perpendicular 90° base (b).',
+      dZh:'越障间接测高：第 1 枪测斜边 c，第 2 枪保持严格 90° 水平测底边 b，机内自动算垂直高度 h。',
+      exEn:()=>`Worked example: c = ${cvt(5.0,1)}, b = ${cvt(4.0,1)} → h = ${cvt(3.0,1)}`,
+      exZh:()=>`实操算例：c = ${cvt(5.0,1)}, b = ${cvt(4.0,1)} → h = ${cvt(3.0,1)}`,
+      tipEn:'Avoid ERROR202: Slant c must be longer than horizontal base b, and pivot around the same rear corner.',
+      tipZh:'避坑提示：斜边 c 必须大于底边 b，且两枪绕同一底角旋转；否则触发 ERROR202。',
+      svg:`<line x1="48" y1="158" x2="226" y2="158" stroke="#2260AB" stroke-width="2.5"/><line x1="226" y1="42" x2="226" y2="158" stroke="#1E1E1E" stroke-width="2.5" stroke-dasharray="5 4"/><line x1="48" y1="158" x2="226" y2="42" stroke="#FF840C" stroke-width="3.5"/><rect x="214" y="146" width="12" height="12" fill="none" stroke="#1E1E1E" stroke-width="1.5"/><text x="122" y="92" font-family="IBM Plex Mono,monospace" font-size="12" font-weight="700" fill="#FF840C">1: c = 5.0m</text><text x="138" y="176" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="12" fill="#2260AB">2: b = 4.0m (90°)</text><text x="242" y="106" font-family="IBM Plex Mono,monospace" font-size="12" font-weight="700" fill="#1E1E1E">h=3m</text>`
+    },
+    {
+      code:'5·PYTH+', tilt:'0.0°', val:5.915, pow:1, hist:[6.500,5.000,5.300],
+      tEn:'5. Dual Pythagorean Add (3 Shots: c₁, b, c₂)', tZh:'5. 二次勾股相加（3 枪：上斜边 c₁、水平 b、下斜边 c₂）',
+      dEn:'Measure full facade or tall wall height from comfortable chest height: shoot top edge (c₁), horizontal base (b), and floor edge (c₂).',
+      dZh:'站立齐胸位置测整面高墙：依次测上斜边 c₁、水平直角边 b、下斜边 c₂，机内将上下两段高相加。',
+      exEn:()=>`Worked example: c₁=6.50, b=5.00, c₂=5.30 m → H = ${cvt(5.915,1)}`,
+      exZh:()=>`实操算例：c₁=6.50, b=5.00, c₂=5.30 m → 总高 ${cvt(5.915,1)}`,
+      tipEn:'Jobsite tip: Brace the rear base on a ladder rail or doorway jamb so all three shots share one pivot point.',
+      tipZh:'稳固技巧：把后底角顶在门框或梯杠上作为固定支点旋转三枪，精度最稳。',
+      svg:`<line x1="46" y1="110" x2="226" y2="110" stroke="#2260AB" stroke-width="2.5"/><line x1="226" y1="30" x2="226" y2="174" stroke="#1E1E1E" stroke-width="2.5" stroke-dasharray="5 4"/><line x1="46" y1="110" x2="226" y2="30" stroke="#FF840C" stroke-width="3"/><line x1="46" y1="110" x2="226" y2="174" stroke="#FF840C" stroke-width="2.5"/><text x="115" y="60" font-family="IBM Plex Mono,monospace" font-size="11.5" font-weight="700" fill="#FF840C">1: c₁</text><text x="136" y="103" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="11.5" fill="#2260AB">2: b (90°)</text><text x="115" y="160" font-family="IBM Plex Mono,monospace" font-size="11.5" font-weight="700" fill="#FF840C">3: c₂</text><text x="236" y="106" font-family="IBM Plex Mono,monospace" font-size="11" font-weight="700" fill="#1E1E1E">H₁+H₂</text>`
+    },
+    {
+      code:'6·PYTH−', tilt:'0.0°', val:2.238, pow:1, hist:[7.200,5.800,5.000],
+      tEn:'6. Dual Pythagorean Subtract (3 Shots: c₁, c₂, b)', tZh:'6. 二次勾股相减（3 枪：上斜 c₁、下斜 c₂、水平 b）',
+      dEn:'Measure an elevated window, signage banner, or beam height without climbing: shoot top (c₁), bottom (c₂), and perpendicular base (b).',
+      dZh:'不爬梯测高处窗洞或门头招牌高度：依次测上沿斜边 c₁、下沿斜边 c₂ 与水平底边 b，自动相减得窗高。',
+      exEn:()=>`Worked example: c₁=7.20, c₂=5.80, b=5.00 m → ΔH = ${cvt(2.238,1)}`,
+      exZh:()=>`实操算例：c₁=7.20, c₂=5.80, b=5.00 m → 窗高 ${cvt(2.238,1)}`,
+      tipEn:'Order check: Always shoot the upper slant (c₁) first and lower slant (c₂) second so ΔH stays positive.',
+      tipZh:'顺序提醒：务必先测上沿 c₁、再测下沿 c₂、最后测水平边 b。',
+      svg:`<line x1="46" y1="168" x2="226" y2="168" stroke="#2260AB" stroke-width="2.5"/><line x1="226" y1="34" x2="226" y2="104" stroke="#1E1E1E" stroke-width="4"/><line x1="226" y1="104" x2="226" y2="168" stroke="#DEDEDC" stroke-width="2" stroke-dasharray="4 4"/><line x1="46" y1="168" x2="226" y2="34" stroke="#FF840C" stroke-width="3"/><line x1="46" y1="168" x2="226" y2="104" stroke="#FF840C" stroke-width="2.2"/><text x="108" y="88" font-family="IBM Plex Mono,monospace" font-size="11.5" font-weight="700" fill="#FF840C">1: c₁</text><text x="148" y="138" font-family="IBM Plex Mono,monospace" font-size="11.5" font-weight="700" fill="#FF840C">2: c₂</text><text x="136" y="185" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="11" fill="#2260AB">3: b (90°)</text><text x="236" y="72" font-family="IBM Plex Mono,monospace" font-size="11.5" font-weight="700" fill="#1E1E1E">ΔH</text>`
+    },
+    {
+      code:'7·HORIZ', tilt:'+22.0°', val:7.881, pow:1, hist:[8.500,3.184],
+      tEn:'7. Auto-Horizontal (1 Shot + Electronic Tilt)', tZh:'7. 自动水平（1 枪 + 内置电子倾角）',
+      dEn:'Shoot straight over sofas, kitchen islands, or scaffolding. The J14 A-series tilt sensor reads θ automatically and outputs true horizontal distance (D × cos θ) in one shot.',
+      dZh:'直接越过沙发、中岛或脚手架射向对面墙！电子倾角同步读取仰角 θ，一枪直接输出真水平净距（D × cos θ）。',
+      exEn:()=>`Worked example: D = ${cvt(8.5,1)} @ 22° → Horiz = ${cvt(7.881,1)}`,
+      exZh:()=>`实操算例：斜距 ${cvt(8.5,1)} @ 22° → 真水平 ${cvt(7.881,1)}`,
+      tipEn:'Why it beats Pythagorean: One shot instead of two, and no guessing whether your base shot is truly 90°.',
+      tipZh:'为何优于传统勾股：只需 1 枪，彻底省去肉眼判断 90° 水平底边的误差。',
+      svg:`<rect x="118" y="134" width="46" height="32" fill="#DEDEDC" stroke="#555A62" stroke-width="1.5"/><text x="141" y="154" text-anchor="middle" font-family="Inter,sans-serif" font-size="9.5" fill="#1E1E1E">Island</text><line x1="44" y1="166" x2="232" y2="166" stroke="#2260AB" stroke-width="2.5" stroke-dasharray="6 4"/><line x1="44" y1="166" x2="232" y2="74" stroke="#FF840C" stroke-width="3.5"/><line x1="232" y1="54" x2="232" y2="166" stroke="#1E1E1E" stroke-width="2.5"/><text x="130" y="104" font-family="IBM Plex Mono,monospace" font-size="11.5" font-weight="700" fill="#FF840C">1: D=8.5m @ 22°</text><text x="140" y="185" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="11.5" font-weight="700" fill="#2260AB">Auto Horiz = 7.881 m</text>`
+    },
+    {
+      code:'8·VERT', tilt:'+32.0°', val:6.230, pow:1, hist:[9.200,7.800],
+      tEn:'8. Auto-Vertical (2 Shots + Electronic Tilt)', tZh:'8. 自动垂直（2 枪 + 内置电子倾角）',
+      dEn:'Measure vertical span between any two elevated points on a wall or facade: shoot upper point (D₁, θ₁) and lower point (D₂, θ₂) without needing a 90° horizontal reference.',
+      dZh:'无需寻找水平直角边，直接测目标上下两点斜距与倾角（D₁,θ₁ 与 D₂,θ₂），自动解算两点间精准垂直高度。',
+      exEn:()=>`Worked example: 9.20 m @ +32°, 7.80 m @ −10° → ${cvt(6.230,1)}`,
+      exZh:()=>`实操算例：9.20 m @ +32°、7.80 m @ −10° → 垂高 ${cvt(6.230,1)}`,
+      tipEn:'Jobsite tip: Ideal for vaulted ceilings, atrium openings, and exterior signage where floor access is blocked.',
+      tipZh:'适用场景：挑空客厅、中庭幕墙、户外招牌等无法贴墙测水平底边的工况。',
+      svg:`<line x1="228" y1="34" x2="228" y2="166" stroke="#2260AB" stroke-width="3.5"/><line x1="46" y1="126" x2="228" y2="34" stroke="#FF840C" stroke-width="3"/><line x1="46" y1="126" x2="228" y2="166" stroke="#FF840C" stroke-width="3"/><line x1="46" y1="126" x2="228" y2="126" stroke="#555A62" stroke-width="1" stroke-dasharray="4 4"/><text x="112" y="72" font-family="IBM Plex Mono,monospace" font-size="11" font-weight="700" fill="#FF840C">1: D₁,+32°</text><text x="116" y="164" font-family="IBM Plex Mono,monospace" font-size="11" font-weight="700" fill="#FF840C">2: D₂,−10°</text><text x="236" y="102" font-family="IBM Plex Mono,monospace" font-size="11.5" font-weight="700" fill="#2260AB">ΔV</text>`
+    }
+  ];
+
+  const lcdDatum = document.getElementById('lcd-datum');
+  const lcdTilt = document.getElementById('lcd-tilt');
+  const lcdWifi = document.getElementById('lcd-wifi');
+  const lcdHist = document.getElementById('lcd-hist');
+  const lcdMain = document.getElementById('lcd-main');
+  const lcdMode = document.getElementById('lcd-mode');
+  const fbTitle = document.getElementById('fb-title');
+  const fbDesc = document.getElementById('fb-desc');
+
+  function updateLcd(modeObj, customMain, customMode){
+    lcdDatum.textContent = datum;
+    lcdTilt.textContent = modeObj.tilt;
+    lcdWifi.textContent = wifiOn ? 'WIFI' : 'BAT';
+    lcdHist.innerHTML = modeObj.hist.map(v => cvt(v, 1)).join('<br>');
+    lcdMain.textContent = customMain || (addSub ? addSub + ' ' : '') + cvt(modeObj.val, modeObj.pow);
+    lcdMode.textContent = customMode || modeObj.code;
+  }
+
+  const modeBtns = Array.from(document.querySelectorAll('.mode-card-btn'));
+  function selectMode(idx, updateFeedback = true){
+    curMode = idx;
+    const m = modes[idx];
+    modeBtns.forEach((b, i) => {
+      b.classList.toggle('active', i === idx);
+      b.setAttribute('aria-selected', i === idx ? 'true' : 'false');
+    });
+    document.getElementById('mode-svg').innerHTML = m.svg;
+    document.getElementById('md-title').textContent = lang === 'en' ? m.tEn : m.tZh;
+    document.getElementById('md-desc').textContent = lang === 'en' ? m.dEn : m.dZh;
+    document.getElementById('md-ex').textContent = lang === 'en' ? m.exEn() : m.exZh();
+    document.getElementById('md-tip').textContent = lang === 'en' ? m.tipEn : m.tipZh;
+    updateLcd(m);
+    if (updateFeedback) {
+      fbTitle.textContent = lang === 'en' ? m.tEn : m.tZh;
+      fbDesc.textContent = lang === 'en' ? m.exEn() : m.exZh();
+    }
+  }
+  modeBtns.forEach(b => b.addEventListener('click', () => selectMode(parseInt(b.getAttribute('data-mode'), 10))));
+
+  // Unit pills
+  ['m','ft','in'].forEach(u => {
+    document.getElementById('u-' + u).addEventListener('click', () => {
+      unit = u;
+      ['m','ft','in'].forEach(x => document.getElementById('u-' + x).classList.toggle('active', x === u));
+      selectMode(curMode, false);
+      fbTitle.textContent = lang === 'en' ? `Unit switched to ${u.toUpperCase()}` : `单位已切换为 ${u.toUpperCase()}`;
+      fbDesc.textContent = lang === 'en' ? 'Long-press +/- UNIT (~2 s) on the real J14; saved automatically on power-off.' : '真机长按 +/- UNIT 约 2 秒切换，关机自动保存。';
+    });
+  });
+
+  // 4 Real Physical Key Hotspots
+  document.getElementById('k-dist').addEventListener('click', () => {
+    const m = modes[curMode];
+    const jitter = (Math.random() - 0.5) * 0.004;
+    const liveVal = Math.max(0.05, m.val + (m.pow === 1 ? jitter : 0));
+    updateLcd(m, (addSub ? addSub + ' ' : '') + cvt(liveVal, m.pow));
+    fbTitle.textContent = lang === 'en' ? 'DIST Pressed · Reading Captured' : '按下 DIST · 读数已锁定';
+    fbDesc.textContent = lang === 'en' ? `Captured ${cvt(liveVal, m.pow)} in ${m.code} (Datum: ${datum}).` : `${m.code} 模式已锁定 ${cvt(liveVal, m.pow)}（基准：${datum}）。`;
+  });
+  document.getElementById('k-mode').addEventListener('click', () => selectMode((curMode + 1) % modes.length));
+  document.getElementById('k-clr').addEventListener('click', () => {
+    addSub = '';
+    const m = modes[curMode];
+    updateLcd(m, '0.000 ' + unit, m.code);
+    fbTitle.textContent = lang === 'en' ? 'CLR/OFF Pressed · Last Leg Cleared' : '按下 CLR/OFF · 已撤回上一笔';
+    fbDesc.textContent = lang === 'en' ? 'Short-tap clears last leg inside multi-shot modes; hold ~2 s to power off.' : '短按清零/撤回上一笔；长按约 2 秒关机。';
+  });
+  document.getElementById('k-unit').addEventListener('click', () => {
+    addSub = addSub === '' ? '+' : (addSub === '+' ? '−' : '');
+    updateLcd(modes[curMode]);
+    fbTitle.textContent = lang === 'en' ? (addSub ? `Math Operator: ${addSub}` : 'Math Operator Cleared') : (addSub ? `加减运算已切换：${addSub}` : '已关闭加减运算');
+    fbDesc.textContent = lang === 'en' ? 'Short-press +/- UNIT toggles + / −; long-press switches m / ft / in.' : '短按 +/- UNIT 切换加减；长按切换 m / ft / in 单位。';
+  });
+
+  // Quick Combo Buttons
+  document.getElementById('c-datum').addEventListener('click', () => {
+    datum = datum === 'REAR' ? 'FRONT' : 'REAR';
+    updateLcd(modes[curMode]);
+    fbTitle.textContent = lang === 'en' ? `Reference Edge: ${datum} (${datum === 'REAR' ? '+115 mm body' : '0 mm front'})` : `基准已切至：${datum === 'REAR' ? '后基准（含 115 mm 机身）' : '前基准（不含机身）'}`;
+    fbDesc.textContent = lang === 'en' ? 'Match the top-left icon to the physical face resting against your wall or sill.' : '确保屏幕左上角图标与实际靠墙/靠桌沿的物理边一致。';
+  });
+  document.getElementById('c-cont').addEventListener('click', () => {
+    lcdMain.textContent = 'MIN ' + cvt(4.120, 1);
+    lcdMode.textContent = 'CONT·MAX/MIN';
+    fbTitle.textContent = lang === 'en' ? 'Continuous MAX/MIN Active (1 min)' : '已开启连续 MAX/MIN 扫描（1 分钟）';
+    fbDesc.textContent = lang === 'en' ? 'Sweep across wall for MIN (true 90° width) or into corner for MAX (diagonal).' : '横扫墙面读 MIN 得真垂直净宽；扫向墙角读 MAX 得对角线。';
+  });
+  document.getElementById('c-wifi').addEventListener('click', () => {
+    wifiOn = !wifiOn;
+    updateLcd(modes[curMode]);
+    fbTitle.textContent = lang === 'en' ? (wifiOn ? 'KT-J14 Wi-Fi Hotspot ON' : 'KT-J14 Wi-Fi Hotspot OFF') : (wifiOn ? 'KT-J14 直连 Wi-Fi 已开启' : 'KT-J14 Wi-Fi 已关闭');
+    fbDesc.textContent = lang === 'en' ? 'Join KT-J14 (pw 12345678) and open GY-mfdmt for solo remote triggering.' : '手机连 KT-J14（密码 12345678）并打开 GY-mfdmt 即可单人远控。';
+  });
+  document.getElementById('c-hist').addEventListener('click', () => {
+    lcdMode.textContent = 'HIST #08';
+    lcdMain.textContent = cvt(5.200, 1);
+    fbTitle.textContent = lang === 'en' ? 'History Review Mode (Mode + UNIT)' : '历史记录查询模式（Mode + UNIT）';
+    fbDesc.textContent = lang === 'en' ? 'Press Mode to scroll up, +/- UNIT to scroll down, CLR/OFF to exit.' : '按 Mode 上翻，+/- UNIT 下翻，CLR/OFF 返回测量。';
+  });
+
+  // Hidden Calibration 5-Step Simulator
+  let curCal = 0;
+  const calData = [
+    { lcd:'OFF', mode:'POWER OFF',
+      en:'<strong>Step 1 — Start Powered OFF:</strong> Long-press <code>CLR/OFF</code> until the J14 powers down completely. Hidden calibration can only be entered from an off state.',
+      zh:'<strong>步骤 1 — 彻底关机：</strong> 长按 <code>CLR/OFF</code> 直到 J14 完全熄屏。隐藏校准菜单只能从关机状态进入。' },
+    { lcd:'CAL 0', mode:'b00k-CAL.0',
+      en:'<strong>Step 2 — Enter b00k-CAL.0:</strong> Long-press the orange <code>DIST</code> key, then short-press <code>DIST</code> within 1 second until <code>b00k-CAL.0</code> appears.',
+      zh:'<strong>步骤 2 — 进入 b00k-CAL.0：</strong> 关机下长按橙色 <code>DIST</code>，并在 1 秒内迅速短按一次 <code>DIST</code>，屏幕显示 <code>b00k-CAL.0</code>。' },
+    { lcd:'CAL −3', mode:'−9..+9 mm',
+      en:'<strong>Step 3 — Dial Offset (−9 to +9 mm):</strong> Short-press <code>DIST</code> to step the millimetre correction until it cancels your constant steel-tape error.',
+      zh:'<strong>步骤 3 — 调节补偿值（−9 至 +9 mm）：</strong> 短按 <code>DIST</code> 步进微调，抵消钢尺复核出的恒定零点偏差。' },
+    { lcd:'bP.oN', mode:'SOUND',
+      en:'<strong>Step 4 — Toggle Beep Sound (bP.oN / bP.oFF):</strong> Long-press <code>DIST</code> to advance to sound settings; short-press to mute or enable.',
+      zh:'<strong>步骤 4 — 蜂鸣器开关（bP.oN / bP.oFF）：</strong> 长按 <code>DIST</code> 切到声音项，短按切换静音或开启提示音。' },
+    { lcd:'bL.oN', mode:'BACKLIGHT',
+      en:'<strong>Step 5 — Toggle Backlight &amp; Save (bL.oN / bL.oFF):</strong> Long-press <code>DIST</code> to backlight, short-press to toggle, then long-press once more to save and return to live mode.',
+      zh:'<strong>步骤 5 — 背光开关并保存（bL.oN / bL.oFF）：</strong> 再长按 <code>DIST</code> 到背光项，短按设置后再次长按保存退出。' }
+  ];
+  const calBtns = Array.from(document.querySelectorAll('.cal-step-btn'));
+  function selectCal(idx, touchLcd = true){
+    curCal = idx;
+    calBtns.forEach((b, i) => b.classList.toggle('active', i === idx));
+    document.getElementById('cal-readout').innerHTML = lang === 'en' ? calData[idx].en : calData[idx].zh;
+    if (touchLcd) {
+      lcdMain.textContent = calData[idx].lcd;
+      lcdMode.textContent = calData[idx].mode;
+      fbTitle.textContent = 'b00k-CAL.0 · Step ' + (idx + 1);
+      fbDesc.textContent = calData[idx].lcd + ' (' + calData[idx].mode + ')';
+    }
+  }
+  calBtns.forEach(b => b.addEventListener('click', () => selectCal(parseInt(b.getAttribute('data-cal'), 10), true)));
+
+  // Error Code Drawer
+  let curErrCode = '201';
+  const errMap = {
+    '201': { tEn:'ERROR201 · Low Battery Voltage', tZh:'ERROR201 · 电池电量不足',
+      dEn:'Recharge via USB Type-C on J14-Y / J14-YS (1100 mAh Li-ion), or replace all three AAA dry cells together on J14-D.',
+      dZh:'J14-Y / J14-YS 请使用 Type-C 充电（1100 mAh 锂电）；J14-D 请整套更换 3 节新 AAA 干电池。' },
+    '202': { tEn:'ERROR202 · Data Overflow / Impossible Pythagorean Triangle', tZh:'ERROR202 · 数据溢出 / 勾股三角形无解',
+      dEn:'In Pythagorean modes, slant c was shorter than or equal to horizontal base b. Press CLR/OFF to undo and re-shoot—or switch to Auto-Horizontal tilt mode.',
+      dZh:'勾股模式中斜边 c 小于或等于水平底边 b。短按 CLR/OFF 撤回重拍，或改用电子倾角自动水平模式。' },
+    '207': { tEn:'ERROR207 · Return Signal Too Weak', tZh:'ERROR207 · 激光回波信号过弱',
+      dEn:'Target is very dark, clear glass, or washed out by midday sun (>30,000 lux). Clean the receiver lens and place a stiff matte white target card at the mark.',
+      dZh:'目标面过暗、透明玻璃或正午强光淹没回波。先干布拭净镜片，并在目标点放一张哑光白靶卡。' },
+    '208': { tEn:'ERROR208 · Return Signal Too Strong (Specular Glare)', tZh:'ERROR208 · 镜面反光信号过强',
+      dEn:'Do not shoot directly into mirrors, polished stainless steel, or chrome at close range. Angle slightly or place a matte target card.',
+      dZh:'避免近距离直射镜子或抛光不锈钢强反光面，放一张哑光白靶卡即可稳定出数。' },
+    '210': { tEn:'ERROR210 · Hardware Self-Check Fault', tZh:'ERROR210 · 硬件自检异常',
+      dEn:'Power-cycle the J14 completely. If ERROR210 persists after restart, contact GUANGYAN technical support.',
+      dZh:'彻底关机重启一次；若开机仍持续显示 ERROR210，请联系光衍技术支持检修。' },
+    '211': { tEn:'ERROR211 · Out of Measuring Range', tZh:'ERROR211 · 超出型号有效量程',
+      dEn:'Keep target between 0.05 m and your J14 model tier (60 / 80 / 100 / 120 m). For 500–2000 m open outdoor targets, use an IP65 rangefinder telescope.',
+      dZh:'请确保目标处于 0.05 m 至对应型号上限（60 / 80 / 100 / 120 m）内；500–2000 m 户外目标请用 IP65 测距望远镜。' }
+  };
+  const errBtns = Array.from(document.querySelectorAll('.err-btn'));
+  function selectErr(code, touchLcd = true){
+    curErrCode = code;
+    errBtns.forEach(b => b.classList.toggle('active', b.getAttribute('data-code') === code));
+    const e = errMap[code];
+    document.getElementById('err-panel').innerHTML = `<strong>${lang === 'en' ? e.tEn : e.tZh}</strong><p>${lang === 'en' ? e.dEn : e.dZh}</p>`;
+    if (touchLcd) {
+      lcdMain.textContent = 'ERR ' + code;
+      lcdMode.textContent = 'DIAGNOSTIC';
+      fbTitle.textContent = lang === 'en' ? e.tEn : e.tZh;
+      fbDesc.textContent = lang === 'en' ? e.dEn : e.dZh;
+    }
+  }
+  errBtns.forEach(b => b.addEventListener('click', () => selectErr(b.getAttribute('data-code'), true)));
+
+  selectMode(0, false);
+  selectCal(0, false);
+  selectErr('201', false);
+})();
+</script>
+</body>
+</html>

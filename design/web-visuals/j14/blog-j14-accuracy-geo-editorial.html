@@ -1,0 +1,1182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Laser Distance Meter Accuracy: 6 Field Errors &amp; Fixes | GUANGYAN Technical Journal</title>
+<meta name="description" content="Why laser distance meters miss by 6 mm or 115 mm: fix cosine tilt, datum offset, sunlight &amp; shake. Compare Wi-Fi vs Bluetooth and GUANGYAN J14 tiers.">
+<link rel="icon" type="image/svg+xml" href="../brand-v3/guangyan-badge.svg">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "headline": "Laser Distance Meter Accuracy: 6 Field Errors That Dwarf ±2 mm Specs (and How to Fix Them)",
+      "description": "Why laser distance meters miss by 6 mm or 115 mm: fix cosine tilt, datum offset, sunlight and shake. Compare Wi-Fi vs Bluetooth and GUANGYAN J14 tiers.",
+      "datePublished": "2026-12-25",
+      "dateModified": "2026-12-25",
+      "author": { "@type": "Organization", "name": "GUANGYAN Technical Team" },
+      "publisher": { "@type": "Organization", "name": "GUANGYAN (Shenzhen Kaiteng Communication Co., Ltd.)" },
+      "mainEntityOfPage": "https://www.iguangyan.com/blog/laser-distance-meter-accuracy-field-guide"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.iguangyan.com/" },
+        { "@type": "ListItem", "position": 2, "name": "Technical Journal", "item": "https://www.iguangyan.com/blog" },
+        { "@type": "ListItem", "position": 3, "name": "Laser Distance Meter Accuracy", "item": "https://www.iguangyan.com/blog/laser-distance-meter-accuracy-field-guide" }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Why is my laser distance meter consistently off by 115 mm (4.5 inches)?",
+          "acceptedAnswer": { "@type": "Answer", "text": "A constant error equal to the meter's housing length means the reference edge is mismatched. The GUANGYAN J14 is 115 mm long and defaults to its rear edge. Long-press the Mode key so the display datum icon matches the physical edge touching your starting surface." }
+        },
+        {
+          "@type": "Question",
+          "name": "How much error does a small 2° aiming tilt add at 10 m?",
+          "acceptedAnswer": { "@type": "Answer", "text": "A 2° tilt over 10 m adds +6.10 mm of cosine over-reading—more than double the J14's ±2.50 mm rated tolerance at 10 m. Seating the housing flat, sweeping in Continuous MAX/MIN mode, or using the J14's electronic tilt and Auto-Horizontal mode prevents cosine drift." }
+        },
+        {
+          "@type": "Question",
+          "name": "Does the GUANGYAN J14 use Bluetooth or Wi-Fi to connect to a phone?",
+          "acceptedAnswer": { "@type": "Answer", "text": "J14-YS App variants use a built-in Wi-Fi hotspot (KT-J14) paired with the GY-mfdmt smartphone app, not Bluetooth. Resting the J14 at Edge A and triggering readings from Edge B removes finger-press shake and solo back-and-forth walking." }
+        },
+        {
+          "@type": "Question",
+          "name": "How can I tell whether my laser meter needs self-calibration or repair?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Check the meter against a taut steel tape at 1 m and 5 m. An identical constant offset at both distances (for example, +3 mm) is zero-offset drift adjustable via J14's b00k-CAL.0 (-9 mm to +9 mm). An error that grows proportionally with distance indicates scale drift and requires service." }
+        },
+        {
+          "@type": "Question",
+          "name": "Can a 635 nm red laser distance meter work outdoors in full sun?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Under bright midday sunlight (>30,000 lux), a Class II 635 nm red dot loses visibility and signal-to-noise ratio. Shade the target or use a matte white target plate for short outdoor shots; for long outdoor distances (500-2000 m), use an IP65 rangefinder telescope instead." }
+        }
+      ]
+    }
+  ]
+}
+</script>
+<style>
+:root{
+  --brand-blue:#2260AB;
+  --brand-blue-dark:#1B4E8C;
+  --eng-orange:#FF840C;
+  --paper:#F7F7F5;
+  --stage:#FFFFFF;
+  --deep:#14181D;
+  --graphite:#1E1E1E;
+  --muted:#555A62;
+  --line:#DEDEDC;
+  --sky:#78A8D8;
+  --font-display:"Space Grotesk","Inter","Noto Sans SC","PingFang SC",-apple-system,BlinkMacSystemFont,sans-serif;
+  --font-body:"Inter","Noto Sans SC","PingFang SC","Microsoft YaHei",-apple-system,BlinkMacSystemFont,sans-serif;
+  --font-mono:"IBM Plex Mono","Cascadia Mono","Consolas","SFMono-Regular",Menlo,monospace;
+}
+*,*::before,*::after{box-sizing:border-box;border-radius:0!important}
+html{scroll-behavior:smooth;background:var(--paper);color:var(--graphite)}
+body{
+  margin:0;font-family:var(--font-body);font-size:16px;line-height:1.75;
+  color:var(--graphite);background:var(--paper);-webkit-font-smoothing:antialiased;
+  overflow-x:hidden;
+}
+img{display:block;max-width:100%}
+a{color:var(--brand-blue);text-decoration:none}
+a:hover{text-decoration:underline}
+.mono{font-family:var(--font-mono);font-variant-numeric:tabular-nums;white-space:nowrap}
+.nowrap{white-space:nowrap;font-variant-numeric:tabular-nums}
+.orange-dash{width:32px;height:3px;background:var(--eng-orange);margin:0 0 14px}
+
+/* Reading Progress Bar */
+.read-progress{
+  position:fixed;top:0;left:0;height:2px;width:0;background:var(--brand-blue);
+  z-index:120;transition:width .08s linear;
+}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:100;background:var(--stage);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  max-width:1200px;margin:0 auto;padding:0 28px;height:78px;
+  display:flex;align-items:center;justify-content:space-between;gap:20px;
+}
+.logo-link{display:inline-flex;align-items:center;gap:14px;flex-shrink:0}
+.logo-a{height:52px;width:auto;display:block}
+.header-divider{width:1px;height:22px;background:var(--line)}
+.journal-title{font-size:13.5px;font-weight:600;color:var(--muted);letter-spacing:.01em}
+.header-nav{display:flex;align-items:center;gap:24px}
+.header-nav a{font-size:13.5px;font-weight:500;color:var(--graphite);padding:6px 0;border-bottom:2px solid transparent}
+.header-nav a:hover{color:var(--brand-blue);border-bottom-color:var(--eng-orange);text-decoration:none}
+.lang-toggle{
+  border:1px solid var(--line);background:var(--paper);color:var(--graphite);
+  padding:7px 12px;font-size:13px;font-weight:600;cursor:pointer;font-family:var(--font-body);
+}
+.lang-toggle:hover{border-color:var(--brand-blue);color:var(--brand-blue)}
+
+/* Editorial Masthead (Distinct from Product Flagship Hero) */
+.article-hero{
+  background:var(--stage);border-bottom:1px solid var(--line);padding:40px 0 56px;
+}
+.hero-wrap{max-width:1160px;margin:0 auto;padding:0 28px}
+.breadcrumb{
+  display:flex;flex-wrap:wrap;gap:8px;font-size:13px;color:var(--muted);margin:0 0 28px;
+}
+.breadcrumb a{color:var(--muted)}
+.breadcrumb a:hover{color:var(--brand-blue)}
+.masthead-grid{
+  display:grid;grid-template-columns:minmax(0,740px) minmax(0,1fr);gap:48px;align-items:end;
+  margin-bottom:36px;
+}
+.article-hero h1{
+  font-family:var(--font-display);font-size:clamp(32px,3.8vw,46px);
+  line-height:1.16;letter-spacing:-.02em;font-weight:700;margin:0 0 18px;color:var(--graphite);
+}
+.article-deck{
+  font-size:17px;line-height:1.68;color:var(--muted);margin:0 0 20px;max-width:66ch;
+}
+.meta-row{
+  display:flex;flex-wrap:wrap;gap:12px 24px;font-size:13.5px;color:var(--muted);
+  padding-top:16px;border-top:1px solid var(--line);
+}
+.meta-row strong{color:var(--graphite);font-weight:600}
+.geo-answer{
+  background:var(--paper);border:1px solid var(--line);border-top:2px solid var(--brand-blue);
+  padding:20px 22px;font-size:14.5px;line-height:1.68;color:var(--graphite);
+}
+.geo-answer-label{
+  display:block;font-size:12.5px;font-weight:700;color:var(--brand-blue);margin-bottom:8px;
+}
+
+/* Lead Editorial Plate */
+.lead-figure{margin:0;border:1px solid var(--line);background:var(--paper)}
+.lead-figure-media{aspect-ratio:16/9;overflow:hidden;background:var(--paper)}
+.lead-figure-media img{width:100%;height:100%;object-fit:cover}
+.fig-caption{
+  padding:12px 18px;font-size:13px;color:var(--muted);border-top:1px solid var(--line);
+  background:var(--stage);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
+}
+.fig-num{font-family:var(--font-mono);font-weight:700;color:var(--graphite);margin-right:8px}
+
+/* Mobile Quick Jump (Shown <= 1080px) */
+.mobile-toc{
+  display:none;background:var(--stage);border-bottom:1px solid var(--line);
+  overflow-x:auto;-webkit-overflow-scrolling:touch;
+}
+.mobile-toc-inner{
+  display:flex;gap:8px;padding:12px 20px;min-width:max-content;
+}
+.mobile-toc a{
+  font-size:13px;font-weight:600;color:var(--graphite);background:var(--paper);
+  border:1px solid var(--line);padding:6px 12px;white-space:nowrap;
+}
+.mobile-toc a:hover{border-color:var(--brand-blue);color:var(--brand-blue);text-decoration:none}
+
+/* Editorial 2-Column Reading Layout: Sticky Rail + 70ch Main Article */
+.editorial-shell{
+  max-width:1160px;margin:0 auto;padding:56px 28px 72px;
+  display:grid;grid-template-columns:236px minmax(0,1fr);gap:56px;align-items:start;
+}
+.toc-rail{position:sticky;top:102px}
+.toc-box{
+  background:var(--stage);border:1px solid var(--line);padding:20px;margin-bottom:20px;
+}
+.toc-heading{font-size:13px;font-weight:700;color:var(--graphite);margin:0 0 12px}
+.toc-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:2px}
+.toc-list a{
+  display:block;font-size:13.5px;line-height:1.45;color:var(--muted);padding:7px 0 7px 10px;
+  border-left:1px solid var(--line);transition:color .12s,border-color .12s;
+}
+.toc-list a:hover,.toc-list a.active{
+  color:var(--brand-blue);border-left-color:var(--brand-blue);font-weight:600;text-decoration:none;
+}
+.rail-card{
+  background:var(--stage);border:1px solid var(--line);padding:18px 20px;font-size:13.5px;
+}
+.rail-card strong{display:block;font-size:14px;color:var(--graphite);margin-bottom:6px}
+.rail-card p{margin:0 0 14px;color:var(--muted);line-height:1.55}
+.btn-rail{
+  display:block;text-align:center;padding:10px 14px;font-size:13.5px;font-weight:600;
+  border:1px solid var(--brand-blue);color:var(--brand-blue);background:var(--stage);
+}
+.btn-rail:hover{background:var(--brand-blue);color:#FFFFFF;text-decoration:none}
+
+/* Article Body Typography */
+.article-main{max-width:740px;width:100%;min-width:0}
+.article-section{margin-bottom:64px;scroll-margin-top:102px;min-width:0}
+.article-section:last-child{margin-bottom:0}
+.article-main h2{
+  font-family:var(--font-display);font-size:clamp(24px,2.5vw,32px);
+  line-height:1.24;letter-spacing:-.015em;font-weight:700;margin:0 0 18px;color:var(--graphite);
+}
+.article-main h3{
+  font-family:var(--font-display);font-size:19.5px;line-height:1.35;font-weight:700;
+  margin:30px 0 10px;color:var(--graphite);
+}
+.article-main p{margin:0 0 18px;font-size:16px;line-height:1.78;color:var(--graphite)}
+.article-main ul,.article-main ol{margin:0 0 20px;padding-left:22px}
+.article-main li{margin-bottom:8px;line-height:1.72}
+.formula-callout{
+  background:var(--stage);border:1px solid var(--line);border-top:2px solid var(--graphite);
+  padding:18px 22px;margin:22px 0;display:flex;justify-content:space-between;align-items:center;
+  gap:16px;flex-wrap:wrap;
+}
+.formula-eq{font-family:var(--font-mono);font-size:17px;font-weight:700;color:var(--graphite)}
+.formula-note{font-size:13.5px;color:var(--muted)}
+
+/* Interactive Module 1: Rated Accuracy & Tolerance Curve */
+.widget-box{
+  background:var(--stage);border:1px solid var(--line);padding:24px;margin:28px 0;
+}
+.widget-head{
+  display:flex;justify-content:space-between;align-items:flex-start;gap:14px;flex-wrap:wrap;
+  margin-bottom:16px;padding-bottom:14px;border-bottom:1px solid var(--line);
+}
+.widget-head h3{margin:0 0 4px;font-size:18px}
+.widget-sub{margin:0;font-size:13.5px;color:var(--muted)}
+.seg-group{display:flex;flex-wrap:wrap;gap:6px}
+.seg-btn{
+  border:1px solid var(--line);background:var(--paper);color:var(--graphite);
+  padding:7px 12px;font-size:13px;font-weight:600;cursor:pointer;font-family:var(--font-body);
+}
+.seg-btn:hover{border-color:var(--brand-blue);color:var(--brand-blue)}
+.seg-btn.active,.seg-btn[aria-pressed="true"]{
+  background:var(--brand-blue);border-color:var(--brand-blue);color:#FFFFFF;
+}
+.curve-svg-wrap{border:1px solid var(--line);background:var(--paper);margin:14px 0;padding:10px}
+.curve-svg-wrap svg{width:100%;height:auto;display:block}
+.kpi-strip{
+  display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:14px 0 18px;
+}
+.kpi-tile{background:var(--paper);border:1px solid var(--line);padding:12px}
+.kpi-k{font-size:11.5px;color:var(--muted)}
+.kpi-v{font-family:var(--font-mono);font-size:16px;font-weight:700;color:var(--graphite);margin-top:4px;white-space:nowrap}
+.kpi-v.blue{color:var(--brand-blue)}
+.kpi-v.warn{color:#9E4E00}
+.slider-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.slider-ctrl label{display:flex;justify-content:space-between;font-size:13px;font-weight:600;margin-bottom:6px;gap:8px}
+.slider-ctrl input[type="range"]{width:100%;accent-color:var(--brand-blue)}
+.preset-row{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px;padding-top:14px;border-top:1px solid var(--line)}
+
+/* Tables */
+.table-wrap{overflow-x:auto;background:var(--stage);border:1px solid var(--line);margin:22px 0}
+table{width:100%;border-collapse:collapse;font-size:14px;min-width:560px}
+th,td{padding:12px 14px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{background:var(--paper);font-weight:700;font-size:13px;color:var(--graphite)}
+td.num,th.num{text-align:right;font-family:var(--font-mono);font-variant-numeric:tabular-nums;white-space:nowrap}
+tr:last-child td{border-bottom:none}
+
+/* Interactive Module 2: 6-Error Field Diagnostic Workbench */
+.diag-tabs{
+  display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-bottom:16px;
+}
+.diag-tab{
+  text-align:left;border:1px solid var(--line);background:var(--paper);padding:10px 12px;
+  cursor:pointer;font-family:var(--font-body);transition:border-color .12s;
+}
+.diag-tab:hover{border-color:var(--brand-blue)}
+.diag-tab.active{background:var(--brand-blue);border-color:var(--brand-blue);color:#FFFFFF}
+.diag-tab-num{display:block;font-family:var(--font-mono);font-size:11px;opacity:.78;margin-bottom:2px}
+.diag-tab-name{display:block;font-size:13px;font-weight:700;line-height:1.3}
+.diag-stage{position:relative;border:1px solid var(--line);overflow:hidden;background:var(--deep)}
+.diag-stage img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+.diag-stage svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.diag-explain{
+  margin-top:14px;padding:16px 18px;background:var(--paper);border:1px solid var(--line);
+}
+.diag-explain h4{margin:0 0 6px;font-size:16px;font-family:var(--font-display);color:var(--graphite)}
+.diag-explain p{margin:0 0 8px;font-size:14.5px;line-height:1.65;color:var(--graphite)}
+.diag-fix{font-size:14px;color:var(--brand-blue);font-weight:600;margin:0}
+
+/* 2-Point Tape Check Interactive Mini-Diagnostic */
+.tape-box{
+  background:var(--paper);border:1px solid var(--line);padding:18px 20px;margin:20px 0;
+}
+.tape-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:12px 0}
+.tape-verdict{
+  background:var(--stage);border:1px solid var(--line);padding:12px 14px;font-size:14px;line-height:1.6;
+}
+
+/* Inline Editorial Figures (Pure Text-Free Full-Bleed, Zero Letterboxing) */
+.inline-fig{margin:28px 0;border:1px solid var(--line);background:var(--stage)}
+.inline-fig-media{aspect-ratio:16/9;overflow:hidden;background:var(--paper)}
+.inline-fig-media.r32{aspect-ratio:3/2}
+.inline-fig-media img{width:100%;height:100%;object-fit:cover}
+
+.dual-fig{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:28px 0}
+.dual-fig figure{margin:0;border:1px solid var(--line);background:var(--stage)}
+.dual-fig .inline-fig-media{aspect-ratio:3/2}
+
+/* Dark Optical Break Band (~20% Dark Quota, Full-Width Editorial Pause) */
+.dark-editorial-break{
+  background:var(--deep);color:#FFFFFF;padding:64px 0;border-top:1px solid rgba(255,255,255,.1);
+  border-bottom:1px solid rgba(255,255,255,.1);
+}
+.dark-wrap{
+  max-width:1160px;margin:0 auto;padding:0 28px;
+  display:grid;grid-template-columns:minmax(0,6fr) minmax(0,6fr);gap:48px;align-items:center;
+}
+.dark-visual{position:relative;overflow:hidden;background:#14181D}
+.dark-visual::after{content:"";position:absolute;inset:0;pointer-events:none;box-shadow:inset 0 0 42px 18px #14181D}
+.dark-visual img{width:100%;height:auto;aspect-ratio:3/2;object-fit:cover}
+.dark-editorial-break h2{
+  font-family:var(--font-display);font-size:clamp(24px,2.8vw,34px);
+  line-height:1.22;margin:0 0 14px;color:#FFFFFF;
+}
+.dark-editorial-break p{color:#C8D1DC;font-size:15.5px;line-height:1.72;margin:0 0 22px}
+.dark-stat-row{
+  display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;
+  padding-top:20px;border-top:1px solid rgba(255,255,255,.14);
+}
+.dark-stat-v{font-family:var(--font-mono);font-size:18px;font-weight:700;color:var(--sky);white-space:nowrap}
+.dark-stat-k{font-size:12.5px;color:#B5C0CE;margin-top:4px}
+
+/* Bottom Continuation Shell */
+.editorial-bottom{max-width:1160px;margin:0 auto;padding:64px 28px 80px}
+.bottom-narrow{max-width:740px;margin-left:292px}
+
+/* J14 Tier Cards */
+.tier-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:22px 0}
+.tier-card{
+  background:var(--stage);border:1px solid var(--line);padding:20px;
+  display:flex;flex-direction:column;justify-content:space-between;
+}
+.tier-card.featured{border-top:2px solid var(--brand-blue)}
+.tier-name{font-family:var(--font-display);font-size:19px;font-weight:700;margin:0 0 4px}
+.tier-sku{font-family:var(--font-mono);font-size:12px;color:var(--muted);margin-bottom:12px}
+.tier-card p{font-size:14px;line-height:1.6;color:var(--muted);margin:0 0 14px}
+.tier-meta{
+  font-size:12.5px;font-weight:600;color:var(--graphite);padding-top:12px;border-top:1px solid var(--line);
+}
+
+/* Native <details> FAQ (100% No-JS Accessible) */
+.faq-list{border-top:1px solid var(--line);margin:20px 0 36px}
+.faq-item{border-bottom:1px solid var(--line);background:var(--stage)}
+.faq-item summary{
+  list-style:none;cursor:pointer;padding:18px 20px;font-weight:700;font-size:15.5px;
+  color:var(--graphite);display:flex;justify-content:space-between;align-items:center;gap:16px;
+}
+.faq-item summary::-webkit-details-marker{display:none}
+.faq-item summary::after{
+  content:"+";font-family:var(--font-mono);font-size:18px;color:var(--brand-blue);flex-shrink:0;
+}
+.faq-item[open] summary::after{content:"−"}
+.faq-body{padding:0 20px 18px;font-size:15px;line-height:1.7;color:var(--muted)}
+
+/* Editorial Conversion & Factory Split (Clean Text-Free Limestone Master) */
+.conversion-band{
+  background:var(--stage);border:1px solid var(--line);margin-top:44px;
+  display:grid;grid-template-columns:minmax(0,1fr) 290px;align-items:stretch;
+}
+.conversion-copy{padding:28px 30px}
+.conversion-copy h3{margin:0 0 10px;font-size:21px;font-family:var(--font-display)}
+.conversion-copy p{margin:0 0 16px;font-size:14.5px;line-height:1.68;color:var(--muted)}
+.cta-row{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:16px}
+.btn-primary{
+  display:inline-flex;align-items:center;justify-content:center;
+  background:var(--brand-blue);color:#FFFFFF;padding:12px 22px;font-size:14.5px;font-weight:600;
+  border:1px solid var(--brand-blue);
+}
+.btn-primary:hover{background:var(--brand-blue-dark);text-decoration:none}
+.btn-ghost{
+  display:inline-flex;align-items:center;justify-content:center;
+  background:var(--paper);color:var(--graphite);padding:12px 18px;font-size:14px;font-weight:600;
+  border:1px solid var(--line);
+}
+.btn-ghost:hover{border-color:var(--brand-blue);color:var(--brand-blue);text-decoration:none}
+.factory-note{font-size:12.5px;color:var(--muted);line-height:1.6}
+.conversion-photo{overflow:hidden;background:#E5E3DE;border-left:1px solid var(--line)}
+.conversion-photo img{width:100%;height:100%;object-fit:cover;object-position:62% center}
+
+/* Footer */
+.site-footer{background:var(--deep);color:#C8D1DC;padding:56px 0 40px}
+.footer-inner{max-width:1160px;margin:0 auto;padding:0 28px}
+.footer-grid{
+  display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px;
+  padding-bottom:32px;border-bottom:1px solid rgba(255,255,255,.12);
+}
+.footer-logo{width:96px;height:auto;margin-bottom:14px}
+.footer-slogan{font-size:14.5px;font-weight:600;color:#FFFFFF;margin:0 0 6px}
+.footer-col h3{font-size:13.5px;color:#FFFFFF;margin:0 0 10px}
+.footer-col p,.footer-col a{font-size:13.5px;color:#C8D1DC;line-height:1.7;display:block;margin:0}
+.footer-col a:hover{color:var(--sky)}
+.footer-bottom{
+  padding-top:20px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;
+  font-size:12.5px;color:#9AA6B5;
+}
+
+/* Responsive Breakpoints: 1080px (1024 laptop), 820px (768 tablet), 640px (390 mobile) */
+@media(max-width:1080px){
+  .masthead-grid{grid-template-columns:minmax(0,1fr);gap:24px}
+  .editorial-shell{grid-template-columns:minmax(0,1fr);gap:0;padding:36px 24px 56px}
+  .toc-rail{display:none}
+  .mobile-toc{display:block}
+  .article-main{max-width:100%;min-width:0}
+  .bottom-narrow{margin-left:0;max-width:100%;min-width:0}
+  .dark-wrap{grid-template-columns:minmax(0,1fr);gap:32px}
+}
+@media(max-width:820px){
+  .header-nav,.header-divider,.journal-title{display:none}
+  .tier-grid{grid-template-columns:minmax(0,1fr)}
+  .conversion-band{grid-template-columns:minmax(0,1fr)}
+  .conversion-photo{border-left:none;border-top:1px solid var(--line)}
+  .conversion-photo img{aspect-ratio:3/2;object-position:center center}
+  .footer-grid{grid-template-columns:minmax(0,1fr);gap:24px}
+  .kpi-strip{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .diag-tabs{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:640px){
+  .header-inner,.hero-wrap,.editorial-shell,.dark-wrap,.editorial-bottom,.footer-inner{padding-left:18px;padding-right:18px}
+  .article-hero{padding:24px 0 36px}
+  .widget-box{padding:16px}
+  .slider-grid,.tape-grid,.dual-fig{grid-template-columns:minmax(0,1fr)}
+  .dark-stat-row{grid-template-columns:minmax(0,1fr);gap:12px}
+  .conversion-copy{padding:20px}
+}
+</style>
+</head>
+<body>
+<div class="read-progress" id="read-progress" aria-hidden="true"></div>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo-link" href="#top" aria-label="GUANGYAN Technical Journal">
+      <img class="logo-a" src="../brand-v3/guangyan-stacked-primary.svg" width="86" height="75" alt="GUANGYAN Official Logo">
+      <span class="header-divider" aria-hidden="true"></span>
+      <span class="journal-title" data-en="Technical Journal" data-zh="光学测量技术专栏">Technical Journal</span>
+    </a>
+    <nav class="header-nav" aria-label="Article sections">
+      <a href="#rated-spec" data-en="Spec Formula" data-zh="精度公式">Spec Formula</a>
+      <a href="#six-errors" data-en="6 Field Errors" data-zh="6 大误差">6 Field Errors</a>
+      <a href="#comparisons" data-en="Wi-Fi vs BT" data-zh="Wi-Fi 对比">Wi-Fi vs BT</a>
+      <a href="#j14-tiers" data-en="J14 Tiers" data-zh="型号选型">J14 Tiers</a>
+      <a href="#faq" data-en="FAQ" data-zh="常见问题">FAQ</a>
+    </nav>
+    <button type="button" class="lang-toggle" id="lang-btn" aria-label="Switch language">EN / 中文</button>
+  </div>
+</header>
+
+<div id="top"></div>
+
+<!-- EDITORIAL MASTHEAD -->
+<section class="article-hero">
+  <div class="hero-wrap">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="https://www.iguangyan.com/" data-en="Home" data-zh="首页">Home</a>
+      <span>/</span>
+      <a href="https://www.iguangyan.com/blog" data-en="Technical Journal" data-zh="技术专栏">Technical Journal</a>
+      <span>/</span>
+      <span data-en="Laser Measurement" data-zh="激光测距">Laser Measurement</span>
+    </nav>
+
+    <div class="masthead-grid">
+      <div>
+        <div class="orange-dash"></div>
+        <h1 data-en="Laser Distance Meter Accuracy: 6 Field Errors That Dwarf ±2&nbsp;mm Specs" data-zh="激光测距仪精度诊断：远超 ±2&nbsp;mm 标称的 6 大现场误差与解法">Laser Distance Meter Accuracy: 6 Field Errors That Dwarf <span class="nowrap">±2&nbsp;mm</span> Specs</h1>
+        <p class="article-deck" data-en="Why handheld laser readings miss by 6.1 mm or 115 mm on active jobsites—and how datum discipline, electronic tilt, and direct Wi-Fi triggering keep solo measurements repeatable across 0.05–120 m." data-zh="为什么标称 ±2 mm 的测距仪在现场会偏出 6.1 mm 甚至 115 mm？本文拆解 0.05–120 m 真实容差、6 大工况误差根因、Wi-Fi 与蓝牙架构对比及 J14 选型。">Why handheld laser readings miss by 6.1&nbsp;mm or 115&nbsp;mm on active jobsites—and how datum discipline, electronic tilt, and direct Wi-Fi triggering keep solo measurements repeatable across <span class="nowrap">0.05–120&nbsp;m</span>.</p>
+        <div class="meta-row">
+          <span><strong data-en="Author:" data-zh="作者：">Author:</strong> <span data-en="GUANGYAN Technical Team" data-zh="光衍光学工程团队">GUANGYAN Technical Team</span></span>
+          <span><strong data-en="Updated:" data-zh="更新：">Updated:</strong> <span class="nowrap">2026-12-25</span></span>
+          <span><strong data-en="Reference:" data-zh="事实基准：">Reference:</strong> <span data-en="J14 Manual V1.1 · ISO 16331-1" data-zh="J14 说明书 V1.1 · ISO 16331-1">J14 Manual V1.1 · ISO 16331-1</span></span>
+        </div>
+      </div>
+
+      <aside class="geo-answer" aria-label="Direct Answer">
+        <span class="geo-answer-label" data-en="Direct Field Answer" data-zh="核心结论直答">Direct Field Answer</span>
+        <span data-en="Most laser distance meter errors come from setup rather than a faulty sensor. A mismatched front-or-rear reference edge shifts every shot by the full housing length (115 mm on GUANGYAN J14), and a 2° aiming tilt adds +6.10 mm at 10 m—more than double the J14's ±2.50 mm rated tolerance. Matching the datum, using electronic tilt, and triggering over direct Wi-Fi keep solo work repeatable." data-zh="现场测不准绝大多数源于操作基准而非传感器故障：前后基准设反会整机固定偏移 115 mm（J14 机身长），而 10 米距离仅偏斜 2° 就会产生 +6.10 mm 余弦误差——超过 J14 在 10 米标称容差（±2.50 mm）的 2.4 倍。核对基准、启用电子倾角与直连 Wi-Fi 远控即可锁定单人复现精度。">Most laser distance meter errors come from setup rather than a faulty sensor. A mismatched front-or-rear reference edge shifts every shot by the full housing length (<span class="nowrap">115&nbsp;mm</span> on GUANGYAN J14), and a <span class="nowrap">2°</span> aiming tilt adds <span class="nowrap">+6.10&nbsp;mm</span> at <span class="nowrap">10&nbsp;m</span>—more than double the J14's <span class="nowrap">±2.50&nbsp;mm</span> rated tolerance. Matching the datum, using electronic tilt, and triggering over direct Wi-Fi keep solo work repeatable.</span>
+      </aside>
+    </div>
+
+    <figure class="lead-figure">
+      <div class="lead-figure-media">
+        <img src="./j14-room-laser-action.webp" width="1344" height="756" alt="Contractor aiming GUANGYAN J14 tilted forward across a sunlit interior renovation room with a collinear red Class II 635 nm laser dot at 4.820 m">
+      </div>
+      <figcaption class="fig-caption">
+        <span><span class="fig-num">FIG. 01</span><span data-en="Collinear Class II 635 nm red laser sighting across an active interior fit-out room (GUANGYAN J14, 0.05–120 m lineup)." data-zh="一线精装毛坯房内的 635 nm 二类可见红光直线对靶示意（光衍 J14，0.05–120 m 系列）。">Collinear Class II 635&nbsp;nm red laser sighting across an active interior fit-out room (GUANGYAN J14, 0.05–120&nbsp;m lineup).</span></span>
+        <span class="nowrap">635&nbsp;nm · &lt;1&nbsp;mW · IP54</span>
+      </figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- MOBILE HORIZONTAL JUMP BAR -->
+<nav class="mobile-toc" aria-label="Quick section jump">
+  <div class="mobile-toc-inner">
+    <a href="#rated-spec" data-en="1. Accuracy Formula" data-zh="1. 精度公式">1. Accuracy Formula</a>
+    <a href="#six-errors" data-en="2. Six Field Errors" data-zh="2. 六大现场误差">2. Six Field Errors</a>
+    <a href="#tape-check" data-en="Zero vs Scale Test" data-zh="两段钢尺排查">Zero vs Scale Test</a>
+    <a href="#comparisons" data-en="3. Wi-Fi vs BT" data-zh="3. Wi-Fi 与供电">3. Wi-Fi vs BT</a>
+    <a href="#j14-tiers" data-en="4. J14 Tiers" data-zh="4. J14 型号选型">4. J14 Tiers</a>
+    <a href="#faq" data-en="5. FAQ" data-zh="5. 常见问题">5. FAQ</a>
+  </div>
+</nav>
+
+<!-- MAIN 2-COLUMN EDITORIAL BODY -->
+<div class="editorial-shell">
+  <aside class="toc-rail" aria-label="Table of contents">
+    <div class="toc-box">
+      <div class="toc-heading" data-en="In This Technical Guide" data-zh="本文导读">In This Technical Guide</div>
+      <ul class="toc-list">
+        <li><a href="#rated-spec" class="active" data-en="1. How ±(2 mm + 5×10⁻⁵D) Works" data-zh="1. 拆解 ±(2 mm + 5×10⁻⁵D)">1. How ±(2 mm + 5×10⁻⁵D) Works</a></li>
+        <li><a href="#trade-bench" data-en="Trade Tolerance Benchmarks" data-zh="各工种现场容差基准">Trade Tolerance Benchmarks</a></li>
+        <li><a href="#six-errors" data-en="2. Six Field Error Diagnostics" data-zh="2. 六大现场误差诊断">2. Six Field Error Diagnostics</a></li>
+        <li><a href="#tape-check" data-en="Zero Offset vs. Scale Drift" data-zh="零点偏移 vs 比例漂移">Zero Offset vs. Scale Drift</a></li>
+        <li><a href="#comparisons" data-en="3. Wi-Fi vs. BT &amp; Li-ion vs. AAA" data-zh="3. 直连 Wi-Fi 与供电选型">3. Wi-Fi vs. BT &amp; Li-ion vs. AAA</a></li>
+        <li><a href="#j14-tiers" data-en="4. Choosing J14-D / Y / YS" data-zh="4. J14-D / Y / YS 选型">4. Choosing J14-D / Y / YS</a></li>
+        <li><a href="#faq" data-en="5. Technical FAQ" data-zh="5. 常见技术问答">5. Technical FAQ</a></li>
+      </ul>
+    </div>
+    <div class="rail-card">
+      <strong data-en="Companion Walkthrough" data-zh="配套实操手册">Companion Walkthrough</strong>
+      <p data-en="Need exact button sequences for all 8 modes, Wi-Fi pairing, and ERROR201–211 fixes?" data-zh="需要 8 种模式按键顺序、Wi-Fi 配对与 ERROR201–211 排障速查？">Need exact button sequences for all 8 modes, Wi-Fi pairing, and <span class="nowrap">ERROR201–211</span> fixes?</p>
+      <a class="btn-rail" href="./blog-j14-how-to-interactive-guide.html" data-en="Open How-To Guide →" data-zh="查看真机上手指南 →">Open How-To Guide →</a>
+    </div>
+  </aside>
+
+  <main class="article-main">
+    <!-- SECTION 1 -->
+    <section class="article-section" id="rated-spec">
+      <div class="orange-dash"></div>
+      <h2 data-en="1. How Rated Accuracy Really Works: ±(2&nbsp;mm + 5×10⁻⁵D)" data-zh="1. 读懂标称精度：±(2&nbsp;mm + 5×10⁻⁵D) 究竟意味着什么">1. How Rated Accuracy Really Works: <span class="nowrap">±(2&nbsp;mm + 5×10⁻⁵D)</span></h2>
+      <p data-en="Box headlines print a single ±2 mm badge, yet trade-grade laser distance meters always combine a fixed base uncertainty with a distance-proportional slope. Per GUANGYAN J14 User Manual V1.1, rated accuracy scales by +0.05 mm for every metre measured." data-zh="包装盒常只印“±2 mm”，但专业激光测距仪的真实精度由“固定基础误差 + 随距离线性递增的比例项”构成。按光衍 J14 说明书 V1.1，每增加 1 米距离，标称容差增加 +0.05 mm。">Box headlines print a single <span class="nowrap">±2&nbsp;mm</span> badge, yet trade-grade laser distance meters always combine a fixed base uncertainty with a distance-proportional slope. Per <strong>GUANGYAN J14 User Manual V1.1</strong>, rated accuracy scales by <span class="nowrap">+0.05&nbsp;mm</span> for every metre measured.</p>
+
+      <div class="formula-callout">
+        <div class="formula-eq">Accuracy = ±(2&nbsp;mm + 5×10⁻⁵ × D)</div>
+        <div class="formula-note" data-en="D = measured span in mm (+0.05 mm per metre · favorable target)" data-zh="D 为测量距离（mm），即每米 +0.05 mm（标准室内反光面）">D = measured span in mm (<span class="nowrap">+0.05&nbsp;mm/m</span> · favorable target)</div>
+      </div>
+
+      <!-- INTERACTIVE MODULE 1: LIVE TOLERANCE & COSINE CURVE -->
+      <div class="widget-box" aria-label="Interactive tolerance and cosine tilt calculator">
+        <div class="widget-head">
+          <div>
+            <h3 data-en="Live Spec vs. Cosine Tilt Budget (0.5–120 m)" data-zh="实时标称容差 vs 倾角余弦误差曲线（0.5–120 m）">Live Spec vs. Cosine Tilt Budget (<span class="nowrap">0.5–120&nbsp;m</span>)</h3>
+            <p class="widget-sub" data-en="Drag distance and aiming tilt to see how fast human hand tilt overwhelms factory sensor accuracy." data-zh="拖动距离与瞄准倾角，直观对比机器标称精度与手持偏斜带来的额外误差。">Drag distance and aiming tilt to see how fast human hand tilt overwhelms factory sensor accuracy.</p>
+          </div>
+          <div class="seg-group" role="group" aria-label="Units">
+            <button type="button" class="seg-btn active" id="unit-m" aria-pressed="true">m / mm</button>
+            <button type="button" class="seg-btn" id="unit-ft" aria-pressed="false">ft / in</button>
+          </div>
+        </div>
+
+        <div class="curve-svg-wrap">
+          <svg id="tol-svg" viewBox="0 0 680 210" role="img" aria-label="Comparison chart between rated accuracy and cosine tilt error from 0 to 120 metres">
+            <!-- Axes & Grid -->
+            <line x1="56" y1="24" x2="56" y2="174" stroke="#1E1E1E" stroke-width="1"/>
+            <line x1="56" y1="174" x2="652" y2="174" stroke="#1E1E1E" stroke-width="1"/>
+            <line x1="56" y1="136.5" x2="652" y2="136.5" stroke="#DEDEDC" stroke-dasharray="4 4"/>
+            <line x1="56" y1="99" x2="652" y2="99" stroke="#DEDEDC" stroke-dasharray="4 4"/>
+            <line x1="56" y1="61.5" x2="652" y2="61.5" stroke="#DEDEDC" stroke-dasharray="4 4"/>
+            <!-- Y labels -->
+            <text x="48" y="178" text-anchor="end" font-size="11" fill="#555A62" font-family="IBM Plex Mono, monospace">0</text>
+            <text id="y-mid1" x="48" y="140" text-anchor="end" font-size="11" fill="#555A62" font-family="IBM Plex Mono, monospace">10 mm</text>
+            <text id="y-mid2" x="48" y="103" text-anchor="end" font-size="11" fill="#555A62" font-family="IBM Plex Mono, monospace">20 mm</text>
+            <text id="y-top" x="48" y="65" text-anchor="end" font-size="11" fill="#555A62" font-family="IBM Plex Mono, monospace">30 mm</text>
+            <!-- X labels -->
+            <text x="56" y="193" text-anchor="middle" font-size="11" fill="#555A62" font-family="IBM Plex Mono, monospace">0</text>
+            <text x="205" y="193" text-anchor="middle" font-size="11" fill="#555A62" font-family="IBM Plex Mono, monospace">30 m</text>
+            <text x="354" y="193" text-anchor="middle" font-size="11" fill="#555A62" font-family="IBM Plex Mono, monospace">60 m</text>
+            <text x="503" y="193" text-anchor="middle" font-size="11" fill="#555A62" font-family="IBM Plex Mono, monospace">90 m</text>
+            <text x="652" y="193" text-anchor="middle" font-size="11" fill="#555A62" font-family="IBM Plex Mono, monospace">120 m</text>
+            <!-- Rated spec line: 2mm at 0m to 8mm at 120m -->
+            <polyline id="line-spec" points="56,166.5 652,144" fill="none" stroke="#2260AB" stroke-width="2.5"/>
+            <!-- Dynamic cosine error line -->
+            <polyline id="line-tilt" points="56,174 652,24" fill="none" stroke="#FF840C" stroke-width="2.5"/>
+            <!-- Marker at current D -->
+            <line id="marker-x" x1="105.7" y1="24" x2="105.7" y2="174" stroke="#1E1E1E" stroke-dasharray="3 3" stroke-width="1"/>
+            <circle id="dot-spec" cx="105.7" cy="164.6" r="5" fill="#2260AB" stroke="#FFFFFF" stroke-width="1.5"/>
+            <circle id="dot-tilt" cx="105.7" cy="151.1" r="5" fill="#FF840C" stroke="#FFFFFF" stroke-width="1.5"/>
+            <!-- Legend -->
+            <rect x="444" y="28" width="12" height="3" fill="#2260AB"/>
+            <text x="462" y="33" font-size="11.5" fill="#1E1E1E" font-family="Inter, sans-serif">J14 Rated ±(2+5e-5D)</text>
+            <rect x="444" y="45" width="12" height="3" fill="#FF840C"/>
+            <text id="leg-tilt" x="462" y="50" font-size="11.5" fill="#1E1E1E" font-family="Inter, sans-serif">Aiming Tilt Drift (2.0°)</text>
+          </svg>
+        </div>
+
+        <div class="kpi-strip">
+          <div class="kpi-tile"><div class="kpi-k" data-en="Measured Span" data-zh="测量距离 D">Measured Span</div><div class="kpi-v" id="out-d">10.0&nbsp;m</div></div>
+          <div class="kpi-tile"><div class="kpi-k" data-en="J14 Rated Spec" data-zh="J14 标称容差">J14 Rated Spec</div><div class="kpi-v blue" id="out-spec">±2.50&nbsp;mm</div></div>
+          <div class="kpi-tile"><div class="kpi-k" data-en="Cosine Tilt Drift" data-zh="倾角余弦多读">Cosine Tilt Drift</div><div class="kpi-v warn" id="out-tilt">+6.10&nbsp;mm</div></div>
+          <div class="kpi-tile"><div class="kpi-k" data-en="Tilt / Spec Ratio" data-zh="倾角 / 标称倍数">Tilt / Spec Ratio</div><div class="kpi-v" id="out-ratio">2.4×</div></div>
+        </div>
+
+        <div class="slider-grid">
+          <div class="slider-ctrl">
+            <label for="in-d"><span data-en="Distance D (0.5–120 m)" data-zh="测量距离 D (0.5–120 m)">Distance D (0.5–120&nbsp;m)</span><span class="mono" id="lbl-d">10.0&nbsp;m</span></label>
+            <input id="in-d" type="range" min="0.5" max="120" step="0.5" value="10">
+          </div>
+          <div class="slider-ctrl">
+            <label for="in-a"><span data-en="Aiming Tilt θ (0.0°–5.0°)" data-zh="手持倾角 θ (0.0°–5.0°)">Aiming Tilt θ (0.0°–5.0°)</span><span class="mono" id="lbl-a">2.0°</span></label>
+            <input id="in-a" type="range" min="0" max="5" step="0.1" value="2.0">
+          </div>
+        </div>
+
+        <div class="preset-row" aria-label="Typical jobsite presets">
+          <button type="button" class="seg-btn" data-pre-d="3" data-pre-a="1.5">3&nbsp;m Cabinet (1.5°)</button>
+          <button type="button" class="seg-btn active" data-pre-d="10" data-pre-a="2.0">10&nbsp;m Room (2.0°)</button>
+          <button type="button" class="seg-btn" data-pre-d="30" data-pre-a="2.0">30&nbsp;m Corridor (2.0°)</button>
+          <button type="button" class="seg-btn" data-pre-d="60" data-pre-a="1.0">60&nbsp;m Bay (1.0°)</button>
+          <button type="button" class="seg-btn" data-pre-d="120" data-pre-a="0.5">120&nbsp;m Max (0.5°)</button>
+        </div>
+      </div>
+
+      <p data-en="Industry benchmark testing under ISO 16331-1 separates favorable indoor conditions (~3,000 lux ambient light on matte white at room temperature) from harsh direct sunlight (~30,000 lux across the full operating band). Excessive glare or glossy/dark targets increase dispersion—place a matte white target card whenever aiming outdoors or onto dark tile." data-zh="行业通行 ISO 16331-1 标准将有利室内工况（约 3,000 lux、哑光白墙、常温）与强光户外工况（30,000 lux 阳光直射）严格区分。遇到强反光、玻璃或深色哑光面时，放一张哑光白靶卡可显著稳定回波。">Industry benchmark testing under <strong>ISO 16331-1</strong> (<a href="https://shop.leica-geosystems.com/measurement-tools/disto/blog/iso-norm-range-and-accuracy" target="_blank" rel="noopener">Leica Geosystems ISO-Norm brief</a>) separates favorable indoor conditions (~3,000&nbsp;lux on matte white at room temperature) from harsh sunlight (~30,000&nbsp;lux). Excessive glare or glossy/dark targets increase dispersion—place a matte white target card whenever shooting glass, dark tile, or sunlit exterior walls.</p>
+
+      <div class="table-wrap" id="trade-bench">
+        <table>
+          <thead>
+            <tr>
+              <th data-en="Measured Span (D)" data-zh="测量跨度 (D)">Measured Span (D)</th>
+              <th class="num" data-en="Metric Spec" data-zh="公制标称">Metric Spec</th>
+              <th class="num" data-en="Imperial" data-zh="英制换算">Imperial</th>
+              <th data-en="Typical Interior / Site Trade" data-zh="典型工地场景">Typical Interior / Site Trade</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td><span class="nowrap">3&nbsp;m</span> (9.8&nbsp;ft)</td><td class="num">±2.15&nbsp;mm</td><td class="num">±0.085&nbsp;in</td><td data-en="Cabinet opening, shower glass, doorway" data-zh="定制柜体洞口、淋浴房玻璃、门框">Cabinet opening, shower glass, doorway</td></tr>
+            <tr><td><span class="nowrap">10&nbsp;m</span> (32.8&nbsp;ft)</td><td class="num">±2.50&nbsp;mm</td><td class="num">±0.098&nbsp;in</td><td data-en="Living room wall, ceiling height, retail bay" data-zh="客厅跨度、层高净空、商铺开间">Living room wall, ceiling height, retail bay</td></tr>
+            <tr><td><span class="nowrap">30&nbsp;m</span> (98.4&nbsp;ft)</td><td class="num">±3.50&nbsp;mm</td><td class="num">±0.138&nbsp;in</td><td data-en="Corridor, commercial fit-out, mezzanine" data-zh="商业走廊、公装大开间、夹层">Corridor, commercial fit-out, mezzanine</td></tr>
+            <tr><td><span class="nowrap">60&nbsp;m</span> (196.9&nbsp;ft)</td><td class="num">±5.00&nbsp;mm</td><td class="num">±0.197&nbsp;in</td><td data-en="Warehouse bay, open-plan office" data-zh="仓储货架通道、大平层办公区">Warehouse bay, open-plan office</td></tr>
+            <tr><td><span class="nowrap">120&nbsp;m</span> (393.7&nbsp;ft)</td><td class="num">±8.00&nbsp;mm</td><td class="num">±0.315&nbsp;in</td><td data-en="Nominal max range (120 m J14, matte target)" data-zh="120 米版本标称满量程（有利靶面）">Nominal max range (120&nbsp;m J14, matte target)</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- SECTION 2: 6 FIELD ERRORS INTERACTIVE DIAGNOSTIC -->
+    <section class="article-section" id="six-errors">
+      <div class="orange-dash"></div>
+      <h2 data-en="2. Six Field Causes of Laser Measurement Error (Interactive Diagnostic)" data-zh="2. 现场激光测不准的 6 大根因（实景交互诊断台）">2. Six Field Causes of Laser Measurement Error (Interactive Diagnostic)</h2>
+      <p data-en="Before blaming sensor hardware, walk through these six physical error sources. Click any tab below to inspect the exact beam geometry inside a 10 m interior room and its immediate field fix." data-zh="怀疑机器坏了之前，先排查这 6 个高频物理误差源。点击下方标签，直接在 10 米毛坯房实景中查看对应光路与现场解法。">Before blaming sensor hardware, walk through these six physical error sources. Click any diagnostic tab below to inspect the beam geometry inside a <span class="nowrap">10&nbsp;m</span> room and its immediate field fix.</p>
+
+      <div class="widget-box" aria-label="Six field errors interactive diagnostic">
+        <div class="diag-tabs" role="tablist">
+          <button type="button" class="diag-tab active" data-err="datum" role="tab" aria-selected="true">
+            <span class="diag-tab-num">ERROR 01</span>
+            <span class="diag-tab-name" data-en="Datum Offset (+115 mm)" data-zh="基准设反 (+115 mm)">Datum Offset (+115&nbsp;mm)</span>
+          </button>
+          <button type="button" class="diag-tab" data-err="cosine" role="tab" aria-selected="false">
+            <span class="diag-tab-num">ERROR 02</span>
+            <span class="diag-tab-name" data-en="2° Cosine Tilt (+6.10 mm)" data-zh="2° 倾角 (+6.10 mm)">2° Cosine Tilt (+6.10&nbsp;mm)</span>
+          </button>
+          <button type="button" class="diag-tab" data-err="shake" role="tab" aria-selected="false">
+            <span class="diag-tab-num">ERROR 03</span>
+            <span class="diag-tab-name" data-en="Button Shake / Solo Walk" data-zh="按键手抖 / 单人来回跑">Button Shake / Solo Walk</span>
+          </button>
+          <button type="button" class="diag-tab" data-err="blocked" role="tab" aria-selected="false">
+            <span class="diag-tab-num">ERROR 04</span>
+            <span class="diag-tab-name" data-en="Blocked Sightline (Tilt)" data-zh="家具遮挡（自动水平）">Blocked Sightline (Tilt)</span>
+          </button>
+          <button type="button" class="diag-tab" data-err="surface" role="tab" aria-selected="false">
+            <span class="diag-tab-num">ERROR 05</span>
+            <span class="diag-tab-name" data-en="Sun Glare / Clear Glass" data-zh="强光 / 透明玻璃面">Sun Glare / Clear Glass</span>
+          </button>
+          <button type="button" class="diag-tab" data-err="drift" role="tab" aria-selected="false">
+            <span class="diag-tab-num">ERROR 06</span>
+            <span class="diag-tab-name" data-en="Zero vs. Scale Drift" data-zh="零点偏移 vs 比例漂移">Zero vs. Scale Drift</span>
+          </button>
+        </div>
+
+        <div class="diag-stage">
+          <img src="./j14-interior-scene-interactive.webp" width="1280" height="720" alt="Straight-on 10m interior renovation room used for laser path diagnostics">
+          <svg id="diag-svg" viewBox="0 0 1000 562" role="img" aria-label="Laser diagnostic path overlay">
+            <line id="d-ref" x1="88" y1="308" x2="912" y2="308" stroke="#78A8D8" stroke-width="2.5" stroke-dasharray="8 6"/>
+            <line id="d-beam" x1="158" y1="308" x2="912" y2="308" stroke="#FF840C" stroke-width="4"/>
+            <line id="d-aux" x1="88" y1="308" x2="158" y2="308" stroke="#FFFFFF" stroke-width="3" opacity="0.9"/>
+            <circle id="d-p1" cx="158" cy="308" r="6" fill="#2260AB" stroke="#FFFFFF" stroke-width="2"/>
+            <circle id="d-p2" cx="912" cy="308" r="6" fill="#FF840C" stroke="#FFFFFF" stroke-width="2"/>
+            <rect id="d-pill" x="260" y="242" width="480" height="36" fill="#14181D" stroke="#78A8D8" stroke-width="1"/>
+            <text id="d-label" x="500" y="265" fill="#FFFFFF" font-size="14" font-family="IBM Plex Mono, monospace" font-weight="700" text-anchor="middle">Front Datum Selected on Rear Wall → −115.0 mm Offset</text>
+          </svg>
+        </div>
+
+        <div class="diag-explain">
+          <h4 id="d-title">Error 1: Wrong Front-Edge vs. Rear-Edge Reference Datum (+115 mm)</h4>
+          <p id="d-desc">If every shot misses by a fixed ~100–130 mm (specifically 115 mm / 4.53 in on the 115 × 50 × 25 mm GUANGYAN J14), the optics are healthy—your zero edge is flipped.</p>
+          <p class="diag-fix" id="d-fix">Field fix: Long-press Mode (~2 s) until the top-left datum icon matches the physical edge resting against your wall or sill.</p>
+        </div>
+      </div>
+
+      <!-- DUAL FULL-BLEED EDITORIAL PHOTOGRAPHS (3:2 TRUE RATIO, ZERO LETTERBOX) -->
+      <div class="dual-fig">
+        <figure>
+          <div class="inline-fig-media r32">
+            <img src="./j14-datum-desk-3q.webp" width="1344" height="756" alt="Elevated three-quarter studio view of GUANGYAN J14 resting on an oak architectural desk beside blueprints showing bottom datum plane and USB-C port">
+          </div>
+          <figcaption class="fig-caption">
+            <span><span class="fig-num">FIG. 02</span><span data-en="Flat rear housing (115 mm) seats flush against walls; toggle front edge on table lips." data-zh="平整底面（115 mm 机身）靠墙为默认后基准；贴桌沿外测需长按 Mode 切前基准。">Flat rear housing (<span class="nowrap">115&nbsp;mm</span>) seats flush against walls; toggle front edge on table lips.</span></span>
+          </figcaption>
+        </figure>
+        <figure>
+          <div class="inline-fig-media r32">
+            <img src="./j14-ceiling-realpersp.webp" width="1536" height="1024" alt="Eye-level view of hand holding GUANGYAN J14 strictly vertical measuring ceiling height at 2.650 m with top apertures naturally hidden above eye level">
+          </div>
+          <figcaption class="fig-caption">
+            <span><span class="fig-num">FIG. 03</span><span data-en="Vertical ceiling sweep: check tilt angle at 0.0° or sweep MAX/MIN to lock true perpendicular height." data-zh="竖持测层高：盯住电子水平 0.0° 或连续扫描读 MIN 值锁定真垂直净高。">Vertical ceiling sweep: hold <span class="nowrap">0.0°</span> tilt or sweep <span class="nowrap">MIN</span> to lock true perpendicular height.</span></span>
+          </figcaption>
+        </figure>
+      </div>
+
+      <!-- INTERACTIVE 2-POINT TAPE CHECK (ERROR 6) -->
+      <div class="tape-box" id="tape-check">
+        <h3 style="margin-top:0" data-en="Quick Diagnostic: 1 m &amp; 5 m Steel-Tape Check (Zero Offset vs. Scale Drift)" data-zh="快速自查：1 米与 5 米两段钢尺比对（区分零点偏移与比例漂移）">Quick Diagnostic: <span class="nowrap">1&nbsp;m</span> &amp; <span class="nowrap">5&nbsp;m</span> Steel-Tape Check (Zero Offset vs. Scale Drift)</h3>
+        <p style="font-size:14.5px;margin-bottom:12px" data-en="Shoot a taut steel tape at 1.000 m and 5.000 m. Enter the difference (Laser minus Tape) below to see whether field self-calibration fixes it:" data-zh="用拉紧的钢卷尺分别在 1.000 m 和 5.000 m 比对激光读数，拖动下方偏差值立即判断能否通过机内 b00k-CAL.0 自行归零：">Shoot a taut steel tape at <span class="nowrap">1.000&nbsp;m</span> and <span class="nowrap">5.000&nbsp;m</span>. Adjust the observed offset (Laser − Tape) to see whether field self-calibration fixes it:</p>
+        <div class="tape-grid">
+          <div class="slider-ctrl">
+            <label for="t-1m"><span data-en="Offset at 1.000 m" data-zh="1.000 m 处偏差">Offset at 1.000&nbsp;m</span><span class="mono" id="lbl-t1">+3.0&nbsp;mm</span></label>
+            <input id="t-1m" type="range" min="-9" max="9" step="0.5" value="3">
+          </div>
+          <div class="slider-ctrl">
+            <label for="t-5m"><span data-en="Offset at 5.000 m" data-zh="5.000 m 处偏差">Offset at 5.000&nbsp;m</span><span class="mono" id="lbl-t5">+3.0&nbsp;mm</span></label>
+            <input id="t-5m" type="range" min="-9" max="9" step="0.5" value="3">
+          </div>
+        </div>
+        <div class="tape-verdict" id="tape-verdict">
+          <strong>Verdict: Constant Zero-Offset Drift (+3.0&nbsp;mm).</strong> Identical offset at 1&nbsp;m and 5&nbsp;m means the optical scale is accurate. Enter J14 <code>b00k-CAL.0</code> (range −9 to +9&nbsp;mm) and dial <code>−3&nbsp;mm</code> to zero the unit on site.
+        </div>
+      </div>
+    </section>
+  </main>
+</div>
+
+<!-- 20% DEEP SPACE DARK EDITORIAL PAUSE (OPTICAL / HARDWARE REALITY) -->
+<section class="dark-editorial-break" aria-label="Optical hardware engineering">
+  <div class="dark-wrap">
+    <div class="dark-visual">
+      <img src="./j14-keypad-fullbleed.webp" width="1536" height="1024" alt="Macro photography of GUANGYAN J14 micro-blasted brushed aluminum housing, tactile keypad, and Type-C port on dark ground">
+    </div>
+    <div>
+      <div class="orange-dash"></div>
+      <h2 data-en="Why Mechanics Matter as Much as Optics" data-zh="为什么机身机械基准与光学传感器同样关键">Why Mechanics Matter as Much as Optics</h2>
+      <p data-en="Precision handheld measurement is a mechanical problem first. A warped plastic shell rocks by 1–2° against drywall—adding +6 mm at 10 m before the laser even fires. GUANGYAN J14 machines flat reference faces on a 150 g brushed-aluminum chassis paired with recessed tactile keys and Type-C charging." data-zh="手持测距首先是机械基准问题：廉价塑料壳贴墙晃动 1–2°，激光还没发射就已先多出 +6 mm 误差。光衍 J14 采用 150 g 阳极拉丝铝合金机身打造平整贴墙基准面，配合明确段落感四键与 Type-C 供电。">Precision handheld measurement is a mechanical problem first. A warped plastic shell rocks by <span class="nowrap">1–2°</span> against drywall—adding <span class="nowrap">+6&nbsp;mm</span> at <span class="nowrap">10&nbsp;m</span> before the laser even fires. GUANGYAN J14 machines flat reference faces on a <span class="nowrap">150&nbsp;g</span> brushed-aluminum chassis paired with recessed tactile keys and Type-C charging.</p>
+      <div class="dark-stat-row">
+        <div>
+          <div class="dark-stat-v">115×50×25&nbsp;mm</div>
+          <div class="dark-stat-k" data-en="Flat Aluminum Datum" data-zh="平整金属贴墙基准">Flat Aluminum Datum</div>
+        </div>
+        <div>
+          <div class="dark-stat-v">−9..+9&nbsp;mm</div>
+          <div class="dark-stat-k" data-en="Field b00k-CAL.0" data-zh="现场自主零点校准">Field b00k-CAL.0</div>
+        </div>
+        <div>
+          <div class="dark-stat-v">635&nbsp;nm · II</div>
+          <div class="dark-stat-k" data-en="Visible Indoor Red Dot" data-zh="二类可见红光点">Visible Indoor Red Dot</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BOTTOM CONTINUATION: BUYING COMPARISONS, TIERS, FAQ & CONVERSION -->
+<div class="editorial-bottom">
+  <div class="bottom-narrow">
+    <!-- SECTION 3 -->
+    <section class="article-section" id="comparisons">
+      <div class="orange-dash"></div>
+      <h2 data-en="3. Architectural Comparisons: Direct Wi-Fi vs. Bluetooth &amp; Li-ion vs. AAA" data-zh="3. 选型核心分水岭：直连 Wi-Fi vs 蓝牙、锂电 Type-C vs 干电池">3. Architectural Comparisons: Direct Wi-Fi vs. Bluetooth &amp; Li-ion vs. AAA</h2>
+      <p data-en="When contractors or distributors evaluate 100–120 m meters, two architecture choices decide daily crew productivity far more than brochure bullet counts: wireless remote triggering without finger shake, and battery logistics." data-zh="工程团队和渠道商评估 100–120 米测距仪时，真正决定现场效率与复购率的不是参数表堆料，而是两项底层架构：单人免抖动远控方式，以及现场供电体系。">When contractors or distributors evaluate <span class="nowrap">100–120&nbsp;m</span> meters, two architecture choices decide daily crew productivity far more than brochure bullet counts: wireless remote triggering without finger shake, and battery logistics.</p>
+
+      <figure class="inline-fig">
+        <div class="inline-fig-media">
+          <img src="./j14-wifi-phone-studio.webp" width="1344" height="756" alt="GUANGYAN J14 upright beside a smartphone synced to the GY-mfdmt direct Wi-Fi measurement app">
+        </div>
+        <figcaption class="fig-caption">
+          <span><span class="fig-num">FIG. 04</span><span data-en="J14-YS broadcasts a direct KT-J14 Wi-Fi hotspot to GY-mfdmt—leave the meter steady at Edge A and trigger continuously from Edge B." data-zh="J14-YS 直连发射 KT-J14 热点对接 GY-mfdmt App：机器静置 A 端零手抖，单人走到 B 端远程触发连续读数。">J14-YS broadcasts a direct <span class="nowrap">KT-J14</span> Wi-Fi hotspot to <span class="nowrap">GY-mfdmt</span>—leave the meter steady at Edge A and trigger continuously from Edge B.</span></span>
+        </figcaption>
+      </figure>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th data-en="Evaluation Factor" data-zh="评估维度">Evaluation Factor</th>
+              <th data-en="Direct Wi-Fi Hotspot (J14-YS)" data-zh="直连 Wi-Fi 热点（光衍 J14-YS）">Direct Wi-Fi Hotspot (J14-YS)</th>
+              <th data-en="Typical Bluetooth-Only Meter" data-zh="常规纯蓝牙测距仪">Typical Bluetooth-Only Meter</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td data-en="Connection flow" data-zh="连接逻辑">Connection flow</td>
+              <td data-en="Meter creates KT-J14 hotspot; phone joins and opens GY-mfdmt" data-zh="机身自建 KT-J14 热点，手机直连打开 GY-mfdmt 即可操控">Meter creates <span class="nowrap">KT-J14</span> hotspot; phone joins and opens <span class="nowrap">GY-mfdmt</span></td>
+              <td data-en="OS Bluetooth pairing; frequent re-pairing across crew phones" data-zh="依赖系统蓝牙配对，多人换机易断连重配">OS Bluetooth pairing; frequent re-pairing across crew phones</td>
+            </tr>
+            <tr>
+              <td data-en="Solo remote workflow" data-zh="单人远控体验">Solo remote workflow</td>
+              <td data-en="Rest meter untouched at Edge A; read &amp; trigger continuously at Edge B" data-zh="机器静置 A 端免按机身，B 端实时看数并连续远程触发">Rest meter untouched at Edge A; read &amp; trigger continuously at Edge B</td>
+              <td data-en="Usually focused on exporting readings after pressing meter button" data-zh="多侧重按机身测完后再把数据传给手机">Usually focused on exporting readings after pressing meter button</td>
+            </tr>
+            <tr>
+              <td data-en="Core app paywall" data-zh="核心功能订阅">Core app paywall</td>
+              <td data-en="No paid subscription for remote trigger &amp; history in GY-mfdmt" data-zh="GY-mfdmt 远控与历史记录无付费订阅墙">No paid subscription for remote trigger &amp; history in <span class="nowrap">GY-mfdmt</span></td>
+              <td data-en="Some ecosystems gate CAD/export workflows behind subscriptions" data-zh="部分品牌将导出或绘图功能锁在订阅制内">Some ecosystems gate CAD/export workflows behind subscriptions</td>
+            </tr>
+            <tr>
+              <td data-en="Practical trade-off" data-zh="真实取舍说明">Practical trade-off</td>
+              <td data-en="Signal range depends on thick concrete/RF noise; optional on YS SKUs" data-zh="穿多堵承重墙仍受射频衰减影响；仅 YS 系列标配">Signal range depends on thick concrete/RF noise; optional on YS SKUs</td>
+              <td data-en="Lower standby radio draw" data-zh="待机射频功耗略低">Lower standby radio draw</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <figure class="inline-fig">
+        <div class="inline-fig-media r32">
+          <img src="./j14-ip54-fullbleed.webp" width="1536" height="1024" alt="GUANGYAN J14 brushed aluminum housing resting on wet steel with water droplets and mineral dust illustrating IP54 protection">
+        </div>
+        <figcaption class="fig-caption">
+          <span><span class="fig-num">FIG. 05</span><span data-en="IP54 guards against plaster dust and jobsite splashes—not drop-proofing or submersion. For 500–2000 m open outdoor targets, use an IP65 rangefinder telescope." data-zh="IP54 防护抵御工地粉尘与泼溅（非防摔/不可浸水）；500–2000 m 强光户外测距建议选用 IP65 测距望远镜。">IP54 guards against plaster dust and jobsite splashes—not drop-proofing or submersion. For <span class="nowrap">500–2000&nbsp;m</span> open outdoor targets, step up to an <a href="https://www.iguangyan.com/products/rangefinder-telescope">IP65 rangefinder telescope</a>.</span></span>
+        </figcaption>
+      </figure>
+    </section>
+
+    <!-- SECTION 4: J14 TIER SELECTOR -->
+    <section class="article-section" id="j14-tiers">
+      <div class="orange-dash"></div>
+      <h2 data-en="4. Choosing the Right GUANGYAN J14 Tier (60 / 80 / 100 / 120&nbsp;m)" data-zh="4. 如何选择适合团队或渠道的 J14 版本（60 / 80 / 100 / 120&nbsp;m）">4. Choosing the Right GUANGYAN J14 Tier (<span class="nowrap">60 / 80 / 100 / 120&nbsp;m</span>)</h2>
+      <p data-en="Every J14 variant shares ±(2 mm + 5×10⁻⁵D) rated accuracy, 0.1–3 s capture, Class II 635 nm laser, IP54 protection, electronic tilt (A-series), m/ft/in units, and b00k-CAL.0 calibration. Pick the power and connectivity tier your buyers need:" data-zh="全系 J14 共享 ±(2 mm + 5×10⁻⁵D) 精度、0.1–3 s 响应、635 nm 红光、IP54、电子水平（A 系）、公英制切换与 b00k-CAL.0 校准，仅按供电与远控需求分三档：">Every J14 variant shares <span class="nowrap">±(2&nbsp;mm + 5×10⁻⁵D)</span> accuracy, <span class="nowrap">0.1–3&nbsp;s</span> capture, IP54 protection, electronic tilt (A-series), <span class="nowrap">m/ft/in</span> units, and <span class="nowrap">b00k-CAL.0</span> calibration. Pick the power and connectivity tier your crews or channel buyers need:</p>
+
+      <div class="tier-grid">
+        <div class="tier-card">
+          <div>
+            <h3 class="tier-name">J14-D</h3>
+            <div class="tier-sku">D60A · D80A · D100A · D120A</div>
+            <p data-en="3 × AAA dry cells + electronic tilt &amp; full 8-mode calculation. Ideal for crews working on sites without charging access and value-driven distributors." data-zh="3 节 AAA 干电池 + 电子倾角与 8 种完整模式。适合无充电条件工地及高性价比渠道走量。">3 × AAA dry cells + electronic tilt &amp; full 8-mode calculation. Ideal for sites without charging access and value-driven distributors.</p>
+          </div>
+          <div class="tier-meta" data-en="Power: 3 × AAA Swap" data-zh="供电：3×AAA 随时换电">Power: 3 × AAA Swap</div>
+        </div>
+
+        <div class="tier-card">
+          <div>
+            <h3 class="tier-name">J14-Y</h3>
+            <div class="tier-sku">Y60A · Y80A · Y100A · Y120A</div>
+            <p data-en="1100 mAh rechargeable Li-ion via USB Type-C (UN38.3 + MSDS battery transport docs) + electronic tilt. Built for daily fit-out, flooring, and HVAC estimators." data-zh="1100 mAh Type-C 锂电（配电芯 UN38.3 + MSDS 运输文件）+ 电子倾角。适合高频家装、地板与暖通估价师。">1100&nbsp;mAh Type-C Li-ion (<span class="nowrap">UN38.3 + MSDS</span> battery docs) + electronic tilt. Built for daily fit-out, flooring, and HVAC estimators.</p>
+          </div>
+          <div class="tier-meta" data-en="Power: 1100 mAh Type-C" data-zh="供电：1100 mAh Type-C 锂电">Power: 1100&nbsp;mAh Type-C</div>
+        </div>
+
+        <div class="tier-card featured">
+          <div>
+            <h3 class="tier-name">J14-YS</h3>
+            <div class="tier-sku">Y60AS · Y80AS · Y100AS · Y120AS</div>
+            <p data-en="Everything in J14-Y plus direct KT-J14 Wi-Fi hotspot for GY-mfdmt remote triggering. Flagship pick for solo installers and private-label OEM brands." data-zh="具备 J14-Y 全功能，新增 KT-J14 直连 Wi-Fi 远控（GY-mfdmt）。单人施工与品牌 OEM 旗舰首选。">Everything in J14-Y plus direct <span class="nowrap">KT-J14</span> Wi-Fi hotspot for <span class="nowrap">GY-mfdmt</span> remote triggering. Flagship pick for solo installers and private-label OEM brands.</p>
+          </div>
+          <div class="tier-meta" style="color:var(--brand-blue)" data-en="Flagship: Type-C + Wi-Fi Remote" data-zh="旗舰：Type-C 锂电 + Wi-Fi 远控">Flagship: Type-C + Wi-Fi Remote</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 5: GEO FAQ (NATIVE DETAILS, NO-JS ACCESSIBLE) -->
+    <section class="article-section" id="faq">
+      <div class="orange-dash"></div>
+      <h2 data-en="5. Frequently Asked Questions" data-zh="5. 常见技术问答（FAQ）">5. Frequently Asked Questions</h2>
+      <div class="faq-list">
+        <details class="faq-item" open>
+          <summary data-en="Why is my laser distance meter consistently off by 115 mm (4.5 inches)?" data-zh="为什么我的激光测距仪每次都固定偏出 115 mm？">Why is my laser distance meter consistently off by 115&nbsp;mm (4.5&nbsp;inches)?</summary>
+          <div class="faq-body" data-en="A constant error equal to the housing length means the reference edge is mismatched. The GUANGYAN J14 is 115 mm long and defaults to its rear edge. Long-press Mode (~2 s) so the display datum icon matches the physical edge resting against your starting surface." data-zh="恒定等于机身长度的偏差说明基准边选反了。光衍 J14 机身长 115 mm、默认后基准，长按 Mode 键约 2 秒即可让屏幕图标与实际贴墙边一致。">A constant error equal to the housing length means the reference edge is mismatched. The GUANGYAN J14 is <span class="nowrap">115&nbsp;mm</span> long and defaults to its rear edge. Long-press <strong>Mode</strong> (~2&nbsp;s) so the display datum icon matches the physical edge resting against your starting surface.</div>
+        </details>
+        <details class="faq-item">
+          <summary data-en="How much error does a small 2° aiming tilt add at 10 m?" data-zh="10 米距离仅偏斜 2° 会多出多少误差？">How much error does a small 2° aiming tilt add at 10&nbsp;m?</summary>
+          <div class="faq-body" data-en="A 2° tilt over 10 m adds +6.10 mm of cosine over-reading—more than double the J14's ±2.50 mm rated tolerance at 10 m. Seat the flat chassis flush, sweep Continuous MAX/MIN, or use electronic tilt Auto-Horizontal mode." data-zh="10 米偏斜 2° 会产生 +6.10 mm 余弦偏大误差，超过 J14 在 10 米标称容差（±2.50 mm）的 2.4 倍。靠墙放平、连续扫描取 MIN 或使用电子倾角自动水平即可消除。">A <span class="nowrap">2°</span> tilt over <span class="nowrap">10&nbsp;m</span> adds <span class="nowrap">+6.10&nbsp;mm</span> of cosine over-reading—more than double the J14's <span class="nowrap">±2.50&nbsp;mm</span> rated tolerance at <span class="nowrap">10&nbsp;m</span>. Seat the flat chassis flush, sweep Continuous MAX/MIN, or use electronic tilt Auto-Horizontal mode.</div>
+        </details>
+        <details class="faq-item">
+          <summary data-en="Does the GUANGYAN J14 use Bluetooth or Wi-Fi to connect to a phone?" data-zh="光衍 J14 连手机是用蓝牙还是 Wi-Fi？">Does the GUANGYAN J14 use Bluetooth or Wi-Fi to connect to a phone?</summary>
+          <div class="faq-body" data-en="J14-YS App variants broadcast a direct Wi-Fi hotspot (KT-J14) paired with the GY-mfdmt smartphone app, rather than Bluetooth. Leave the unit untouched at Edge A and trigger single or continuous measurements from Edge B without finger shake." data-zh="J14-YS 系列采用机身直连 Wi-Fi 热点（KT-J14）对接 GY-mfdmt App，而非蓝牙。把仪器静置在 A 端、人在 B 端远程触发，彻底消除按机身手抖与来回跑动。">J14-YS App variants broadcast a direct Wi-Fi hotspot (<span class="nowrap">KT-J14</span>) paired with the <span class="nowrap">GY-mfdmt</span> smartphone app, rather than Bluetooth. Leave the unit untouched at Edge A and trigger single or continuous measurements from Edge B without finger shake.</div>
+        </details>
+        <details class="faq-item">
+          <summary data-en="How can I tell whether my laser meter needs self-calibration or repair?" data-zh="怎么判断测距仪只需要自校准，还是需要返厂维修？">How can I tell whether my laser meter needs self-calibration or repair?</summary>
+          <div class="faq-body" data-en="Compare against a taut steel tape at 1 m and 5 m. An identical constant offset at both spans (e.g., +3 mm) is zero-offset drift adjustable via b00k-CAL.0 (−9 mm to +9 mm). A growing error that scales with distance indicates scale drift and requires technical support." data-zh="用拉紧钢尺在 1 m 和 5 m 两点比对：两处偏差完全一致（如均为 +3 mm）属于零点偏移，通过机内 b00k-CAL.0（−9 至 +9 mm）即可现场归零；若偏差随距离成倍放大，则属比例漂移需联系售后。">Compare against a taut steel tape at <span class="nowrap">1&nbsp;m</span> and <span class="nowrap">5&nbsp;m</span>. An identical constant offset at both spans (e.g., <span class="nowrap">+3&nbsp;mm</span>) is zero-offset drift adjustable via <span class="nowrap">b00k-CAL.0</span> (<span class="nowrap">−9&nbsp;mm</span> to <span class="nowrap">+9&nbsp;mm</span>). A growing error that scales with distance indicates scale drift and requires technical support.</div>
+        </details>
+        <details class="faq-item">
+          <summary data-en="Can a 635 nm red laser distance meter work outdoors in full sun?" data-zh="635 nm 红光激光测距仪能在大太阳下户外使用吗？">Can a 635&nbsp;nm red laser distance meter work outdoors in full sun?</summary>
+          <div class="faq-body" data-en="Under midday sunlight (>30,000 lux), a Class II 635 nm red dot loses contrast. Shade the target or use a matte white target plate for short shots; for 500–2000 m open outdoor targets, use an IP65 rangefinder telescope." data-zh="正午强光（>30,000 lux）下 635 nm 红点对比度会明显下降。短距户外可遮光或配哑光白靶板；500–2000 m 开阔户外目标建议选用 IP65 激光测距望远镜。">Under midday sunlight (<span class="nowrap">&gt;30,000&nbsp;lux</span>), a Class II <span class="nowrap">635&nbsp;nm</span> red dot loses contrast. Shade the target or use a matte white target plate for short shots; for <span class="nowrap">500–2000&nbsp;m</span> open outdoor targets, use an <a href="https://www.iguangyan.com/products/rangefinder-telescope">IP65 rangefinder telescope</a>.</div>
+        </details>
+      </div>
+
+      <!-- CONTEXTUAL B2B CONVERSION & OEM BAND -->
+      <aside class="conversion-band" aria-label="Request J14 Field Pack or Factory Quote">
+        <div class="conversion-copy">
+          <div class="orange-dash"></div>
+          <h3 data-en="Free J14 Field Pack &amp; Shenzhen Factory OEM Samples" data-zh="领取 J14 现场校准包 · 深圳源头工厂拿样与 OEM 定制">Free J14 Field Pack &amp; Shenzhen Factory OEM Samples</h3>
+          <p data-en="Request our room-by-room Renovation Takeoff Excel template + printable b00k-CAL.0 &amp; ERROR201–211 Quick-Card, or order J14-D / Y / YS evaluation samples with custom fiber-laser logo marking directly from Shenzhen Kaiteng." data-zh="免费索取工程量统计 Excel 模板与单页 b00k-CAL.0 / ERROR201–211 校准速查卡；支持 1 台现货试样与 10 台起激光雕标/彩盒 OEM 定制，24 小时工程团队报价。">Request our Renovation Takeoff Excel template + printable <span class="nowrap">b00k-CAL.0</span> &amp; <span class="nowrap">ERROR201–211</span> Quick-Card, or order J14-D / Y / YS samples with in-house fiber-laser logo engraving.</p>
+          <div class="cta-row">
+            <a class="btn-primary" href="https://www.iguangyan.com/contact" data-en="Request Sample / Free Field Pack" data-zh="申请样品 / 免费校准包">Request Sample / Free Field Pack</a>
+            <a class="btn-ghost" href="./j14-brand-v3-product-prototype.html" data-en="Explore J14 Product Page" data-zh="查看 J14 产品旗舰页">Explore J14 Product Page</a>
+          </div>
+          <div class="factory-note" data-en="Shenzhen Kaiteng Communication (since 2013 · 2,600 m² · 3 lines · ISO 9001:2015 manufacturing) · Standard MOQ 1 pc / OEM MOQ 10 pcs · 3-year warranty · J14 Li-ion battery UN38.3 + MSDS." data-zh="深圳市开腾通讯（始于 2013 · 2,600 m² · 3 条产线 · 工厂 ISO 9001:2015）· 现货 1 台 / OEM 10 台起订 · 3 年质保 · J14 锂电芯 UN38.3 + MSDS。">Shenzhen Kaiteng Communication (since 2013 · 2,600&nbsp;m² · 3&nbsp;lines · ISO&nbsp;9001:2015 manufacturing) · Standard MOQ 1&nbsp;pc / OEM MOQ 10&nbsp;pcs · 3-year warranty · J14 Li-ion battery UN38.3&nbsp;+&nbsp;MSDS.</div>
+        </div>
+        <div class="conversion-photo">
+          <img src="./j14-limestone-facet-clean.webp" width="1248" height="832" alt="GUANGYAN J14 brushed aluminum handheld laser distance meter on an architectural limestone plinth in daylight">
+        </div>
+      </aside>
+    </section>
+  </div>
+</div>
+
+<!-- DEEP SPACE FOOTER -->
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <img class="footer-logo" src="../brand-v3/guangyan-stacked-reverse.svg" width="96" height="84" alt="GUANGYAN Reverse Official Logo">
+        <p class="footer-slogan" data-en="Made for light." data-zh="创享通讯，为光衍生。">Made for light.</p>
+        <p data-en="Shenzhen Kaiteng Communication Co., Ltd. — Optical measuring and fiber test instruments since 2013." data-zh="深圳市开腾通讯有限公司 — 始于 2013 年的光学测量与光纤检测仪器源头制造商。">Shenzhen Kaiteng Communication Co., Ltd. — Optical measuring and fiber test instruments since 2013.</p>
+      </div>
+      <div class="footer-col">
+        <h3 data-en="Related Technical Resources" data-zh="关联技术阅读">Related Technical Resources</h3>
+        <a href="./blog-j14-how-to-interactive-guide.html" data-en="How to Use a Laser Distance Meter (Interactive Guide)" data-zh="激光测距仪实操指南（真机四键交互）">How to Use a Laser Distance Meter (Interactive Guide)</a>
+        <a href="./j14-brand-v3-product-prototype.html" data-en="GUANGYAN J14 Product Flagship Page" data-zh="光衍 J14 产品旗舰页">GUANGYAN J14 Product Flagship Page</a>
+        <a href="https://www.iguangyan.com/blog/laser-rangefinder-vs-rangefinder-telescope" data-en="Laser Rangefinder vs. Rangefinder Telescope" data-zh="手持激光测距仪 vs 测距望远镜对比">Laser Rangefinder vs. Rangefinder Telescope</a>
+      </div>
+      <div class="footer-col">
+        <h3 data-en="Compliance &amp; Factory Scope" data-zh="合规与工厂边界">Compliance &amp; Factory Scope</h3>
+        <p data-en="Factory ISO 9001:2015 is separate from per-model safety certs. J14 Li-ion models include UN38.3 + MSDS transport documentation." data-zh="工厂 ISO 9001:2015 与单机安规严格分列；J14 锂电版提供电芯 UN38.3 + MSDS 运输文件。">Factory ISO&nbsp;9001:2015 is separate from per-model safety certs. J14 Li-ion models include UN38.3 + MSDS transport documentation.</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 GUANGYAN · Shenzhen Kaiteng Communication Co., Ltd.</span>
+      <span data-en="Editorial Genre II · Brand Guidelines V3.0" data-zh="技术 GEO 专栏版式 · Brand Guidelines V3.0">Editorial Genre II · Brand Guidelines V3.0</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  let lang = 'en';
+  let unit = 'm';
+  let curErr = 'datum';
+
+  const langBtn = document.getElementById('lang-btn');
+  function applyLang(){
+    document.documentElement.lang = lang === 'en' ? 'en' : 'zh-CN';
+    document.querySelectorAll('[data-en]').forEach(el => {
+      el.innerHTML = el.getAttribute(lang === 'en' ? 'data-en' : 'data-zh');
+    });
+    langBtn.textContent = lang === 'en' ? '中文' : 'EN';
+    updateCurve();
+    renderErr(curErr);
+    updateTape();
+  }
+  langBtn.addEventListener('click', () => { lang = lang === 'en' ? 'zh' : 'en'; applyLang(); });
+
+  // Reading progress & active TOC
+  const prog = document.getElementById('read-progress');
+  const tocLinks = Array.from(document.querySelectorAll('.toc-list a'));
+  const sections = tocLinks.map(a => document.querySelector(a.getAttribute('href'))).filter(Boolean);
+  window.addEventListener('scroll', () => {
+    const h = document.documentElement.scrollHeight - window.innerHeight;
+    prog.style.width = h > 0 ? Math.min(100, (window.scrollY / h) * 100) + '%' : '0%';
+    let activeId = sections[0] ? sections[0].id : '';
+    for (const s of sections) {
+      if (s.getBoundingClientRect().top <= 140) activeId = s.id;
+    }
+    tocLinks.forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#' + activeId));
+  }, { passive: true });
+
+  // Module 1: Spec vs Cosine Curve
+  const inD = document.getElementById('in-d');
+  const inA = document.getElementById('in-a');
+  const uM = document.getElementById('unit-m');
+  const uFt = document.getElementById('unit-ft');
+  const presets = Array.from(document.querySelectorAll('[data-pre-d]'));
+
+  function fmtSpan(m){
+    return unit === 'm' ? m.toFixed(1) + '\u00A0m' : (m * 3.28084).toFixed(1) + '\u00A0ft';
+  }
+  function fmtErr(mm, sign){
+    const s = sign ? '+' : '±';
+    return unit === 'm' ? s + mm.toFixed(2) + '\u00A0mm' : s + (mm / 25.4).toFixed(3) + '\u00A0in';
+  }
+
+  function updateCurve(){
+    const D = parseFloat(inD.value);
+    const A = parseFloat(inA.value);
+    const specMm = 2 + 0.05 * D;
+    const rad = A * Math.PI / 180;
+    const tiltMm = D * 1000 * (1 / Math.cos(rad) - 1);
+    const ratio = specMm > 0 ? tiltMm / specMm : 0;
+
+    document.getElementById('lbl-d').textContent = fmtSpan(D);
+    document.getElementById('lbl-a').textContent = A.toFixed(1) + '°';
+    document.getElementById('out-d').textContent = fmtSpan(D);
+    document.getElementById('out-spec').textContent = fmtErr(specMm, false);
+    document.getElementById('out-tilt').textContent = fmtErr(tiltMm, true);
+    document.getElementById('out-ratio').textContent = ratio.toFixed(1) + '×';
+
+    // Dynamic Y scale so curve never clips cleanly
+    const maxAt120 = Math.max(30, Math.ceil((120 * 1000 * (1 / Math.cos(rad) - 1)) / 10) * 10);
+    const yMax = Math.min(460, Math.max(30, maxAt120));
+    const mapX = d => 56 + (d / 120) * (652 - 56);
+    const mapY = mm => 174 - Math.min(1, mm / yMax) * (174 - 24);
+
+    document.getElementById('y-mid1').textContent = Math.round(yMax * 0.25) + ' mm';
+    document.getElementById('y-mid2').textContent = Math.round(yMax * 0.5) + ' mm';
+    document.getElementById('y-top').textContent = Math.round(yMax * 0.75) + ' mm';
+
+    const specPts = [0, 30, 60, 90, 120].map(d => `${mapX(d).toFixed(1)},${mapY(2 + 0.05 * d).toFixed(1)}`).join(' ');
+    const tiltPts = [0, 30, 60, 90, 120].map(d => `${mapX(d).toFixed(1)},${mapY(d * 1000 * (1 / Math.cos(rad) - 1)).toFixed(1)}`).join(' ');
+    document.getElementById('line-spec').setAttribute('points', specPts);
+    document.getElementById('line-tilt').setAttribute('points', tiltPts);
+
+    const cx = mapX(D).toFixed(1);
+    document.getElementById('marker-x').setAttribute('x1', cx);
+    document.getElementById('marker-x').setAttribute('x2', cx);
+    document.getElementById('dot-spec').setAttribute('cx', cx);
+    document.getElementById('dot-spec').setAttribute('cy', mapY(specMm).toFixed(1));
+    document.getElementById('dot-tilt').setAttribute('cx', cx);
+    document.getElementById('dot-tilt').setAttribute('cy', mapY(tiltMm).toFixed(1));
+    document.getElementById('leg-tilt').textContent = (lang === 'en' ? `Aiming Tilt Drift (${A.toFixed(1)}°)` : `倾角余弦误差 (${A.toFixed(1)}°)`);
+  }
+
+  uM.addEventListener('click', () => { unit = 'm'; uM.classList.add('active'); uFt.classList.remove('active'); uM.setAttribute('aria-pressed','true'); uFt.setAttribute('aria-pressed','false'); updateCurve(); });
+  uFt.addEventListener('click', () => { unit = 'ft'; uFt.classList.add('active'); uM.classList.remove('active'); uFt.setAttribute('aria-pressed','true'); uM.setAttribute('aria-pressed','false'); updateCurve(); });
+  inD.addEventListener('input', () => { presets.forEach(p => p.classList.remove('active')); updateCurve(); });
+  inA.addEventListener('input', () => { presets.forEach(p => p.classList.remove('active')); updateCurve(); });
+  presets.forEach(btn => btn.addEventListener('click', () => {
+    presets.forEach(p => p.classList.remove('active'));
+    btn.classList.add('active');
+    inD.value = btn.getAttribute('data-pre-d');
+    inA.value = btn.getAttribute('data-pre-a');
+    updateCurve();
+  }));
+
+  // Module 2: Six Field Errors Diagnostic
+  const errData = {
+    datum: {
+      beam:[158,308,912,308], aux:[88,308,158,308], p1:[158,308], p2:[912,308], pillY:242,
+      lblEn:'Front Datum on Rear Wall → −115.0 mm Fixed Offset',
+      lblZh:'贴墙误用前基准 → 固定短缺 115.0 mm（整机长）',
+      tEn:'Error 1: Wrong Front-Edge vs. Rear-Edge Reference Datum (+115 mm)',
+      tZh:'误差 1：前后基准边设反（固定偏移 +115 mm）',
+      dEn:'If every reading is off by a constant 115 mm (4.53 in) on the GUANGYAN J14, the sensor is fine—your zero point is flipped between the front aperture and the rear wall edge.',
+      dZh:'如果每次读数都稳定相差约 115 mm（光衍 J14 整机长度），光学传感器并无故障，只是测量起算点在前镜头与后底面之间切反了。',
+      fEn:'Field fix: Long-press Mode (~2 s) until the top-left datum icon matches the physical edge resting against your start surface.',
+      fZh:'现场解法：长按 Mode 键约 2 秒，让屏幕左上角基准图标与实际靠墙/靠桌沿的物理边保持一致。'
+    },
+    cosine: {
+      beam:[88,308,912,218], aux:[88,308,912,308], p1:[88,308], p2:[912,218], pillY:164,
+      lblEn:'2.0° Aiming Tilt @ 10 m → 10.006 m (+6.10 mm Drift)',
+      lblZh:'10 米偏斜 2.0° → 实测斜边 10.006 m（多读 +6.10 mm）',
+      tEn:'Error 2: Cosine Error From Aiming Slightly Off-Square',
+      tZh:'误差 2：手持微偏引起的余弦偏大误差',
+      dEn:'A laser always measures the beam diagonal (D / cos θ). Just 2° off-square across 10 m adds +6.10 mm—2.4× larger than the J14 ±2.50 mm spec; 5° adds +38.2 mm (~1.5 in).',
+      dZh:'激光永远沿斜边测量（D / cos θ）。10 米跨度偏斜 2° 就多出 +6.10 mm（超出标称 2.4 倍），偏斜 5° 更是偏出 +38.2 mm。',
+      fEn:'Field fix: Seat the flat aluminum back flush, sweep Continuous MAX/MIN to read MIN, or use electronic tilt Auto-Horizontal.',
+      fZh:'现场解法：平整金属背靠墙放稳、长按 DIST 连续扫描取 MIN 最小值，或启用 J14 电子水平自动水平模式。'
+    },
+    shake: {
+      beam:[88,308,912,286], aux:[88,308,912,308], p1:[88,308], p2:[912,286], pillY:228,
+      lblEn:'KT-J14 Wi-Fi Remote → Zero Finger Torque at Edge A',
+      lblZh:'KT-J14 直连 Wi-Fi 远控 → A 端静置零按键手抖',
+      tEn:'Error 3: Hand-Press Shake & Solo Back-and-Forth Walking',
+      tZh:'误差 3：按键微抖与单人长距往返跑动',
+      dEn:'Pressing a physical button on a 150 g meter at 20–60 m twists the housing at capture. Worse, a solo installer setting a track or stop cannot see the screen from Edge B.',
+      dZh:'在 20–60 米长距测量时按下 150 g 机身按键极易带来微扭矩偏移，且单人定位龙骨或靠山时无法在远端直视机身屏幕。',
+      fEn:'Field fix: On J14-YS, seat the meter untouched at Edge A and trigger live continuous readings on your phone via GY-mfdmt (KT-J14).',
+      fZh:'现场解法：用 J14-YS 把机身稳放 A 端，通过手机 GY-mfdmt（KT-J14 热点）在 B 端远程触发并实时看数。'
+    },
+    blocked: {
+      beam:[88,340,912,175], aux:[88,340,912,340], p1:[88,340], p2:[912,175], pillY:122,
+      lblEn:'Auto-Horizontal Tilt: D × cos(22°) → Clears Obstacles',
+      lblZh:'自动水平（电子倾角）：D × cos(22°) 一键越障',
+      tEn:'Error 4: Blocked Floor Sightlines & Handheld Pythagorean Drift',
+      tZh:'误差 4：家具/中岛遮挡与手持勾股误差累积',
+      dEn:'Traditional 2-shot Pythagorean guesses fail whenever the base shot drifts off 90°. J14 A-series reads the slant distance and internal tilt angle simultaneously in one shot.',
+      dZh:'传统手持勾股法要求底边严格 90° 垂直，稍有偏斜就会叠加误差甚至报 ERROR202。J14 电子倾角版一枪同时测斜边与角度。',
+      fEn:'Field fix: Press Mode to select Auto-Horizontal (or Auto-Vertical) and shoot cleanly over islands, sofas, or scaffolding.',
+      fZh:'现场解法：按 Mode 切至“自动水平”或“自动垂直”，直接越过中岛、沙发或脚手架一次出真水平/净高。'
+    },
+    surface: {
+      beam:[88,308,912,308], aux:[88,308,912,308], p1:[88,308], p2:[912,308], pillY:242,
+      lblEn:'635 nm Red Dot + Matte White Card → Fast 0.1–0.5 s Lock',
+      lblZh:'635 nm 红光 + 哑光白靶卡 → 强光/玻璃秒锁回波',
+      tEn:'Error 5: Direct Midday Sun, Clear Glass & Dark Matte Surfaces',
+      tZh:'误差 5：强日光、透明玻璃与深色吸光表面',
+      dEn:'Direct sun (>30,000 lux), mirrors, glass partitions, or dark asphalt either drown or scatter the 635 nm return beam, triggering slow captures or ERROR207 / ERROR208.',
+      dZh:'正午强光（>30,000 lux）、透明玻璃、镜面或深色沥青会淹没或散射 635 nm 回波，导致响应变慢或报 ERROR207/208。',
+      fEn:'Field fix: Hold a stiff matte white target card at the mark. For 500–2000 m open outdoor targets, use an IP65 rangefinder telescope.',
+      fZh:'现场解法：在目标点立一张哑光白卡；若需 500–2000 m 开阔户外测距，改用光衍 IP65 测距望远镜。'
+    },
+    drift: {
+      beam:[88,308,912,308], aux:[88,308,260,308], p1:[260,308], p2:[912,308], pillY:242,
+      lblEn:'1 m & 5 m Tape Test → Constant = b00k-CAL.0 (−9..+9 mm)',
+      lblZh:'1 m 与 5 m 钢尺复核 → 恒定偏移用 b00k-CAL.0 归零',
+      tEn:'Error 6: Constant Zero-Offset Drift vs. Distance Scale Drift',
+      tZh:'误差 6：恒定零点偏移 vs 随距放大的比例漂移',
+      dEn:'A meter bumped in a tool bag can pick up a steady ±2–4 mm zero offset—or, after a heavy drop, a proportional scale error that grows with distance.',
+      dZh:'工具箱磕碰可能引起固定 ±2–4 mm 零点偏移，而严重摔落则可能导致随距离变大而扩大的比例漂移。',
+      fEn:'Field fix: Run the 1 m & 5 m steel-tape check below. Equal offset = dial b00k-CAL.0; growing offset = contact support.',
+      fZh:'现场解法：用下方 1 m / 5 m 钢尺自查器确认：两处偏移一致则机内自校准，成倍扩大则联系售后。'
+    }
+  };
+
+  const diagTabs = Array.from(document.querySelectorAll('.diag-tab'));
+  function renderErr(key){
+    curErr = key;
+    const e = errData[key];
+    diagTabs.forEach(t => {
+      const on = t.getAttribute('data-err') === key;
+      t.classList.toggle('active', on);
+      t.setAttribute('aria-selected', on ? 'true' : 'false');
+    });
+    const setL = (id, a) => {
+      const el = document.getElementById(id);
+      el.setAttribute('x1', a[0]); el.setAttribute('y1', a[1]); el.setAttribute('x2', a[2]); el.setAttribute('y2', a[3]);
+    };
+    setL('d-beam', e.beam);
+    setL('d-aux', e.aux);
+    document.getElementById('d-p1').setAttribute('cx', e.p1[0]);
+    document.getElementById('d-p1').setAttribute('cy', e.p1[1]);
+    document.getElementById('d-p2').setAttribute('cx', e.p2[0]);
+    document.getElementById('d-p2').setAttribute('cy', e.p2[1]);
+    document.getElementById('d-pill').setAttribute('y', e.pillY);
+    document.getElementById('d-label').setAttribute('y', e.pillY + 23);
+    document.getElementById('d-label').textContent = lang === 'en' ? e.lblEn : e.lblZh;
+    document.getElementById('d-title').textContent = lang === 'en' ? e.tEn : e.tZh;
+    document.getElementById('d-desc').textContent = lang === 'en' ? e.dEn : e.dZh;
+    document.getElementById('d-fix').textContent = lang === 'en' ? e.fEn : e.fZh;
+  }
+  diagTabs.forEach(t => t.addEventListener('click', () => renderErr(t.getAttribute('data-err'))));
+
+  // Tape Check Diagnostic
+  const t1 = document.getElementById('t-1m');
+  const t5 = document.getElementById('t-5m');
+  function updateTape(){
+    const v1 = parseFloat(t1.value);
+    const v5 = parseFloat(t5.value);
+    const f = v => (v > 0 ? '+' : '') + v.toFixed(1) + '\u00A0mm';
+    document.getElementById('lbl-t1').textContent = f(v1);
+    document.getElementById('lbl-t5').textContent = f(v5);
+    const diff = Math.abs(v5 - v1);
+    const avg = (v1 + v5) / 2;
+    const cal = Math.round(-avg);
+    const el = document.getElementById('tape-verdict');
+    if (Math.abs(v1) <= 1.5 && Math.abs(v5) <= 1.5) {
+      el.innerHTML = lang === 'en'
+        ? `<strong>Verdict: Within Rated Spec.</strong> Both checks sit cleanly inside the J14 ±2.05–2.25&nbsp;mm tolerance window—no calibration needed.`
+        : `<strong>诊断结论：完全处于标称精度内。</strong> 1&nbsp;m 与 5&nbsp;m 均在 J14 标称容差内，无需任何校准。`;
+    } else if (diff <= 1.0) {
+      const calStr = (cal > 0 ? '+' : '') + cal + '\u00A0mm';
+      el.innerHTML = lang === 'en'
+        ? `<strong>Verdict: Constant Zero-Offset Drift (${f(avg)}).</strong> Identical offset at 1&nbsp;m and 5&nbsp;m confirms optical scale is healthy. Enter J14 <code>b00k-CAL.0</code> and dial <code>${calStr}</code> to zero on site.`
+        : `<strong>诊断结论：恒定零点偏移（${f(avg)}）。</strong> 1&nbsp;m 与 5&nbsp;m 偏差一致说明光学比例正常。关机进入 J14 <code>b00k-CAL.0</code> 调节 <code>${calStr}</code> 即可现场归零。`;
+    } else {
+      el.innerHTML = lang === 'en'
+        ? `<strong>Verdict: Distance-Dependent Scale Drift (Δ ${diff.toFixed(1)}&nbsp;mm between 1&nbsp;m and 5&nbsp;m).</strong> Error grows with distance—user zero-offset cannot fix a slope error. Inspect lens cleanliness and contact technical support.`
+        : `<strong>诊断结论：随距变化的比例漂移（1&nbsp;m 与 5&nbsp;m 相差 ${diff.toFixed(1)}&nbsp;mm）。</strong> 零点校准无法消除斜率误差，请先清洁镜片并联系光衍技术支持检测。`;
+    }
+  }
+  t1.addEventListener('input', updateTape);
+  t5.addEventListener('input', updateTape);
+
+  updateCurve();
+  renderErr('datum');
+  updateTape();
+})();
+</script>
+</body>
+</html>
