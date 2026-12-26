@@ -1,0 +1,1323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GUANGYAN J14 · 10× Interactive Rendering Lab (3 Visual Styles Comparison)</title>
+<link rel="icon" type="image/svg+xml" href="../brand-v3/guangyan-badge.svg">
+<style>
+:root{
+  --blue:#2260AB;
+  --blue-dark:#184885;
+  --orange:#FF840C;
+  --laser:#FF2A2A;
+  --paper:#F7F7F5;
+  --stage:#FFFFFF;
+  --deep:#14181D;
+  --graphite:#1E1E1E;
+  --muted:#555A62;
+  --line:#DEDEDC;
+  --sky:#78A8D8;
+  --font-display:"Space Grotesk","Inter","Noto Sans SC","PingFang SC",-apple-system,sans-serif;
+  --font-body:"Inter","Noto Sans SC","PingFang SC","Microsoft YaHei",-apple-system,sans-serif;
+  --font-mono:"IBM Plex Mono","Cascadia Mono","Consolas",monospace;
+}
+*,*::before,*::after{box-sizing:border-box;border-radius:0!important}
+html,body{margin:0;padding:0;background:var(--paper);color:var(--graphite);font-family:var(--font-body);overflow-x:hidden;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+button{font-family:inherit;cursor:pointer}
+.orange-dash{width:32px;height:3px;background:var(--orange);margin:0 0 12px}
+.mono{font-family:var(--font-mono);font-variant-numeric:tabular-nums;white-space:nowrap}
+
+/* Header */
+.site-header{position:sticky;top:0;z-index:100;background:var(--stage);border-bottom:1px solid var(--line)}
+.header-inner{max-width:1240px;margin:0 auto;padding:0 24px;height:72px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.brand-group{display:flex;align-items:center;gap:14px}
+.logo-a{height:48px;width:auto}
+.h-div{width:1px;height:22px;background:var(--line)}
+.h-sub{font-size:13.5px;font-weight:600;color:var(--muted)}
+.header-controls{display:flex;align-items:center;gap:8px}
+.ctl-btn{
+  border:1px solid var(--line);background:var(--paper);color:var(--graphite);
+  padding:7px 12px;font-size:12.5px;font-weight:600;
+}
+.ctl-btn:hover,.ctl-btn.on{border-color:var(--blue);color:var(--blue)}
+.ctl-btn.on{background:#EDF4FC}
+
+/* Style Switcher Bar */
+.style-switcher{background:var(--deep);color:#FFFFFF;border-bottom:1px solid rgba(255,255,255,.12)}
+.switcher-inner{max-width:1240px;margin:0 auto;padding:14px 24px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px}
+.switcher-title{font-size:13px;color:#B8C4D4;font-weight:500}
+.switcher-tabs{display:flex;flex-wrap:wrap;gap:8px}
+.sw-tab{
+  border:1px solid rgba(255,255,255,.22);background:transparent;color:#E2E8F0;
+  padding:8px 14px;font-size:13px;font-weight:600;transition:all .12s;
+}
+.sw-tab:hover{border-color:var(--sky);color:#FFFFFF}
+.sw-tab.active{background:var(--blue);border-color:var(--blue);color:#FFFFFF}
+
+/* Sections */
+.wrap{max-width:1240px;margin:0 auto;padding:0 24px}
+.lab-section{padding:52px 0;border-bottom:1px solid var(--line);scroll-margin-top:76px}
+.lab-section.stage{background:var(--stage)}
+.lab-section.paper{background:var(--paper)}
+.lab-section.deep{background:var(--deep);color:#FFFFFF;border-bottom:1px solid rgba(255,255,255,.12)}
+.sec-head{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap;margin-bottom:28px}
+.sec-head h1,.sec-head h2{
+  font-family:var(--font-display);font-size:clamp(24px,2.8vw,34px);
+  line-height:1.2;letter-spacing:-.015em;margin:0 0 8px;
+}
+.sec-desc{font-size:15px;color:var(--muted);max-width:68ch;margin:0;line-height:1.65}
+.lab-section.deep .sec-desc{color:#B8C4D4}
+.weight-badge{
+  font-family:var(--font-mono);font-size:12px;font-weight:600;padding:6px 10px;
+  border:1px solid var(--line);background:var(--paper);color:var(--blue);white-space:nowrap;
+}
+.lab-section.deep .weight-badge{border-color:rgba(255,255,255,.2);background:rgba(255,255,255,.06);color:var(--sky)}
+
+/* =========================================================
+   STYLE A: PHOTOREAL J14 7-SEGMENT LCD + AR GLOWING ROOM
+   ========================================================= */
+.style-a-grid{
+  display:grid;grid-template-columns:340px minmax(0,1fr);gap:28px;align-items:stretch;
+}
+.j14-card{
+  background:var(--paper);border:1px solid var(--line);padding:18px;
+  display:flex;flex-direction:column;justify-content:space-between;gap:14px;
+}
+.j14-top-bar{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.j14-top-bar strong{font-size:14px;font-family:var(--font-display)}
+.mini-group{display:flex;gap:4px}
+.mini-btn{
+  border:1px solid var(--line);background:var(--stage);color:var(--graphite);
+  padding:4px 8px;font-size:11.5px;font-weight:700;font-family:var(--font-mono);
+}
+.mini-btn.active{background:var(--blue);border-color:var(--blue);color:#FFFFFF}
+
+/* Real J14 Photo with Pixel-Exact Calibrated LCD & 4 Tactile Keys */
+.j14-rig{
+  position:relative;width:100%;max-width:296px;margin:0 auto;
+  background:#FFFFFF;border:1px solid var(--line);user-select:none;-webkit-user-select:none;
+}
+.j14-rig img{width:100%;height:auto;pointer-events:none}
+
+/* Top Emitter Laser Flash right above lens */
+.emitter-beam{
+  position:absolute;left:50%;top:0;width:4px;height:0;transform:translateX(-50%);
+  background:linear-gradient(to top, rgba(255,42,42,.95), rgba(255,42,42,0));
+  box-shadow:0 0 12px 3px rgba(255,42,42,.85);
+  pointer-events:none;opacity:0;transition:opacity .12s,height .12s;
+}
+.j14-rig.firing .emitter-beam{opacity:1;height:28px;top:-22px}
+
+/* Pixel-Exact 7-Segment SVG LCD Screen Overlay (35.92%, 12.17%, 28.25%, 36.17%) */
+.j14-lcd-svg{
+  position:absolute;left:35.92%;top:12.17%;width:28.25%;height:36.17%;
+  pointer-events:none;overflow:hidden;
+  transition:filter .18s ease;
+}
+.j14-lcd-svg.backlight-off{filter:brightness(.82) contrast(.88)}
+
+/* Pixel-Exact Physical Key Hotspots (measured directly from 1200x1200 studio photo) */
+.phys-key{
+  position:absolute;background:transparent;border:none;padding:0;margin:0;
+  outline:none;transition:transform .08s ease, box-shadow .12s ease;
+  -webkit-tap-highlight-color:transparent;
+}
+.phys-key::after{
+  content:"";position:absolute;inset:-2px;border:1.5px solid transparent;
+  transition:border-color .14s, background .14s;
+}
+.phys-key:hover::after,.phys-key:focus-visible::after{
+  border-color:var(--orange);background:rgba(255,132,12,.14);
+}
+.phys-key.pressed{transform:scale(.93)}
+.phys-key.pressed::after{border-color:var(--orange);background:rgba(255,132,12,.28)}
+
+/* Exact Measured Coordinates */
+.k-dist{left:51.8%;top:61.6%;width:12.2%;height:12.2%;border-radius:50%!important}
+.k-dist::after{border-radius:50%!important}
+.k-clr{left:36.0%;top:58.5%;width:9.3%;height:8.6%;border-radius:50%!important}
+.k-clr::after{border-radius:50%!important}
+.k-mode{left:36.0%;top:68.4%;width:9.3%;height:7.9%}
+.k-unit{left:36.0%;top:76.4%;width:9.3%;height:7.9%}
+
+/* Subtle Animated Pulse Guide on active next key */
+@keyframes keyPulse{
+  0%,100%{box-shadow:0 0 0 0 rgba(255,132,12,.55)}
+  50%{box-shadow:0 0 0 6px rgba(255,132,12,0)}
+}
+.phys-key.guide-pulse{animation:keyPulse 1.6s infinite}
+
+.key-hint-bar{
+  background:var(--stage);border:1px solid var(--line);padding:10px 12px;
+  font-size:12.5px;line-height:1.5;color:var(--muted);
+}
+.key-hint-bar strong{display:block;color:var(--graphite);font-size:13px;margin-bottom:2px}
+.quick-combos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
+.q-btn{
+  border:1px solid var(--line);background:var(--stage);color:var(--graphite);
+  padding:7px 8px;font-size:11.5px;font-weight:600;text-align:center;
+}
+.q-btn:hover{border-color:var(--blue);color:var(--blue)}
+.q-btn.active{background:var(--blue);border-color:var(--blue);color:#FFFFFF}
+
+/* Right Stage: Photoreal Room + Glowing AR Laser SVG */
+.ar-panel{
+  background:var(--stage);border:1px solid var(--line);padding:20px;
+  display:flex;flex-direction:column;justify-content:space-between;gap:16px;
+}
+.mode-strip{display:flex;flex-wrap:wrap;gap:6px;align-items:center;justify-content:space-between}
+.mode-btns{display:flex;flex-wrap:wrap;gap:6px}
+.m-btn{
+  border:1px solid var(--line);background:var(--paper);color:var(--graphite);
+  padding:8px 12px;font-size:12.5px;font-weight:600;
+}
+.m-btn:hover{border-color:var(--blue);color:var(--blue)}
+.m-btn.active{background:var(--blue);border-color:var(--blue);color:#FFFFFF}
+.demo-play-btn{
+  border:1px solid var(--blue);background:var(--blue);color:#FFFFFF;
+  padding:8px 14px;font-size:12.5px;font-weight:600;
+}
+.demo-play-btn:hover{background:var(--blue-dark)}
+
+.ar-viewport{
+  position:relative;border:1px solid var(--line);overflow:hidden;background:var(--deep);
+}
+.ar-viewport img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;filter:brightness(.88) contrast(1.04)}
+.ar-svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+
+/* Animated laser dash & plane sweep */
+@keyframes laserDraw{from{stroke-dashoffset:1200}to{stroke-dashoffset:0}}
+@keyframes dotPulse{0%,100%{r:5;opacity:1}50%{r:9;opacity:.55}}
+@keyframes planeFade{from{opacity:0}to{opacity:1}}
+.anim-beam{stroke-dasharray:1200;animation:laserDraw .45s cubic-bezier(.22,1,.36,1) forwards}
+.anim-plane{animation:planeFade .4s ease forwards}
+.laser-dot-halo{animation:dotPulse 1.3s ease-in-out infinite}
+
+.ar-hud{
+  display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;
+}
+.hud-cell{background:var(--paper);border:1px solid var(--line);padding:11px 12px}
+.hud-k{font-size:11px;color:var(--muted)}
+.hud-v{font-family:var(--font-mono);font-size:15.5px;font-weight:700;color:var(--graphite);margin-top:3px;white-space:nowrap}
+.hud-v.blue{color:var(--blue)}
+.hud-v.laser{color:#B82012}
+
+.step-progress{
+  display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;
+  padding:12px 14px;background:var(--paper);border:1px solid var(--line);font-size:13.5px;
+}
+.step-pills{display:flex;gap:6px;flex-wrap:wrap}
+.s-pill{
+  font-family:var(--font-mono);font-size:11.5px;font-weight:700;padding:4px 9px;
+  border:1px solid var(--line);background:var(--stage);color:var(--muted);
+}
+.s-pill.done{background:#EDF4FC;border-color:var(--blue);color:var(--blue)}
+.s-pill.next{background:var(--orange);border-color:var(--orange);color:#FFFFFF}
+
+/* =========================================================
+   STYLE B: ZERO-BLOAT INTERACTIVE 3D ROOM CANVAS (DRAG ORBIT)
+   ========================================================= */
+.three-layout{
+  display:grid;grid-template-columns:minmax(0,8fr) minmax(0,4fr);gap:24px;align-items:stretch;
+}
+.canvas-stage{
+  position:relative;border:1px solid rgba(255,255,255,.16);background:#0D1014;
+  overflow:hidden;touch-action:none;cursor:grab;
+}
+.canvas-stage:active{cursor:grabbing}
+.canvas-stage canvas{display:block;width:100%;height:460px}
+.canvas-overlay-hint{
+  position:absolute;top:12px;left:12px;padding:6px 10px;font-size:12px;font-weight:600;
+  background:rgba(20,24,29,.84);border:1px solid rgba(255,255,255,.18);color:#D5E0EC;
+  pointer-events:none;
+}
+.canvas-angle-readout{
+  position:absolute;bottom:12px;left:12px;padding:6px 10px;font-family:var(--font-mono);font-size:12px;
+  background:rgba(20,24,29,.84);border:1px solid rgba(255,255,255,.18);color:var(--sky);
+  pointer-events:none;
+}
+.three-sidebar{
+  background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.14);padding:20px;
+  display:flex;flex-direction:column;justify-content:space-between;gap:16px;
+}
+.three-sidebar h3{font-family:var(--font-display);font-size:19px;margin:0 0 8px;color:#FFFFFF}
+.three-sidebar p{font-size:14px;color:#B8C4D4;line-height:1.65;margin:0 0 14px}
+.dark-mode-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-bottom:14px}
+.dm-btn{
+  border:1px solid rgba(255,255,255,.22);background:transparent;color:#E2E8F0;
+  padding:9px 10px;font-size:12.5px;font-weight:600;text-align:left;
+}
+.dm-btn:hover{border-color:var(--sky);color:#FFFFFF}
+.dm-btn.active{background:var(--blue);border-color:var(--blue);color:#FFFFFF}
+.dark-kpi-box{
+  border-top:1px solid rgba(255,255,255,.14);padding-top:14px;
+  display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;
+}
+.dk-k{font-size:11.5px;color:#9AA6B5}
+.dk-v{font-family:var(--font-mono);font-size:clamp(14px,1.25vw,16px);font-weight:700;color:var(--sky);margin-top:2px;white-space:nowrap}
+
+/* =========================================================
+   STYLE C: DIRECT-DRAG ARCHITECTURAL CROSS-SECTION SVG
+   ========================================================= */
+.drag-lab-card{
+  background:var(--stage);border:1px solid var(--line);padding:22px;
+}
+.drag-svg-box{
+  border:1px solid var(--line);background:var(--paper);overflow:hidden;touch-action:none;
+  margin:14px 0;position:relative;
+}
+.drag-svg-box svg{display:block;width:100%;height:auto;cursor:crosshair}
+.drag-metrics{
+  display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;
+}
+.dm-tile{background:var(--paper);border:1px solid var(--line);padding:12px}
+.dm-tile .k{font-size:11.5px;color:var(--muted)}
+.dm-tile .v{font-family:var(--font-mono);font-size:16px;font-weight:700;color:var(--graphite);margin-top:3px;white-space:nowrap}
+.dm-tile .v.blue{color:var(--blue)}
+.dm-tile .v.orange{color:#B85500}
+
+/* Responsive */
+@media(max-width:1080px){
+  .style-a-grid{grid-template-columns:minmax(0,1fr)}
+  .j14-card{display:grid;grid-template-columns:260px minmax(0,1fr);align-items:center}
+  .three-layout{grid-template-columns:minmax(0,1fr)}
+}
+@media(max-width:720px){
+  .wrap,.header-inner,.switcher-inner{padding-left:16px;padding-right:16px}
+  .h-div,.h-sub{display:none}
+  .j14-card{grid-template-columns:minmax(0,1fr)}
+  .j14-rig{max-width:260px}
+  .ar-hud,.drag-metrics{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .canvas-stage canvas{height:340px}
+  .lab-section{padding:36px 0}
+}
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <div class="brand-group">
+      <img class="logo-a" src="../brand-v3/guangyan-stacked-primary.svg" width="84" height="73" alt="GUANGYAN Official Logo">
+      <span class="h-div" aria-hidden="true"></span>
+      <span class="h-sub" data-en="J14 10× Interactive Rendering Lab" data-zh="J14 10 倍质感交互渲染实验台">J14 10× Interactive Rendering Lab</span>
+    </div>
+    <div class="header-controls">
+      <button type="button" class="ctl-btn on" id="btn-sound" aria-pressed="true" data-en="Beep: ON" data-zh="按键音：开">Beep: ON</button>
+      <button type="button" class="ctl-btn" id="btn-lang">中文</button>
+    </div>
+  </div>
+</header>
+
+<div class="style-switcher">
+  <div class="switcher-inner">
+    <span class="switcher-title" data-en="Compare 3 Lightweight Rendering Styles (Zero Heavy Video Bloat):" data-zh="三种零负担网页高质感渲染方案对照（直接手机上手点按/拖拽）：">Compare 3 Lightweight Rendering Styles (Zero Heavy Video Bloat):</span>
+    <div class="switcher-tabs">
+      <a class="sw-tab active" href="#style-a" data-en="Style A · Photoreal AR + 7-Seg LCD" data-zh="方案 A · 真机 7 段码 + 实景 AR 激光">Style A · Photoreal AR + 7-Seg LCD</a>
+      <a class="sw-tab" href="#style-b" data-en="Style B · True 3D Orbit Room" data-zh="方案 B · 真 3D 可旋转房间 + 体积挤出">Style B · True 3D Orbit Room</a>
+      <a class="sw-tab" href="#style-c" data-en="Style C · Direct-Drag Blueprint" data-zh="方案 C · 手指直拖光斑工程蓝图">Style C · Direct-Drag Blueprint</a>
+    </div>
+  </div>
+</div>
+
+<!-- =================================================================
+     STYLE A: PHOTOREAL J14 7-SEGMENT LCD + GLOWING AR ROOM LASER
+     ================================================================= -->
+<section class="lab-section stage" id="style-a">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <div class="orange-dash"></div>
+        <h1 data-en="Style A · True 7-Segment J14 Hardware + Photoreal Glowing AR Laser" data-zh="方案 A · 像素级真机 7 段码 LCD + 实景发光激光面投影">Style A · True 7-Segment J14 Hardware + Photoreal Glowing AR Laser</h1>
+        <p class="sec-desc" data-en="Exact pixel-calibrated hitboxes on the official J14 photo + true 7-segment LCD with ghosted segments, blinking mode legs, piezo beep, and glowing 635 nm laser sweeps directly over a real architectural room. Tap the orange DIST key to shoot leg by leg!" data-zh="对照官方正面真机图与说明书 V1.1 逐像素标定四键热区，还原 7 段码 LCD 液晶底影、闪烁待测边图标与蜂鸣音；每次点击橙色 DIST 键，右侧实景房间内真实发射发光红光并扫出面积/体积/越障投影面。">Exact pixel-calibrated hitboxes on the official J14 photo + true 7-segment LCD with ghosted segments, blinking mode legs, piezo beep, and glowing 635&nbsp;nm laser sweeps directly over a real architectural room. Tap the orange <strong>DIST</strong> key to shoot leg by leg!</p>
+      </div>
+      <span class="weight-badge">Pure SVG · ~18 KB · 60 fps</span>
+    </div>
+
+    <div class="style-a-grid">
+      <!-- LEFT: REAL J14 WITH TRUE 7-SEGMENT SVG LCD & PIXEL-EXACT KEYS -->
+      <div class="j14-card">
+        <div>
+          <div class="j14-top-bar">
+            <strong data-en="Tap Real Physical Keys ↓" data-zh="直接按真机物理四键 ↓">Tap Real Physical Keys ↓</strong>
+            <div class="mini-group">
+              <button type="button" class="mini-btn active" data-u="m">m</button>
+              <button type="button" class="mini-btn" data-u="ft">ft</button>
+              <button type="button" class="mini-btn" data-u="in">in</button>
+            </div>
+          </div>
+
+          <div class="j14-rig" id="j14-rig" style="margin-top:12px">
+            <div class="emitter-beam" aria-hidden="true"></div>
+            <img src="./j14-studio-front-real.webp" width="1200" height="1200" alt="Official GUANGYAN J14 front unit with interactive 7-segment LCD and physical key hitboxes">
+
+            <!-- AUTHENTIC 7-SEGMENT LCD SVG OVERLAY (Matches real J14 Manual V1.1 layout) -->
+            <svg class="j14-lcd-svg" id="lcd-svg" viewBox="0 0 220 282" role="img" aria-label="Live GUANGYAN J14 7-segment LCD screen">
+              <defs>
+                <linearGradient id="lcdGlass" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0%" stop-color="#F6F8F5"/>
+                  <stop offset="100%" stop-color="#EBEEE9"/>
+                </linearGradient>
+              </defs>
+              <!-- Pale Backlit Glass Base matching physical rounded inner window -->
+              <rect x="0" y="0" width="220" height="282" rx="14" fill="url(#lcdGlass)"/>
+
+              <!-- TOP STATUS BAR: Datum Icon | Speaker | Battery | Tilt Angle | Wi-Fi -->
+              <g id="lcd-status-bar">
+                <!-- Datum Icon (Left column, x=14..42, y=12..72) -->
+                <g id="ico-datum">
+                  <!-- Laser burst star at top -->
+                  <g id="ico-laser-star" stroke="#1A1D21" stroke-width="1.6" opacity="0.25">
+                    <line x1="22" y1="12" x2="22" y2="24"/><line x1="16" y1="18" x2="28" y2="18"/>
+                    <line x1="17.8" y1="13.8" x2="26.2" y2="22.2"/><line x1="26.2" y1="13.8" x2="17.8" y2="22.2"/>
+                  </g>
+                  <!-- Mini device silhouette -->
+                  <rect x="17" y="34" width="10" height="32" fill="#1A1D21"/>
+                  <rect x="19.5" y="37" width="5" height="9" fill="#F2F4F0"/>
+                  <!-- Datum Arrow: Rear (y=66->16) or Front (y=34->16) -->
+                  <line id="datum-arrow-line" x1="34" y1="66" x2="34" y2="20" stroke="#1A1D21" stroke-width="2.2"/>
+                  <polygon points="34,15 30,23 38,23" fill="#1A1D21"/>
+                  <line id="datum-base-tick" x1="15" y1="66" x2="37" y2="66" stroke="#1A1D21" stroke-width="2"/>
+                </g>
+
+                <!-- Speaker Icon (Beep ON/OFF) -->
+                <g id="ico-speaker" transform="translate(56,15)">
+                  <polygon points="0,5 5,5 10,1 10,13 5,9 0,9" fill="#1A1D21"/>
+                  <path d="M13,4 Q16,7 13,10" fill="none" stroke="#1A1D21" stroke-width="1.7"/>
+                  <path d="M16,1.5 Q20.5,7 16,12.5" fill="none" stroke="#1A1D21" stroke-width="1.7"/>
+                </g>
+
+                <!-- 3-Bar Battery Icon -->
+                <g transform="translate(84,15)">
+                  <rect x="0" y="1" width="26" height="12" fill="none" stroke="#1A1D21" stroke-width="1.6"/>
+                  <rect x="26" y="4" width="3" height="6" fill="#1A1D21"/>
+                  <rect x="3" y="3.5" width="5.5" height="7" fill="#1A1D21"/>
+                  <rect x="10.2" y="3.5" width="5.5" height="7" fill="#1A1D21"/>
+                  <rect x="17.5" y="3.5" width="5.5" height="7" fill="#1A1D21"/>
+                </g>
+
+                <!-- Live Tilt Angle Readout (Top Right) -->
+                <text id="lcd-tilt-txt" x="174" y="27" text-anchor="end" font-family="IBM Plex Mono,monospace" font-size="14" font-weight="700" fill="#1A1D21">0.0°</text>
+
+                <!-- Wi-Fi Signal Icon (KT-J14) -->
+                <g id="ico-wifi" transform="translate(184,14)" opacity="0.14">
+                  <path d="M2,6 Q11,-1 20,6" fill="none" stroke="#1A1D21" stroke-width="2"/>
+                  <path d="M5,10 Q11,5 17,10" fill="none" stroke="#1A1D21" stroke-width="2"/>
+                  <circle cx="11" cy="14" r="2" fill="#1A1D21"/>
+                </g>
+              </g>
+
+              <!-- LEFT MODE GEOMETRY ICON WITH BLINKING ACTIVE LEG (y=86..170) -->
+              <g id="lcd-mode-icon" transform="translate(12,92)"></g>
+
+              <!-- 7-SEGMENT LCD ROWS (Rendered dynamically by crisp polygon 7-seg engine) -->
+              <g id="seg-row-1"></g>
+              <g id="seg-row-2"></g>
+              <g id="seg-row-3"></g>
+              <g id="seg-row-main"></g>
+
+              <!-- Unit labels for each row -->
+              <text id="u-r1" x="208" y="88" text-anchor="end" font-family="IBM Plex Mono,monospace" font-size="12" font-weight="700" fill="#1A1D21">m</text>
+              <text id="u-r2" x="208" y="134" text-anchor="end" font-family="IBM Plex Mono,monospace" font-size="12" font-weight="700" fill="#1A1D21">m</text>
+              <text id="u-r3" x="208" y="180" text-anchor="end" font-family="IBM Plex Mono,monospace" font-size="12" font-weight="700" fill="#1A1D21">m</text>
+              <text id="u-main" x="210" y="252" text-anchor="end" font-family="IBM Plex Mono,monospace" font-size="16" font-weight="700" fill="#1A1D21">m</text>
+            </svg>
+
+            <!-- 4 PIXEL-EXACT PHYSICAL KEY HITBOXES -->
+            <button type="button" class="phys-key k-dist guide-pulse" id="key-dist" aria-label="Press orange DIST button to fire laser"></button>
+            <button type="button" class="phys-key k-clr" id="key-clr" aria-label="Press CLR/OFF button to clear last shot"></button>
+            <button type="button" class="phys-key k-mode" id="key-mode" aria-label="Press Mode button to switch measurement mode"></button>
+            <button type="button" class="phys-key k-unit" id="key-unit" aria-label="Press +/- UNIT button to toggle unit"></button>
+          </div>
+        </div>
+
+        <div>
+          <div class="key-hint-bar">
+            <strong id="a-fb-title">Ready · Tap orange DIST key to shoot!</strong>
+            <span id="a-fb-desc">Exact 1:1 key map: orange DIST shoots next leg · CLR clears · Mode cycles 6 realistic AR modes · +/- UNIT switches m/ft/in.</span>
+          </div>
+          <div class="quick-combos" style="margin-top:8px">
+            <button type="button" class="q-btn" id="q-datum" data-en="Hold Mode: Rear↔Front" data-zh="长按 Mode：前↔后基准">Hold Mode: Rear↔Front</button>
+            <button type="button" class="q-btn" id="q-wifi" data-en="CLR+Mode: Wi&#8209;Fi" data-zh="CLR+Mode：Wi&#8209;Fi">CLR+Mode: Wi&#8209;Fi</button>
+            <button type="button" class="q-btn" id="q-bl" data-en="Backlight: ON/OFF" data-zh="液晶背光：开/关">Backlight: ON/OFF</button>
+            <button type="button" class="q-btn" id="q-reset" data-en="Clear All Shots" data-zh="清零重测">Clear All Shots</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- RIGHT: REAL ROOM PHOTO + GLOWING AR LASER BEAM & PERSPECTIVE PLANE SWEEP -->
+      <div class="ar-panel">
+        <div class="mode-strip">
+          <div class="mode-btns" role="tablist">
+            <button type="button" class="m-btn active" data-amode="single" data-en="1. Single" data-zh="1. 单次测距">1. Single</button>
+            <button type="button" class="m-btn" data-amode="area" data-en="2. Area (L×W)" data-zh="2. 地面面积">2. Area (L×W)</button>
+            <button type="button" class="m-btn" data-amode="volume" data-en="3. Volume (L×W×H)" data-zh="3. 房间体积">3. Volume (L×W×H)</button>
+            <button type="button" class="m-btn" data-amode="pyth" data-en="4. Pythagorean" data-zh="4. 墙角勾股">4. Pythagorean</button>
+            <button type="button" class="m-btn" data-amode="horiz" data-en="5. Auto-Horizontal" data-zh="5. 越障自动水平">5. Auto-Horizontal</button>
+            <button type="button" class="m-btn" data-amode="perim" data-en="6. Continuous MIN" data-zh="6. 连续扫墙 MIN">6. Continuous MIN</button>
+          </div>
+          <button type="button" class="demo-play-btn" id="btn-autodemo" data-en="▶ Auto Play Sequence" data-zh="▶ 自动演示全流程">▶ Auto Play Sequence</button>
+        </div>
+
+        <div class="ar-viewport">
+          <img src="./j14-interior-scene-interactive.webp" width="1280" height="720" alt="Real sunlit architectural room canvas for glowing AR laser measurement visualization">
+          <svg class="ar-svg" id="ar-svg" viewBox="0 0 1000 562" role="img" aria-label="Animated glowing laser beams and area/volume perspective overlay">
+            <defs>
+              <!-- Real 635nm Red Laser Bloom Filter (userSpaceOnUse so pure H/V lines never collapse bbox!) -->
+              <filter id="laserGlow" filterUnits="userSpaceOnUse" x="0" y="0" width="1000" height="562">
+                <feGaussianBlur stdDeviation="4.5" result="blur"/>
+                <feMerge>
+                  <feMergeNode in="blur"/>
+                  <feMergeNode in="blur"/>
+                  <feMergeNode in="SourceGraphic"/>
+                </feMerge>
+              </filter>
+              <!-- Architectural Brand Blue Projection Glow -->
+              <filter id="blueGlow" filterUnits="userSpaceOnUse" x="0" y="0" width="1000" height="562">
+                <feGaussianBlur stdDeviation="3.5" result="b"/>
+                <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+              </filter>
+              <!-- Translucent Architectural Area Grid Pattern -->
+              <pattern id="blueGrid" width="28" height="28" patternUnits="userSpaceOnUse">
+                <path d="M 28 0 L 0 0 0 28" fill="none" stroke="rgba(120,168,216,0.48)" stroke-width="1"/>
+              </pattern>
+              <linearGradient id="areaFill" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#2260AB" stop-opacity="0.42"/>
+                <stop offset="100%" stop-color="#78A8D8" stop-opacity="0.18"/>
+              </linearGradient>
+              <linearGradient id="volWall" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#78A8D8" stop-opacity="0.30"/>
+                <stop offset="100%" stop-color="#2260AB" stop-opacity="0.12"/>
+              </linearGradient>
+            </defs>
+            <g id="ar-layer"></g>
+          </svg>
+        </div>
+
+        <div class="step-progress">
+          <div id="ar-step-msg"><strong>Click the orange DIST button on the J14</strong> (or press Auto Play) to shoot the 635&nbsp;nm beam across the room.</div>
+          <div class="step-pills" id="ar-pills">
+            <span class="s-pill next">SHOT 1 · D</span>
+          </div>
+        </div>
+
+        <div class="ar-hud">
+          <div class="hud-cell"><div class="hud-k" data-en="Active Mode" data-zh="当前模式">Active Mode</div><div class="hud-v blue" id="hud-mode">SINGLE</div></div>
+          <div class="hud-cell"><div class="hud-k" data-en="Captured Legs" data-zh="已测边数">Captured Legs</div><div class="hud-v" id="hud-legs">0 / 1</div></div>
+          <div class="hud-cell"><div class="hud-k" data-en="Live Result" data-zh="实时结果">Live Result</div><div class="hud-v laser" id="hud-res">0.000 m</div></div>
+          <div class="hud-cell"><div class="hud-k" data-en="Datum / Tilt" data-zh="基准 / 倾角">Datum / Tilt</div><div class="hud-v" id="hud-meta">REAR · 0.0°</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =================================================================
+     STYLE B: TRUE 3D ORBITABLE ROOM (ZERO THREE.JS BLOAT, ~6 KB MATH)
+     ================================================================= -->
+<section class="lab-section deep" id="style-b">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <div class="orange-dash"></div>
+        <h2 data-en="Style B · True 3D Interactive Room (Drag to Orbit · Zero Three.js Bloat)" data-zh="方案 B · 真 3D 可拖拽旋转建筑房间（零重型库、60 fps 体积与光路挤出）">Style B · True 3D Interactive Room (Drag to Orbit · Zero Three.js Bloat)</h2>
+        <p class="sec-desc" data-en="You asked if 3D can stay ultra-lightweight for web pages: YES. This real 3D perspective engine uses ~6 KB of pure math—zero external frameworks, instant mobile load. Drag anywhere on the canvas to rotate the room and watch Area, 3D Volume extrusion, and Pythagorean rays in true 3D space." data-zh="担心 3D 渲染太重影响网页加载？这套纯数学 3D 透视引擎仅 ~6 KB、零外部依赖，手机秒开 60 帧！直接单指拖拽画面旋转整个 3D 房间，实时观察面积铺展、立体体积挤出与越障三角光路。">You asked if 3D can stay ultra-lightweight for web pages: <strong>YES</strong>. This real 3D perspective engine uses ~6&nbsp;KB of pure math—zero external frameworks, instant mobile load. Drag anywhere to orbit the room and watch Area, 3D Volume extrusion, and Pythagorean rays in real 3D space.</p>
+      </div>
+      <span class="weight-badge">Pure-Math 3D Canvas · ~6 KB · 60 fps</span>
+    </div>
+
+    <div class="three-layout">
+      <div class="canvas-stage" id="c3d-stage">
+        <canvas id="c3d" width="900" height="460"></canvas>
+        <div class="canvas-overlay-hint" data-en="Drag / Touch to Orbit 3D Room" data-zh="单指/鼠标拖拽旋转 3D 房间">Drag / Touch to Orbit 3D Room</div>
+        <div class="canvas-angle-readout" id="c3d-cam">YAW -34° · PITCH 22°</div>
+      </div>
+
+      <div class="three-sidebar">
+        <div>
+          <h3 data-en="3D Spatial Laser Modes" data-zh="切换 3D 空间激光模式">3D Spatial Laser Modes</h3>
+          <p data-en="Switch modes below to watch the 635 nm laser scan live inside the 3D wireframe room with animated floor area and translucent 3D volume extrusion." data-zh="切换模式，观察 635 nm 红光在 3D 空间中实时扫描，自动铺开地面网格并向上挤出立体空间体积。">Switch modes below to watch the 635&nbsp;nm laser scan live inside the 3D wireframe room with animated floor area and translucent 3D volume extrusion.</p>
+
+          <div class="dark-mode-grid">
+            <button type="button" class="dm-btn active" data-3d="volume" data-en="3D Volume (L×W×H)" data-zh="立体体积 (L×W×H)">3D Volume (L×W×H)</button>
+            <button type="button" class="dm-btn" data-3d="area" data-en="Floor Area (L×W)" data-zh="地面面积 (L×W)">Floor Area (L×W)</button>
+            <button type="button" class="dm-btn" data-3d="pyth" data-en="3D Pythagorean" data-zh="空间勾股测高">3D Pythagorean</button>
+            <button type="button" class="dm-btn" data-3d="horiz" data-en="Auto-Horizontal" data-zh="越障自动水平">Auto-Horizontal</button>
+          </div>
+
+          <button type="button" class="dm-btn" id="btn-3d-replay" style="width:100%;text-align:center;border-color:var(--orange);color:#FFFFFF" data-en="↻ Replay 3D Laser Scan Animation" data-zh="↻ 重播 3D 激光扫描挤出动效">↻ Replay 3D Laser Scan Animation</button>
+        </div>
+
+        <div class="dark-kpi-box">
+          <div><div class="dk-k" data-en="Room Span" data-zh="空间尺寸">Room Span</div><div class="dk-v" id="k3d-dim">5.2 × 4.0 × 2.8 m</div></div>
+          <div><div class="dk-k" data-en="Computed Output" data-zh="3D 测算结果">Computed Output</div><div class="dk-v" id="k3d-res" style="color:var(--orange)">58.24 m³</div></div>
+          <div><div class="dk-k" data-en="Bundle Weight" data-zh="代码体积">Bundle Weight</div><div class="dk-v">~6 KB</div></div>
+          <div><div class="dk-k" data-en="SEO / CWV Impact" data-zh="对加载速度影响">SEO / CWV Impact</div><div class="dk-v">0 ms</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =================================================================
+     STYLE C: DIRECT-DRAG ARCHITECTURAL CROSS-SECTION SVG
+     ================================================================= -->
+<section class="lab-section paper" id="style-c">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <div class="orange-dash"></div>
+        <h2 data-en="Style C · Direct-Drag Laser Sightline Blueprint (Touch-Responsive SVG)" data-zh="方案 C · 手指直拖红点工程蓝图（零滑块、实时追踪倾角与余弦误差）">Style C · Direct-Drag Laser Sightline Blueprint (Touch-Responsive SVG)</h2>
+        <p class="sec-desc" data-en="Instead of boring form sliders, grab the glowing red laser dot on the right wall and drag it up or down with your finger! Watch the J14 tilt live, the laser beam stretch, and the exact ±(2 mm + 5×10⁻⁵D) vs Cosine Error update in real time." data-zh="抛弃枯燥的表单滑块！直接用手指按住右侧墙面的发光红点上下拖动，观察左侧 J14 随动倾斜、连续扫描 MIN 锁定，并实时计算余弦误差与标称精度差值。">Instead of boring form sliders, grab the glowing red laser dot on the right wall and <strong>drag it up or down with your finger</strong>! Watch the J14 tilt live, the beam stretch, and the exact cosine error update at 60&nbsp;fps.</p>
+      </div>
+      <span class="weight-badge">Interactive Vector SVG · ~5 KB · Touch Drag</span>
+    </div>
+
+    <div class="drag-lab-card">
+      <div class="drag-svg-box">
+        <svg id="drag-svg" viewBox="0 0 960 360" role="img" aria-label="Direct-drag architectural laser cross-section">
+          <defs>
+            <filter id="dotBloom" filterUnits="userSpaceOnUse" x="0" y="0" width="960" height="360">
+              <feGaussianBlur stdDeviation="4" result="g"/>
+              <feMerge><feMergeNode in="g"/><feMergeNode in="SourceGraphic"/></feMerge>
+            </filter>
+            <pattern id="bpGrid" width="32" height="32" patternUnits="userSpaceOnUse">
+              <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#E5E5E1" stroke-width="1"/>
+            </pattern>
+          </defs>
+          <!-- Blueprint background grid -->
+          <rect x="0" y="0" width="960" height="360" fill="url(#bpGrid)"/>
+          <!-- Architectural Room Section: Floor, Ceiling, Left Wall, Right Target Wall -->
+          <rect x="64" y="42" width="14" height="270" fill="#D4D4CE" stroke="#1E1E1E" stroke-width="1.5"/>
+          <rect x="854" y="42" width="22" height="270" fill="#D4D4CE" stroke="#1E1E1E" stroke-width="1.5"/>
+          <line x1="64" y1="42" x2="876" y2="42" stroke="#1E1E1E" stroke-width="2.5"/>
+          <line x1="64" y1="312" x2="876" y2="312" stroke="#1E1E1E" stroke-width="2.5"/>
+          <!-- Architectural Furniture Silhouette in middle -->
+          <rect x="380" y="246" width="160" height="66" fill="#E6E5E0" stroke="#8C9098" stroke-width="1.2"/>
+          <text x="460" y="284" text-anchor="middle" font-size="11.5" fill="#555A62" font-family="Inter,sans-serif">Sofa / Island Obstacle</text>
+
+          <!-- True Perpendicular Reference Line (10.000 m) -->
+          <line x1="128" y1="220" x2="854" y2="220" stroke="#2260AB" stroke-width="2" stroke-dasharray="7 5"/>
+          <text x="460" y="238" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="12" font-weight="700" fill="#2260AB">True Perpendicular Horizontal = 10.000 m (0.0°)</text>
+
+          <!-- Dynamic Angle Sector & Vertical Height Projection -->
+          <path id="bp-arc" d="M 210 220 A 82 82 0 0 0 207 198" fill="none" stroke="#FF840C" stroke-width="2"/>
+          <line id="bp-vert" x1="854" y1="220" x2="854" y2="120" stroke="#2260AB" stroke-width="3" opacity="0.7"/>
+          <text id="bp-ang-txt" x="232" y="212" font-family="IBM Plex Mono,monospace" font-size="12.5" font-weight="700" fill="#B85500" style="paint-order:stroke;stroke:#F7F7F5;stroke-width:5px;stroke-linejoin:round">θ = 7.8°</text>
+
+          <!-- Dynamic Glowing 635nm Red Laser Beam -->
+          <line id="bp-beam" x1="128" y1="220" x2="854" y2="120" stroke="#FF2A2A" stroke-width="3.2" filter="url(#dotBloom)"/>
+
+          <!-- Pivoting Stylized J14 Body at Rear Wall -->
+          <g id="bp-j14" transform="translate(78,220) rotate(-7.8)">
+            <rect x="0" y="-12" width="52" height="24" fill="#A9ACB2" stroke="#1E1E1E" stroke-width="1.8"/>
+            <rect x="6" y="-8" width="24" height="16" fill="#F7F7F5" stroke="#1E1E1E" stroke-width="1"/>
+            <circle cx="39" cy="0" r="5" fill="#FF840C" stroke="#1E1E1E" stroke-width="1"/>
+            <rect x="50" y="-3" width="3" height="6" fill="#FF2A2A"/>
+          </g>
+
+          <!-- Live Floating Readout Tag on Beam -->
+          <g id="bp-tag" transform="translate(490,152)">
+            <rect x="-112" y="-16" width="224" height="28" fill="#14181D" stroke="#78A8D8" stroke-width="1"/>
+            <text id="bp-tag-txt" x="0" y="3" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="12.5" font-weight="700" fill="#FFFFFF">Slant: 10.094 m (+94.0 mm)</text>
+          </g>
+
+          <!-- Draggable Target Handle on Right Wall -->
+          <g id="bp-handle" transform="translate(854,120)" style="cursor:ns-resize">
+            <circle cx="0" cy="0" r="22" fill="rgba(255,42,42,0.14)"/>
+            <circle cx="0" cy="0" r="10" fill="#FF2A2A" stroke="#FFFFFF" stroke-width="2.5" filter="url(#dotBloom)"/>
+            <text x="-28" y="4" text-anchor="end" font-family="Inter,sans-serif" font-size="12" font-weight="700" fill="#1E1E1E" style="paint-order:stroke;stroke:#F7F7F5;stroke-width:5px;stroke-linejoin:round">↕ Drag Laser Dot</text>
+          </g>
+        </svg>
+      </div>
+
+      <div class="drag-metrics">
+        <div class="dm-tile"><div class="k" data-en="Aiming Angle θ" data-zh="实时机身倾角 θ">Aiming Angle θ</div><div class="v orange" id="bp-k-ang">7.8°</div></div>
+        <div class="dm-tile"><div class="k" data-en="Raw Slant Reading" data-zh="未纠偏斜距读数">Raw Slant Reading</div><div class="v" id="bp-k-slant">10.094 m</div></div>
+        <div class="dm-tile"><div class="k" data-en="Cosine Over-Read" data-zh="余弦多读误差">Cosine Over-Read</div><div class="v orange" id="bp-k-err">+94.0 mm</div></div>
+        <div class="dm-tile"><div class="k" data-en="J14 Auto-Horizontal" data-zh="J14 自动水平解算">J14 Auto-Horizontal</div><div class="v blue" id="bp-k-horiz">10.000 m ✓</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<script>
+(function(){
+  /* =========================================================
+     SHARED: LANG + SUBTLE WEB AUDIO PIEZO BEEP (bP.oN / oFF)
+     ========================================================= */
+  let lang = 'en';
+  let soundOn = true;
+  let audioCtx = null;
+  function beep(freq = 2400, dur = 0.045){
+    if (!soundOn) return;
+    try {
+      if (!audioCtx) audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+      const o = audioCtx.createOscillator();
+      const g = audioCtx.createGain();
+      o.type = 'square';
+      o.frequency.setValueAtTime(freq, audioCtx.currentTime);
+      g.gain.setValueAtTime(0.035, audioCtx.currentTime);
+      g.gain.exponentialRampToValueAtTime(0.0008, audioCtx.currentTime + dur);
+      o.connect(g); g.connect(audioCtx.destination);
+      o.start(); o.stop(audioCtx.currentTime + dur);
+    } catch(e){}
+  }
+
+  const btnSound = document.getElementById('btn-sound');
+  btnSound.addEventListener('click', () => {
+    soundOn = !soundOn;
+    btnSound.classList.toggle('on', soundOn);
+    btnSound.setAttribute('aria-pressed', soundOn ? 'true' : 'false');
+    document.getElementById('ico-speaker').setAttribute('opacity', soundOn ? '1' : '0.14');
+    btnSound.textContent = lang === 'en' ? (soundOn ? 'Beep: ON' : 'Beep: OFF') : (soundOn ? '按键音：开' : '按键音：关');
+    if (soundOn) beep(2600, 0.05);
+  });
+
+  const btnLang = document.getElementById('btn-lang');
+  function applyLang(){
+    document.documentElement.lang = lang === 'en' ? 'en' : 'zh-CN';
+    document.querySelectorAll('[data-en]').forEach(el => {
+      el.textContent = el.getAttribute(lang === 'en' ? 'data-en' : 'data-zh');
+    });
+    btnLang.textContent = lang === 'en' ? '中文' : 'EN';
+    btnSound.textContent = lang === 'en' ? (soundOn ? 'Beep: ON' : 'Beep: OFF') : (soundOn ? '按键音：开' : '按键音：关');
+    renderStyleA();
+  }
+  btnLang.addEventListener('click', () => { lang = lang === 'en' ? 'zh' : 'en'; applyLang(); });
+
+  /* =========================================================
+     AUTHENTIC 7-SEGMENT LCD ENGINE (CRISP POLYGONS + GHOSTING)
+     ========================================================= */
+  const SEG_MAP = {
+    '0':'abcdef', '1':'bc', '2':'abged', '3':'abgcd', '4':'fgbc',
+    '5':'afgcd', '6':'afedcg', '7':'abc', '8':'abcdefg', '9':'abfgcd',
+    '-':'g', ' ':'', 'E':'afged', 'r':'eg'
+  };
+  // Relative polygons inside a 22x40 digit cell
+  const SEG_POLY = {
+    a:'3,1 19,1 16,4.5 6,4.5',
+    b:'20,2.5 20,18.5 16.5,16 16.5,5.5',
+    c:'20,21.5 20,37.5 16.5,34.5 16.5,24',
+    d:'3,39 19,39 16,35.5 6,35.5',
+    e:'2,21.5 5.5,24 5.5,34.5 2,37.5',
+    f:'2,2.5 5.5,5.5 5.5,16 2,18.5',
+    g:'3.5,20 6,17.8 16,17.8 18.5,20 16,22.2 6,22.2'
+  };
+
+  function render7SegRow(groupId, str, xRight, yTop, scale){
+    const g = document.getElementById(groupId);
+    let html = '';
+    // Normalize into tokens: digits and decimal dots
+    const tokens = [];
+    for (let i = 0; i < str.length; i++) {
+      const ch = str[i];
+      if (ch === '.' && tokens.length) {
+        tokens[tokens.length - 1].dot = true;
+      } else {
+        tokens.push({ ch, dot: false });
+      }
+    }
+    const step = 26 * scale;
+    const totalW = tokens.length * step;
+    const startX = xRight - totalW;
+    tokens.forEach((tk, idx) => {
+      const ox = startX + idx * step;
+      const lit = SEG_MAP[tk.ch] || '';
+      html += `<g transform="translate(${ox.toFixed(1)},${yTop}) scale(${scale})">`;
+      for (const k of ['a','b','c','d','e','f','g']) {
+        const on = lit.includes(k);
+        html += `<polygon points="${SEG_POLY[k]}" fill="#171A1E" opacity="${on ? 0.94 : 0.065}"/>`;
+      }
+      if (tk.dot) {
+        html += `<rect x="21.5" y="34.5" width="3.8" height="4.2" fill="#171A1E" opacity="0.95"/>`;
+      }
+      html += `</g>`;
+    });
+    g.innerHTML = html;
+  }
+
+  /* =========================================================
+     STYLE A: PHOTOREAL J14 + AR GLOWING ROOM ENGINE
+     ========================================================= */
+  let unit = 'm';
+  let datum = 'REAR';
+  let wifiOn = false;
+  let backlightOn = true;
+  let aMode = 'single';
+  let stepIdx = 0; // how many legs captured in current mode
+  let demoTimer = null;
+
+  const A_MODES = {
+    single: {
+      nameEn:'SINGLE', nameZh:'单次测距', legs:1, tilt:'0.0°',
+      shots:[{v:6.000, lbl:'D = 6.000 m'}],
+      result:()=>({val:6.000, pow:1}),
+      pills:['SHOT 1 · D'],
+      lcdIcon:(s)=>`<line x1="4" y1="36" x2="36" y2="36" stroke="#1A1D21" stroke-width="2.5" ${s===0?'stroke-dasharray="4 3"':''}/><polygon points="38,36 31,32 31,40" fill="#1A1D21"/>`
+    },
+    area: {
+      nameEn:'AREA (L×W)', nameZh:'面积 (L×W)', legs:2, tilt:'0.0°',
+      shots:[{v:5.200, lbl:'L = 5.200 m'},{v:4.000, lbl:'W = 4.000 m'}],
+      result:()=>({val:20.80, pow:2}),
+      pills:['SHOT 1 · L','SHOT 2 · W'],
+      lcdIcon:(s)=>`<polygon points="8,46 36,46 44,24 16,24" fill="none" stroke="#1A1D21" stroke-width="1.8" opacity=".45"/>`+
+        (s===0?`<line x1="8" y1="46" x2="36" y2="46" stroke="#FF840C" stroke-width="3.2"/>`:
+         s===1?`<line x1="36" y1="46" x2="44" y2="24" stroke="#FF840C" stroke-width="3.2"/>`:
+               `<polygon points="8,46 36,46 44,24 16,24" fill="rgba(34,96,171,0.28)" stroke="#1A1D21" stroke-width="2.2"/>`)
+    },
+    volume: {
+      nameEn:'VOLUME (L×W×H)', nameZh:'体积 (L×W×H)', legs:3, tilt:'0.0°',
+      shots:[{v:5.200, lbl:'L = 5.200 m'},{v:4.000, lbl:'W = 4.000 m'},{v:2.800, lbl:'H = 2.800 m'}],
+      result:()=>({val:58.24, pow:3}),
+      pills:['SHOT 1 · L','SHOT 2 · W','SHOT 3 · H'],
+      lcdIcon:(s)=>`<rect x="8" y="24" width="24" height="24" fill="none" stroke="#1A1D21" stroke-width="1.6" opacity=".45"/><polygon points="8,24 18,14 42,14 32,24" fill="none" stroke="#1A1D21" stroke-width="1.4" opacity=".45"/><line x1="42" y1="14" x2="42" y2="38" stroke="#1A1D21" stroke-width="1.4" opacity=".45"/><line x1="32" y1="48" x2="42" y2="38" stroke="#1A1D21" stroke-width="1.4" opacity=".45"/>`+
+        (s===0?`<line x1="8" y1="48" x2="32" y2="48" stroke="#FF840C" stroke-width="3.2"/>`:
+         s===1?`<line x1="32" y1="48" x2="42" y2="38" stroke="#FF840C" stroke-width="3.2"/>`:
+         s===2?`<line x1="8" y1="24" x2="8" y2="48" stroke="#FF840C" stroke-width="3.2"/>`:
+               `<rect x="8" y="24" width="24" height="24" fill="rgba(34,96,171,0.28)" stroke="#1A1D21" stroke-width="2"/>`)
+    },
+    pyth: {
+      nameEn:'PYTHAGOREAN', nameZh:'一次勾股', legs:2, tilt:'36.9°',
+      shots:[{v:5.000, lbl:'c = 5.000 m'},{v:4.000, lbl:'b = 4.000 m'}],
+      result:()=>({val:3.000, pow:1}),
+      pills:['SHOT 1 · Slant c','SHOT 2 · Base b'],
+      lcdIcon:(s)=>`<polygon points="8,48 40,48 40,14" fill="none" stroke="#1A1D21" stroke-width="1.6" opacity=".45"/>`+
+        (s===0?`<line x1="8" y1="48" x2="40" y2="14" stroke="#FF840C" stroke-width="3.2"/>`:
+         s===1?`<line x1="8" y1="48" x2="40" y2="48" stroke="#FF840C" stroke-width="3.2"/>`:
+               `<line x1="40" y1="14" x2="40" y2="48" stroke="#2260AB" stroke-width="3.4"/>`)
+    },
+    horiz: {
+      nameEn:'AUTO-HORIZ', nameZh:'自动水平', legs:1, tilt:'+22.0°',
+      shots:[{v:8.500, lbl:'D = 8.500 m @ 22°'}],
+      result:()=>({val:7.881, pow:1}),
+      pills:['1 SHOT · Over Sofa'],
+      lcdIcon:(s)=>`<line x1="8" y1="46" x2="40" y2="16" stroke="#FF840C" stroke-width="2.6"/><line x1="8" y1="46" x2="40" y2="46" stroke="#2260AB" stroke-width="3" stroke-dasharray="3 2"/>`
+    },
+    perim: {
+      nameEn:'CONT MAX/MIN', nameZh:'连续扫墙 MIN', legs:1, tilt:'0.0°',
+      shots:[{v:4.820, lbl:'MIN = 4.820 m'}],
+      result:()=>({val:4.820, pow:1}),
+      pills:['SWEEP · LOCK MIN'],
+      lcdIcon:()=>`<line x1="6" y1="24" x2="38" y2="24" stroke="#1A1D21" stroke-width="2"/><line x1="6" y1="40" x2="38" y2="40" stroke="#FF840C" stroke-width="2.5"/><polygon points="40,40 33,36 33,44" fill="#FF840C"/>`
+    }
+  };
+
+  function fmtVal(v, pow){
+    if (pow === 2) return unit === 'm' ? {num:v.toFixed(2), u:'m²'} : {num:(v*10.7639).toFixed(1), u:'ft²'};
+    if (pow === 3) return unit === 'm' ? {num:v.toFixed(2), u:'m³'} : {num:(v*35.3147).toFixed(0), u:'ft³'};
+    if (unit === 'm') return {num:v.toFixed(3), u:'m'};
+    if (unit === 'ft') return {num:(v*3.28084).toFixed(2), u:'ft'};
+    return {num:(v*39.3701).toFixed(1), u:'in'};
+  }
+
+  function renderAROverlay(mode, step){
+    const layer = document.getElementById('ar-layer');
+    let svg = '';
+    const dot = (x, y) => `<circle cx="${x}" cy="${y}" r="8" fill="rgba(255,42,42,0.45)" class="laser-dot-halo"/><circle cx="${x}" cy="${y}" r="4.5" fill="#FF2A2A" stroke="#FFFFFF" stroke-width="1.5" filter="url(#laserGlow)"/>`;
+    const tag = (x, y, txt, col='#14181D') => `<g transform="translate(${x},${y})"><rect x="-92" y="-15" width="184" height="28" fill="${col}" stroke="#78A8D8" stroke-width="1"/><text x="0" y="4" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="13" font-weight="700" fill="#FFFFFF">${txt}</text></g>`;
+
+    if (mode === 'single') {
+      if (step === 0) {
+        svg += `<line x1="112" y1="312" x2="872" y2="312" stroke="rgba(255,42,42,0.35)" stroke-width="2" stroke-dasharray="8 6"/>`;
+        svg += dot(872, 312);
+        svg += tag(500, 272, lang==='en' ? 'Aiming 635 nm · Tap DIST' : '红点已瞄准 · 按 DIST 锁定');
+      } else {
+        const f = fmtVal(6.000, 1);
+        svg += `<line x1="112" y1="312" x2="872" y2="312" stroke="#FF2A2A" stroke-width="3.6" filter="url(#laserGlow)" class="anim-beam"/>`;
+        svg += `<circle cx="112" cy="312" r="5" fill="#2260AB" stroke="#FFFFFF" stroke-width="2"/>`;
+        svg += dot(872, 312);
+        svg += tag(500, 268, `D = ${f.num} ${f.u}`, '#2260AB');
+      }
+    } else if (mode === 'area') {
+      // Perspective floor quad inside the real room photo
+      const p1='218,454', p2='782,454', p3='665,372', p4='335,372';
+      if (step >= 2) {
+        svg += `<polygon points="${p1} ${p2} ${p3} ${p4}" fill="url(#areaFill)" class="anim-plane"/>`;
+        svg += `<polygon points="${p1} ${p2} ${p3} ${p4}" fill="url(#blueGrid)" stroke="#78A8D8" stroke-width="2" filter="url(#blueGlow)" class="anim-plane"/>`;
+      }
+      if (step >= 1) {
+        const fl = fmtVal(5.200, 1);
+        svg += `<line x1="218" y1="454" x2="782" y2="454" stroke="#FF2A2A" stroke-width="3.8" filter="url(#laserGlow)" class="anim-beam"/>`;
+        svg += dot(782, 454);
+        svg += tag(500, 492, `1·L = ${fl.num} ${fl.u}`);
+      } else {
+        svg += `<line x1="218" y1="454" x2="782" y2="454" stroke="rgba(255,132,12,0.75)" stroke-width="2.5" stroke-dasharray="9 6"/>`;
+        svg += tag(500, 492, lang==='en' ? 'Tap DIST: Measure Length L' : '按 DIST：测第 1 边长度 L');
+      }
+      if (step >= 2) {
+        const fw = fmtVal(4.000, 1);
+        const fa = fmtVal(20.80, 2);
+        svg += `<line x1="782" y1="454" x2="665" y2="372" stroke="#FF2A2A" stroke-width="3.8" filter="url(#laserGlow)" class="anim-beam"/>`;
+        svg += dot(665, 372);
+        svg += tag(770, 404, `2·W = ${fw.num} ${fw.u}`);
+        svg += tag(500, 412, `AREA = ${fa.num} ${fa.u}`, '#2260AB');
+      }
+    } else if (mode === 'volume') {
+      // 3D perspective prism extruded inside real room photo (planes beneath glowing red beams!)
+      const b1=[218,458], b2=[782,458], b3=[675,382], b4=[325,382];
+      const t1=[218,128], t2=[782,128], t3=[675,182], t4=[325,182];
+      if (step === 0) {
+        svg += `<line x1="218" y1="458" x2="782" y2="458" stroke="rgba(255,132,12,0.8)" stroke-width="2.5" stroke-dasharray="9 6"/>`;
+        svg += tag(500, 494, lang==='en' ? 'Shot 1 of 3 · Measure Length L' : '第 1/3 枪 · 测房间长度 L');
+      }
+      if (step >= 2) {
+        svg += `<polygon points="${b1} ${b2} ${b3} ${b4}" fill="url(#areaFill)" stroke="#78A8D8" stroke-width="1.8" class="anim-plane"/>`;
+      }
+      if (step >= 3) {
+        svg += `<polygon points="${b4} ${b3} ${t3} ${t4}" fill="url(#volWall)" stroke="#78A8D8" stroke-width="1.5" class="anim-plane"/>`;
+        svg += `<polygon points="${t1} ${t2} ${t3} ${t4}" fill="rgba(120,168,216,0.16)" stroke="#78A8D8" stroke-width="1.6" stroke-dasharray="6 4" class="anim-plane"/>`;
+        svg += `<line x1="${b2[0]}" y1="${b2[1]}" x2="${t2[0]}" y2="${t2[1]}" stroke="#78A8D8" stroke-width="1.8"/>`;
+      }
+      if (step >= 1) {
+        svg += `<line x1="${b1[0]}" y1="${b1[1]}" x2="${b2[0]}" y2="${b2[1]}" stroke="#FF2A2A" stroke-width="3.6" filter="url(#laserGlow)"/>`;
+        svg += dot(b2[0], b2[1]);
+      }
+      if (step >= 2) {
+        svg += `<line x1="${b2[0]}" y1="${b2[1]}" x2="${b3[0]}" y2="${b3[1]}" stroke="#FF2A2A" stroke-width="3.6" filter="url(#laserGlow)"/>`;
+        svg += dot(b3[0], b3[1]);
+      }
+      if (step >= 3) {
+        const fv = fmtVal(58.24, 3);
+        svg += `<line x1="${b1[0]}" y1="${b1[1]}" x2="${t1[0]}" y2="${t1[1]}" stroke="#FF2A2A" stroke-width="3.8" filter="url(#laserGlow)" class="anim-beam"/>`;
+        svg += dot(t1[0], t1[1]);
+        svg += tag(218, 290, `3·H = ${fmtVal(2.8,1).num} ${fmtVal(2.8,1).u}`);
+        svg += tag(500, 290, `VOLUME = ${fv.num} ${fv.u}`, '#2260AB');
+      }
+    } else if (mode === 'pyth') {
+      if (step === 0) {
+        svg += `<line x1="150" y1="420" x2="770" y2="112" stroke="rgba(255,132,12,0.8)" stroke-width="2.5" stroke-dasharray="9 6"/>`;
+        svg += tag(460, 232, lang==='en' ? 'Shot 1 · Shoot Slant Hypotenuse c' : '第 1 枪 · 测顶部斜边 c');
+      }
+      if (step >= 1) {
+        svg += `<line x1="150" y1="420" x2="770" y2="112" stroke="#FF2A2A" stroke-width="3.8" filter="url(#laserGlow)" class="anim-beam"/>`;
+        svg += dot(770, 112);
+        svg += tag(420, 224, `1·c = ${fmtVal(5.0,1).num} ${fmtVal(5.0,1).u}`);
+      }
+      if (step >= 2) {
+        const fh = fmtVal(3.000, 1);
+        svg += `<polygon points="150,420 770,420 770,112" fill="rgba(34,96,171,0.24)" class="anim-plane"/>`;
+        svg += `<line x1="150" y1="420" x2="770" y2="420" stroke="#FF2A2A" stroke-width="3.6" filter="url(#laserGlow)" class="anim-beam"/>`;
+        svg += `<line x1="770" y1="112" x2="770" y2="420" stroke="#78A8D8" stroke-width="4" filter="url(#blueGlow)" class="anim-beam"/>`;
+        svg += `<rect x="750" y="400" width="20" height="20" fill="none" stroke="#FFFFFF" stroke-width="2"/>`;
+        svg += dot(770, 420);
+        svg += tag(460, 456, `2·b = ${fmtVal(4.0,1).num} ${fmtVal(4.0,1).u} (90°)`);
+        svg += tag(770, 266, `h = ${fh.num} ${fh.u}`, '#2260AB');
+      }
+    } else if (mode === 'horiz') {
+      if (step === 0) {
+        svg += `<line x1="120" y1="364" x2="862" y2="148" stroke="rgba(255,132,12,0.8)" stroke-width="2.5" stroke-dasharray="9 6"/>`;
+        svg += tag(490, 220, lang==='en' ? 'Shoot Over Sofa · Tilt Reads 22.0°' : '越过沙发直测 · 电子倾角 22.0°');
+      } else {
+        const fh = fmtVal(7.881, 1);
+        svg += `<polygon points="120,364 862,364 862,148" fill="rgba(34,96,171,0.22)" class="anim-plane"/>`;
+        svg += `<line x1="120" y1="364" x2="862" y2="148" stroke="#FF2A2A" stroke-width="3.8" filter="url(#laserGlow)" class="anim-beam"/>`;
+        svg += `<line x1="120" y1="364" x2="862" y2="364" stroke="#78A8D8" stroke-width="4" stroke-dasharray="10 5" filter="url(#blueGlow)"/>`;
+        svg += dot(862, 148);
+        svg += tag(490, 212, `Slant ${fmtVal(8.5,1).num} ${fmtVal(8.5,1).u} @ +22.0°`);
+        svg += tag(490, 404, `Auto-Horiz = ${fh.num} ${fh.u}`, '#2260AB');
+      }
+    } else if (mode === 'perim') {
+      const fm = fmtVal(4.820, 1);
+      svg += `<line x1="120" y1="312" x2="862" y2="210" stroke="rgba(255,42,42,0.32)" stroke-width="2"/>`;
+      svg += `<line x1="120" y1="312" x2="862" y2="414" stroke="rgba(255,42,42,0.32)" stroke-width="2"/>`;
+      svg += `<line x1="120" y1="312" x2="862" y2="312" stroke="#FF2A2A" stroke-width="4" filter="url(#laserGlow)" class="anim-beam"/>`;
+      svg += dot(862, 312);
+      svg += tag(500, 266, step ? `LOCKED MIN = ${fm.num} ${fm.u} (True 90°)` : (lang==='en'?'Sweeping Wall... Tap DIST to Lock MIN':'正在连续扫墙 · 按 DIST 锁定 MIN'), step ? '#2260AB' : '#14181D');
+    }
+    layer.innerHTML = svg;
+  }
+
+  function renderStyleA(){
+    const m = A_MODES[aMode];
+    // Update Datum Arrow on LCD
+    document.getElementById('datum-arrow-line').setAttribute('y1', datum === 'REAR' ? '66' : '34');
+    document.getElementById('datum-base-tick').setAttribute('y1', datum === 'REAR' ? '66' : '34');
+    document.getElementById('datum-base-tick').setAttribute('y2', datum === 'REAR' ? '66' : '34');
+    document.getElementById('lcd-tilt-txt').textContent = m.tilt;
+    document.getElementById('ico-wifi').setAttribute('opacity', wifiOn ? '1' : '0.14');
+    document.getElementById('lcd-svg').classList.toggle('backlight-off', !backlightOn);
+    document.getElementById('lcd-mode-icon').innerHTML = m.lcdIcon(stepIdx);
+
+    // Populate 3 history rows + main 7-seg row
+    const rVals = ['----', '----', '----'];
+    for (let i = 0; i < Math.min(stepIdx, m.shots.length); i++) {
+      rVals[i] = fmtVal(m.shots[i].v, 1).num;
+    }
+    const u1 = fmtVal(1, 1).u;
+    document.getElementById('u-r1').textContent = rVals[0] === '----' ? '' : u1;
+    document.getElementById('u-r2').textContent = rVals[1] === '----' ? '' : u1;
+    document.getElementById('u-r3').textContent = rVals[2] === '----' ? '' : u1;
+
+    render7SegRow('seg-row-1', rVals[0], 192, 56, 0.78);
+    render7SegRow('seg-row-2', rVals[1], 192, 102, 0.78);
+    render7SegRow('seg-row-3', rVals[2], 192, 148, 0.78);
+
+    const done = stepIdx >= m.legs;
+    let mainStr = '0.000';
+    let mainU = u1;
+    if (done) {
+      const res = m.result();
+      const f = fmtVal(res.val, res.pow);
+      mainStr = f.num; mainU = f.u;
+    } else if (stepIdx > 0) {
+      const f = fmtVal(m.shots[stepIdx - 1].v, 1);
+      mainStr = f.num; mainU = f.u;
+    }
+    render7SegRow('seg-row-main', mainStr, 190, 200, 1.32);
+    document.getElementById('u-main').textContent = mainU;
+
+    // Update AR overlay & HUD
+    renderAROverlay(aMode, stepIdx);
+    document.getElementById('hud-mode').textContent = lang === 'en' ? m.nameEn : m.nameZh;
+    document.getElementById('hud-legs').textContent = `${Math.min(stepIdx, m.legs)} / ${m.legs}`;
+    document.getElementById('hud-res').textContent = `${mainStr} ${mainU}`;
+    document.getElementById('hud-meta').textContent = `${datum} · ${m.tilt}`;
+
+    // Step pills
+    const pillsEl = document.getElementById('ar-pills');
+    pillsEl.innerHTML = m.pills.map((p, i) => {
+      const cls = i < stepIdx ? 'done' : (i === stepIdx ? 'next' : '');
+      return `<span class="s-pill ${cls}">${p}</span>`;
+    }).join('');
+
+    const msgEl = document.getElementById('ar-step-msg');
+    if (done) {
+      msgEl.innerHTML = lang === 'en'
+        ? `<strong>Measurement Locked (${mainStr} ${mainU})!</strong> Tap orange DIST to restart, or switch mode.`
+        : `<strong>已锁定测算结果（${mainStr} ${mainU}）！</strong> 再按橙色 DIST 重新测，或切换其他模式。`;
+      document.getElementById('key-dist').classList.remove('guide-pulse');
+    } else {
+      msgEl.innerHTML = lang === 'en'
+        ? `<strong>Step ${stepIdx + 1} of ${m.legs}:</strong> Press the pulsing orange <strong>DIST</strong> key on the J14 photo to fire the 635&nbsp;nm beam.`
+        : `<strong>第 ${stepIdx + 1} / ${m.legs} 步：</strong> 点击左侧 J14 真机上闪烁的橙色 <strong>DIST</strong> 键发射红光！`;
+      document.getElementById('key-dist').classList.add('guide-pulse');
+    }
+  }
+
+  function flashKey(el){
+    el.classList.add('pressed');
+    setTimeout(() => el.classList.remove('pressed'), 130);
+  }
+  function triggerLaserFlash(){
+    const rig = document.getElementById('j14-rig');
+    rig.classList.add('firing');
+    document.getElementById('ico-laser-star').setAttribute('opacity', '1');
+    setTimeout(() => {
+      rig.classList.remove('firing');
+      document.getElementById('ico-laser-star').setAttribute('opacity', '0.35');
+    }, 320);
+  }
+
+  // Physical key handlers
+  document.getElementById('key-dist').addEventListener('click', function(){
+    flashKey(this); triggerLaserFlash();
+    const m = A_MODES[aMode];
+    if (stepIdx >= m.legs) {
+      stepIdx = 1;
+      beep(2400, 0.045);
+    } else {
+      stepIdx++;
+      beep(stepIdx >= m.legs ? 3100 : 2400, stepIdx >= m.legs ? 0.08 : 0.045);
+    }
+    document.getElementById('a-fb-title').textContent = lang==='en' ? `DIST Fired · Shot ${stepIdx}/${m.legs}` : `按下 DIST · 已完成第 ${stepIdx}/${m.legs} 枪`;
+    document.getElementById('a-fb-desc').textContent = m.shots[Math.min(stepIdx-1, m.shots.length-1)].lbl;
+    renderStyleA();
+  });
+
+  document.getElementById('key-clr').addEventListener('click', function(){
+    flashKey(this); beep(1600, 0.05);
+    stepIdx = Math.max(0, stepIdx - 1);
+    document.getElementById('a-fb-title').textContent = lang==='en' ? 'CLR/OFF · Undid Last Leg' : '按下 CLR/OFF · 已撤回上一枪';
+    renderStyleA();
+  });
+
+  const modeOrder = ['single','area','volume','pyth','horiz','perim'];
+  function setAMode(k){
+    clearInterval(demoTimer);
+    aMode = k; stepIdx = 0;
+    document.querySelectorAll('[data-amode]').forEach(b => b.classList.toggle('active', b.getAttribute('data-amode') === k));
+    renderStyleA();
+  }
+  document.getElementById('key-mode').addEventListener('click', function(){
+    flashKey(this); beep(2100, 0.04);
+    const nxt = modeOrder[(modeOrder.indexOf(aMode) + 1) % modeOrder.length];
+    document.getElementById('a-fb-title').textContent = lang==='en' ? `Mode → ${A_MODES[nxt].nameEn}` : `切换模式 → ${A_MODES[nxt].nameZh}`;
+    setAMode(nxt);
+  });
+
+  const unitOrder = ['m','ft','in'];
+  function setUnit(u){
+    unit = u;
+    document.querySelectorAll('[data-u]').forEach(b => b.classList.toggle('active', b.getAttribute('data-u') === u));
+    renderStyleA();
+  }
+  document.getElementById('key-unit').addEventListener('click', function(){
+    flashKey(this); beep(2100, 0.04);
+    setUnit(unitOrder[(unitOrder.indexOf(unit) + 1) % 3]);
+    document.getElementById('a-fb-title').textContent = lang==='en' ? `Unit → ${unit.toUpperCase()}` : `单位已切换 → ${unit.toUpperCase()}`;
+  });
+
+  document.querySelectorAll('[data-amode]').forEach(b => b.addEventListener('click', () => { beep(2100,0.03); setAMode(b.getAttribute('data-amode')); }));
+  document.querySelectorAll('[data-u]').forEach(b => b.addEventListener('click', () => { beep(2100,0.03); setUnit(b.getAttribute('data-u')); }));
+
+  document.getElementById('q-datum').addEventListener('click', function(){
+    beep(1900, 0.05); datum = datum === 'REAR' ? 'FRONT' : 'REAR';
+    this.classList.toggle('active', datum === 'FRONT');
+    document.getElementById('a-fb-title').textContent = lang==='en' ? `Datum Flipped: ${datum} (${datum==='REAR'?'+115 mm':'0 mm'})` : `基准切换：${datum==='REAR'?'后基准 (+115 mm)':'前基准 (0 mm)'}`;
+    renderStyleA();
+  });
+  document.getElementById('q-wifi').addEventListener('click', function(){
+    beep(2800, 0.06); wifiOn = !wifiOn; this.classList.toggle('active', wifiOn);
+    document.getElementById('a-fb-title').textContent = wifiOn ? 'KT-J14 Wi-Fi Hotspot ON' : 'KT-J14 Wi-Fi Hotspot OFF';
+    renderStyleA();
+  });
+  document.getElementById('q-bl').addEventListener('click', function(){
+    beep(2000, 0.03); backlightOn = !backlightOn; this.classList.toggle('active', !backlightOn);
+    renderStyleA();
+  });
+  document.getElementById('q-reset').addEventListener('click', () => { beep(1500, 0.04); stepIdx = 0; renderStyleA(); });
+
+  document.getElementById('btn-autodemo').addEventListener('click', () => {
+    clearInterval(demoTimer);
+    stepIdx = 0; renderStyleA();
+    const m = A_MODES[aMode];
+    demoTimer = setInterval(() => {
+      if (stepIdx < m.legs) {
+        triggerLaserFlash();
+        stepIdx++;
+        beep(stepIdx >= m.legs ? 3100 : 2400, 0.05);
+        renderStyleA();
+      } else {
+        clearInterval(demoTimer);
+      }
+    }, 680);
+  });
+
+  /* =========================================================
+     STYLE B: ZERO-BLOAT PURE-MATH 3D ORBITING ROOM CANVAS
+     ========================================================= */
+  const canvas = document.getElementById('c3d');
+  const ctx = canvas.getContext('2d');
+  let yaw = -0.58, pitch = 0.36;
+  let dragging3d = false, lx = 0, ly = 0;
+  let mode3d = 'volume';
+  let animT = 0; // 0 -> 1 scan animation
+
+  function proj(x, y, z){
+    // Center room around (0,0,0): L=5.2 (x), W=4.0 (z), H=2.8 (y)
+    const cy = Math.cos(yaw), sy = Math.sin(yaw);
+    const cp = Math.cos(pitch), sp = Math.sin(pitch);
+    const rx = x * cy - z * sy;
+    const rz = x * sy + z * cy;
+    const ry = y * cp - rz * sp;
+    const fz = y * sp + rz * cp + 9.2;
+    const fov = Math.min(canvas.width, canvas.height) * 1.18;
+    return [canvas.width * 0.5 + (rx / fz) * fov, canvas.height * 0.56 - (ry / fz) * fov, fz];
+  }
+  function line3(a, b, col, w = 1.5, dash = []){
+    const p1 = proj(...a), p2 = proj(...b);
+    ctx.save();
+    ctx.strokeStyle = col; ctx.lineWidth = w; ctx.setLineDash(dash);
+    ctx.beginPath(); ctx.moveTo(p1[0], p1[1]); ctx.lineTo(p2[0], p2[1]); ctx.stroke();
+    ctx.restore();
+  }
+  function poly3(pts, fill, stroke, w = 1.4){
+    const ps = pts.map(p => proj(...p));
+    ctx.save();
+    ctx.beginPath();
+    ps.forEach((p, i) => i ? ctx.lineTo(p[0], p[1]) : ctx.moveTo(p[0], p[1]));
+    ctx.closePath();
+    if (fill) { ctx.fillStyle = fill; ctx.fill(); }
+    if (stroke) { ctx.strokeStyle = stroke; ctx.lineWidth = w; ctx.stroke(); }
+    ctx.restore();
+  }
+  function laser3(a, b, label){
+    const p1 = proj(...a), p2 = proj(...b);
+    ctx.save();
+    ctx.shadowColor = '#FF2A2A'; ctx.shadowBlur = 14;
+    ctx.strokeStyle = '#FF3838'; ctx.lineWidth = 3;
+    ctx.beginPath(); ctx.moveTo(p1[0], p1[1]); ctx.lineTo(p2[0], p2[1]); ctx.stroke();
+    ctx.fillStyle = '#FFFFFF';
+    ctx.beginPath(); ctx.arc(p2[0], p2[1], 4, 0, Math.PI * 2); ctx.fill();
+    ctx.restore();
+    if (label) {
+      const mx = (p1[0] + p2[0]) / 2, my = (p1[1] + p2[1]) / 2 - 12;
+      ctx.save();
+      ctx.font = '700 12px IBM Plex Mono, monospace';
+      const tw = ctx.measureText(label).width + 14;
+      ctx.fillStyle = 'rgba(20,24,29,0.88)';
+      ctx.fillRect(mx - tw / 2, my - 11, tw, 20);
+      ctx.strokeStyle = '#78A8D8'; ctx.lineWidth = 1;
+      ctx.strokeRect(mx - tw / 2, my - 11, tw, 20);
+      ctx.fillStyle = '#FFFFFF'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+      ctx.fillText(label, mx, my - 1);
+      ctx.restore();
+    }
+  }
+
+  function draw3D(){
+    const dpr = window.devicePixelRatio || 1;
+    const rect = canvas.getBoundingClientRect();
+    if (rect.width > 0 && (canvas.width !== Math.round(rect.width * dpr) || canvas.height !== Math.round(rect.height * dpr))) {
+      canvas.width = Math.round(rect.width * dpr);
+      canvas.height = Math.round(rect.height * dpr);
+    }
+    ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+    // Subtle dark architectural vignette
+    const bg = ctx.createRadialGradient(canvas.width*0.5, canvas.height*0.5, 40, canvas.width*0.5, canvas.height*0.5, canvas.width*0.7);
+    bg.addColorStop(0, '#192029'); bg.addColorStop(1, '#0C0F13');
+    ctx.fillStyle = bg; ctx.fillRect(0, 0, canvas.width, canvas.height);
+
+    const L = 2.6, W = 2.0, H = 2.8; // half-extents: 5.2m x 4.0m x 2.8m
+    const y0 = -1.2, y1 = y0 + H;
+
+    // Floor subtle grid
+    for (let gx = -L; gx <= L + 0.01; gx += 0.65) line3([gx, y0, -W], [gx, y0, W], 'rgba(120,168,216,0.14)', 1);
+    for (let gz = -W; gz <= W + 0.01; gz += 0.666) line3([-L, y0, gz], [L, y0, gz], 'rgba(120,168,216,0.14)', 1);
+
+    // Outer architectural room wireframe
+    const c = [
+      [-L,y0,-W],[L,y0,-W],[L,y0,W],[-L,y0,W],
+      [-L,y1,-W],[L,y1,-W],[L,y1,W],[-L,y1,W]
+    ];
+    [[0,1],[1,2],[2,3],[3,0],[4,5],[5,6],[6,7],[7,4],[0,4],[1,5],[2,6],[3,7]].forEach(([i,j]) => {
+      line3(c[i], c[j], 'rgba(255,255,255,0.22)', 1.2);
+    });
+
+    const t = Math.min(1, animT);
+    const pL = Math.min(1, t * 3);
+    const pW = Math.max(0, Math.min(1, (t - 0.33) * 3));
+    const pH = Math.max(0, Math.min(1, (t - 0.66) * 3));
+
+    if (mode3d === 'area' || mode3d === 'volume') {
+      const curX = -L + (2 * L) * pL;
+      const curZ = -W + (2 * W) * pW;
+      // Glowing Area Floor Sweep
+      if (pW > 0.02) {
+        poly3([[-L,y0,-W],[L,y0,-W],[L,y0,curZ],[-L,y0,curZ]], 'rgba(34,96,171,0.34)', '#78A8D8', 1.8);
+      }
+      laser3([-L,y0,-W], [curX,y0,-W], pL > 0.8 ? 'L = 5.20 m' : '');
+      if (pW > 0.02) laser3([L,y0,-W], [L,y0,curZ], pW > 0.8 ? 'W = 4.00 m' : '');
+      if (mode3d === 'volume' && pH > 0.02) {
+        const curY = y0 + H * pH;
+        poly3([[-L,y0,-W],[L,y0,-W],[L,curY,-W],[-L,curY,-W]], 'rgba(120,168,216,0.13)', 'rgba(120,168,216,0.55)', 1.2);
+        poly3([[L,y0,-W],[L,y0,W],[L,curY,W],[L,curY,-W]], 'rgba(34,96,171,0.16)', 'rgba(120,168,216,0.55)', 1.2);
+        poly3([[-L,curY,-W],[L,curY,-W],[L,curY,W],[-L,curY,W]], 'rgba(120,168,216,0.18)', '#78A8D8', 1.6);
+        laser3([-L,y0,W], [-L,curY,W], pH > 0.8 ? 'H = 2.80 m' : '');
+      }
+    } else if (mode3d === 'pyth') {
+      const topPt = [L, y0 + H * Math.min(1, t * 2), 0];
+      const basePt = [-L + 2 * L * Math.max(0, Math.min(1, (t - 0.4) * 2)), y0, 0];
+      if (t > 0.5) poly3([[-L,y0,0],[L,y0,0],[L,y1,0]], 'rgba(34,96,171,0.30)', '#78A8D8', 1.6);
+      laser3([-L,y0,0], [L, y1, 0], '1·c = 5.00 m');
+      if (t > 0.4) laser3([-L,y0,0], basePt, '2·b = 4.00 m');
+      if (t > 0.75) line3([L,y0,0], [L,y1,0], '#FF840C', 3.5);
+    } else if (mode3d === 'horiz') {
+      // 3D obstacle box in center of room
+      poly3([[-0.6,y0,-0.8],[0.6,y0,-0.8],[0.6,y0+0.9,-0.8],[-0.6,y0+0.9,-0.8]], 'rgba(255,255,255,0.12)', 'rgba(255,255,255,0.35)', 1.2);
+      poly3([[-0.6,y0+0.9,-0.8],[0.6,y0+0.9,-0.8],[0.6,y0+0.9,0.8],[-0.6,y0+0.9,0.8]], 'rgba(255,255,255,0.16)', 'rgba(255,255,255,0.35)', 1.2);
+      poly3([[-L,y0,0],[L,y0,0],[L,y0+1.9,0]], 'rgba(34,96,171,0.26)', '#78A8D8', 1.4);
+      laser3([-L,y0,0], [L, y0 + 1.9, 0], 'Slant 8.50 m @ +22°');
+      line3([-L,y0,0], [L,y0,0], '#FF840C', 3, [8, 5]);
+    }
+
+    // Origin J14 marker cube
+    const oP = proj(-L, y0, mode3d==='pyth'||mode3d==='horiz' ? 0 : -W);
+    ctx.fillStyle = '#FF840C'; ctx.fillRect(oP[0]-6, oP[1]-6, 12, 12);
+    ctx.strokeStyle = '#FFFFFF'; ctx.lineWidth = 1.5; ctx.strokeRect(oP[0]-6, oP[1]-6, 12, 12);
+
+    document.getElementById('c3d-cam').textContent = `YAW ${Math.round(yaw*57.3)}° · PITCH ${Math.round(pitch*57.3)}°`;
+  }
+
+  function tick3D(){
+    if (animT < 1) { animT = Math.min(1, animT + 0.018); }
+    else if (!dragging3d) { yaw += 0.0022; }
+    draw3D();
+    requestAnimationFrame(tick3D);
+  }
+
+  const stage3d = document.getElementById('c3d-stage');
+  stage3d.addEventListener('pointerdown', e => { dragging3d = true; lx = e.clientX; ly = e.clientY; stage3d.setPointerCapture(e.pointerId); });
+  stage3d.addEventListener('pointermove', e => {
+    if (!dragging3d) return;
+    yaw += (e.clientX - lx) * 0.008;
+    pitch = Math.max(0.08, Math.min(1.15, pitch + (e.clientY - ly) * 0.006));
+    lx = e.clientX; ly = e.clientY;
+  });
+  stage3d.addEventListener('pointerup', () => { dragging3d = false; });
+  stage3d.addEventListener('pointercancel', () => { dragging3d = false; });
+
+  const info3d = {
+    volume:{dim:'5.2 × 4.0 × 2.8 m', res:'58.24 m³'},
+    area:{dim:'5.2 × 4.0 m', res:'20.80 m²'},
+    pyth:{dim:'c=5.0 · b=4.0 m', res:'h = 3.000 m'},
+    horiz:{dim:'D=8.5 m @ 22°', res:'7.881 m'}
+  };
+  document.querySelectorAll('[data-3d]').forEach(b => b.addEventListener('click', () => {
+    beep(2200, 0.035);
+    mode3d = b.getAttribute('data-3d'); animT = 0;
+    document.querySelectorAll('[data-3d]').forEach(x => x.classList.toggle('active', x === b));
+    document.getElementById('k3d-dim').textContent = info3d[mode3d].dim;
+    document.getElementById('k3d-res').textContent = info3d[mode3d].res;
+  }));
+  document.getElementById('btn-3d-replay').addEventListener('click', () => { beep(2400, 0.04); animT = 0; });
+
+  /* =========================================================
+     STYLE C: DIRECT-DRAG LASER DOT BLUEPRINT SVG
+     ========================================================= */
+  const dragSvg = document.getElementById('drag-svg');
+  let targetY = 120; // 60..300, perpendicular is y=220
+  let draggingBP = false;
+
+  function updateBP(y){
+    targetY = Math.max(58, Math.min(300, y));
+    const dx = 854 - 128; // 726 px = 10.000 m
+    const dy = 220 - targetY; // positive = upward
+    const rad = Math.atan2(dy, dx);
+    const deg = rad * 180 / Math.PI;
+    const slantM = 10 / Math.cos(rad);
+    const errMm = (slantM - 10) * 1000;
+
+    document.getElementById('bp-beam').setAttribute('y2', targetY.toFixed(1));
+    document.getElementById('bp-vert').setAttribute('y2', targetY.toFixed(1));
+    document.getElementById('bp-handle').setAttribute('transform', `translate(854,${targetY.toFixed(1)})`);
+    document.getElementById('bp-j14').setAttribute('transform', `translate(78,220) rotate(${(-deg).toFixed(2)})`);
+
+    const ax = 128 + 82 * Math.cos(-rad);
+    const ay = 220 + 82 * Math.sin(-rad);
+    const sweep = dy >= 0 ? 0 : 1;
+    document.getElementById('bp-arc').setAttribute('d', `M 210 220 A 82 82 0 0 ${sweep} ${ax.toFixed(1)} ${ay.toFixed(1)}`);
+    document.getElementById('bp-ang-txt').textContent = `θ = ${deg >= 0 ? '+' : ''}${deg.toFixed(1)}°`;
+    document.getElementById('bp-ang-txt').setAttribute('y', dy >= 0 ? Math.min(194, ay - 12).toFixed(1) : Math.max(252, ay + 20).toFixed(1));
+
+    const midY = (220 + targetY) / 2 - 18;
+    document.getElementById('bp-tag').setAttribute('transform', `translate(490,${Math.max(66, Math.min(286, midY)).toFixed(1)})`);
+    document.getElementById('bp-tag-txt').textContent = `Slant: ${slantM.toFixed(3)} m (+${errMm.toFixed(1)} mm)`;
+
+    document.getElementById('bp-k-ang').textContent = `${deg >= 0 ? '+' : ''}${deg.toFixed(1)}°`;
+    document.getElementById('bp-k-slant').textContent = `${slantM.toFixed(3)} m`;
+    document.getElementById('bp-k-err').textContent = `+${errMm.toFixed(1)} mm`;
+    document.getElementById('bp-k-horiz').textContent = `10.000 m ✓`;
+  }
+
+  function clientToSvgY(e){
+    const r = dragSvg.getBoundingClientRect();
+    return ((e.clientY - r.top) / r.height) * 360;
+  }
+  dragSvg.addEventListener('pointerdown', e => { draggingBP = true; dragSvg.setPointerCapture(e.pointerId); updateBP(clientToSvgY(e)); });
+  dragSvg.addEventListener('pointermove', e => { if (draggingBP) updateBP(clientToSvgY(e)); });
+  dragSvg.addEventListener('pointerup', () => { draggingBP = false; });
+  dragSvg.addEventListener('pointercancel', () => { draggingBP = false; });
+
+  // Boot all 3 styles cleanly
+  renderStyleA();
+  updateBP(128);
+  requestAnimationFrame(tick3D);
+})();
+</script>
+</body>
+</html>

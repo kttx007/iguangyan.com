@@ -1,0 +1,147 @@
+[
+  {
+    "id": "j14-hero-fitout-en",
+    "method": "surgical_text_edit_on_verified_drive_asset",
+    "source_drive_file": "S3-J14-fit-out.png",
+    "source_drive_id": "1WMeElwIbS4MnXq6EPAuZpBkmiR6-iyN2",
+    "model": "gemini-image-edit",
+    "output_webp": "design/web-visuals/j14/j14-hero-fitout-en.webp",
+    "hardware_qc": "PASS_5_OF_5_ZERO_DEFORMATION",
+    "alt": "GUANGYAN J14 120m laser distance meter on stacked drywall in a sunlit fit-out room with verified range, accuracy, and IP54 specs"
+  },
+  {
+    "id": "j14-limestone-facet-clean",
+    "method": "verified_existing_drive_asset_no_text",
+    "source_drive_file": "N01_J14_Limestone_Facet.png",
+    "source_drive_id": "1gARXdSevlsQuVOwhDx3QmG0motkFRM8f",
+    "output_webp": "design/web-visuals/j14/j14-limestone-facet-clean.webp",
+    "hardware_qc": "PASS_5_OF_5_ZERO_DEFORMATION",
+    "alt": "GUANGYAN J14 laser distance meter standing on a beveled architectural limestone plinth in natural gallery daylight"
+  },
+  {
+    "id": "j14-room-laser-action",
+    "method": "multiref_locked_generation_with_collinear_laser_qc",
+    "reference_images": [
+      "01_front.png",
+      "J14-ray-user-path-v2-bright.png",
+      "J14_official_top_front_lenses.png"
+    ],
+    "model": "gemini-image-multiref",
+    "output_webp": "design/web-visuals/j14/j14-room-laser-action.webp",
+    "hardware_qc": "PASS_5_OF_5_ZERO_DEFORMATION_AND_COLLINEAR_BEAM",
+    "alt": "Contractor holding GUANGYAN J14 tilted forward in a sunlit apartment renovation projecting a straight red Class II laser beam to a wall at 4.820 m"
+  },
+  {
+    "id": "j14-datum-desk-3q",
+    "method": "multiref_locked_generation_elevated_3q",
+    "reference_images": [
+      "01_front.png",
+      "J14_official_top_front_lenses.png",
+      "06_bottom.png"
+    ],
+    "model": "gemini-image-multiref",
+    "output_webp": "design/web-visuals/j14/j14-datum-desk-3q.webp",
+    "hardware_qc": "PASS_5_OF_5_ZERO_DEFORMATION",
+    "alt": "Elevated three-quarter view of GUANGYAN J14 on an oak architectural desk beside blueprints showing bottom USB-C port, lanyard slot, and 4-line LCD"
+  },
+  {
+    "id": "j14-wifi-phone-studio",
+    "method": "multiref_locked_generation_plus_pixel_label_qa",
+    "reference_images": [
+      "01_front.png",
+      "J14_Phone_Connect.png",
+      "N01_J14_Limestone_Facet.png"
+    ],
+    "model": "gemini-image-multiref",
+    "output_webp": "design/web-visuals/j14/j14-wifi-phone-studio.webp",
+    "hardware_qc": "PASS_5_OF_5_ZERO_DEFORMATION",
+    "alt": "GUANGYAN J14 upright on an oak studio desk next to a smartphone showing synced GY-mfdmt Wi-Fi measurement history"
+  },
+  {
+    "id": "j14-handheld-scale-clean",
+    "method": "verified_existing_drive_asset_no_text",
+    "source_drive_file": "N08_J14_Handheld_Daylight_3x4.png",
+    "source_drive_id": "1YrqXnr5r-R3cV5m56B0W7wfvXzgPAyue",
+    "output_webp": "design/web-visuals/j14/j14-handheld-scale-clean.webp",
+    "hardware_qc": "PASS_5_OF_5_ZERO_DEFORMATION",
+    "alt": "True palm scale of the 150 g GUANGYAN J14 held in one hand against sunlit fair-faced architectural concrete"
+  },
+  {
+    "id": "j14-control-keypad-macro",
+    "method": "verified_existing_drive_asset",
+    "source_drive_file": "J14_EXP-B_D01_CONTROL_v01.png",
+    "source_drive_id": "1rqGEuCv7lNF3OToqBQT_jOFVWmnwOmMY",
+    "output_webp": "design/web-visuals/j14/j14-control-keypad-macro.webp",
+    "hardware_qc": "PASS_5_OF_5_ZERO_DEFORMATION",
+    "alt": "Macro close-up of GUANGYAN J14 brushed aluminum housing, CLR/OFF, Mode/UNIT rocker, and orange circular DIST key"
+  },
+  {
+    "id": "j14-task-modes-diagram",
+    "method": "verified_existing_drive_asset",
+    "source_drive_file": "j14-task-diagram.png",
+    "source_drive_id": "1BmzIQ13zYPHOxkk24zLsZg7tcJZEIqTt",
+    "output_webp": "design/web-visuals/j14/j14-task-modes-diagram.webp",
+    "hardware_qc": "PASS_ARCHITECTURAL_DIAGRAM",
+    "alt": "Six J14 measurement tasks illustrated in real interiors: single distance, continuous, area, volume, Pythagorean, and add/subtract"
+  },
+  {
+    "id": "j14-ip54-brushed-alloy",
+    "method": "surgical_compliance_edit_on_verified_drive_asset",
+    "source_drive_file": "J14_EXP-C_D04_PROTECTION_v02.png",
+    "source_drive_id": "1MFFq6nojNLyAx6GhmyJADTjPLbMujEyd",
+    "model": "gemini-image-edit",
+    "output_webp": "design/web-visuals/j14/j14-ip54-brushed-alloy.webp",
+    "hardware_qc": "PASS_5_OF_5_ZERO_DEFORMATION_AND_COMPLIANT_COPY",
+    "alt": "Brushed aluminum alloy GUANGYAN J14 showing IP54 dust and water-splash protection"
+  },
+  {
+    "id": "j14-oem-laser-marking",
+    "method": "surgical_compliance_edit_on_verified_drive_asset",
+    "source_drive_file": "J14-D08.png",
+    "source_drive_id": "1kFtxaeKBzRKo5jIm_9wypcgoQj57J-Yb",
+    "model": "gemini-image-edit",
+    "output_webp": "design/web-visuals/j14/j14-oem-laser-marking.webp",
+    "hardware_qc": "PASS_5_OF_5_ZERO_DEFORMATION_AND_NO_WARRANTY_CONFLICT",
+    "alt": "In-house fiber laser logo engraving fixture holding brushed aluminum GUANGYAN J14 OEM sample units"
+  },
+  {
+    "id": "j14-studio-front-real",
+    "method": "official_studio_photograph_ground_truth",
+    "source_drive_file": "GUANGYAN_J14_Photo-Front_20261101.png",
+    "source_drive_id": "1CibQNRWconpsR82QVHJduwmux1lDH8Fe",
+    "output_webp": "design/web-visuals/j14/j14-studio-front-real.webp",
+    "hardware_qc": "GROUND_TRUTH_REAL_STUDIO_PHOTO",
+    "alt": "Official front studio photograph of the GUANGYAN J14 handheld laser distance meter"
+  },
+  {
+    "id": "j14-interior-scene-interactive",
+    "method": "device_free_interactive_room_canvas",
+    "output_webp": "design/web-visuals/j14/j14-interior-scene-interactive.webp",
+    "hardware_qc": "PASS_NO_HARDWARE_IN_FRAME",
+    "alt": "Wide straight-on architectural renovation room canvas for interactive laser measurement demonstration"
+  },
+  {
+    "id": "j14-ip54-fullbleed",
+    "method": "two_stage_textfree_fullbleed_3x2_gpt",
+    "model": "gpt-image-2.6-sunburst",
+    "output_webp": "design/web-visuals/j14/j14-ip54-fullbleed.webp",
+    "hardware_qc": "PASS_5_OF_5_ZERO_DEFORMATION_TEXTFREE_FULLBLEED",
+    "alt": "Full-bleed macro of brushed aluminum GUANGYAN J14 resting on wet steel with water droplets and mineral dust illustrating IP54 splash and dust resistance"
+  },
+  {
+    "id": "j14-ceiling-realpersp",
+    "method": "two_stage_textfree_fullbleed_3x2_gpt_real_camera_perspective",
+    "model": "gpt-image-2.6-sunburst",
+    "output_webp": "design/web-visuals/j14/j14-ceiling-realpersp.webp",
+    "hardware_qc": "PASS_5_OF_5_ZERO_DEFORMATION_REAL_EYELEVEL_PERSPECTIVE",
+    "alt": "Eye-level photograph of hand holding GUANGYAN J14 strictly vertical projecting a straight red laser beam onto a sunlit plaster ceiling at 2.650 m with top lenses naturally hidden above eye level"
+  },
+  {
+    "id": "j14-keypad-fullbleed",
+    "method": "two_stage_textfree_fullbleed_3x2_gpt",
+    "model": "gpt-image-2.6-sunburst",
+    "output_webp": "design/web-visuals/j14/j14-keypad-fullbleed.webp",
+    "hardware_qc": "PASS_5_OF_5_ZERO_DEFORMATION_TEXTFREE_FULLBLEED",
+    "alt": "Full-bleed Leica-style macro of GUANGYAN J14 micro-blasted aluminum keypad, orange DIST button, USB-C port, and lanyard cutout"
+  }
+]

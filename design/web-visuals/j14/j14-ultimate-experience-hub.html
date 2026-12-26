@@ -1,0 +1,1066 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GUANGYAN J14 · Interactive Experience Hub (2D Default · On-Demand 3D · Real Film)</title>
+<link rel="icon" type="image/svg+xml" href="../brand-v3/guangyan-badge.svg">
+<style>
+:root{
+  --blue:#2260AB;
+  --blue-dark:#174782;
+  --orange:#FF840C;
+  --laser:#FF2B2B;
+  --paper:#F7F7F5;
+  --stage:#FFFFFF;
+  --deep:#14181D;
+  --graphite:#1E1E1E;
+  --muted:#555A62;
+  --line:#DEDEDC;
+  --sky:#78A8D8;
+  --font-display:"Space Grotesk","Inter","Noto Sans SC","PingFang SC",-apple-system,sans-serif;
+  --font-body:"Inter","Noto Sans SC","PingFang SC","Microsoft YaHei",-apple-system,sans-serif;
+  --font-mono:"IBM Plex Mono","Cascadia Mono","Consolas",monospace;
+}
+*,*::before,*::after{box-sizing:border-box;border-radius:0!important}
+html,body{margin:0;padding:0;background:var(--paper);color:var(--graphite);font-family:var(--font-body);overflow-x:hidden;-webkit-font-smoothing:antialiased}
+img,video{display:block;max-width:100%}
+button{font-family:inherit;cursor:pointer}
+.orange-dash{width:32px;height:3px;background:var(--orange);margin:0 0 10px}
+
+/* Header */
+.site-header{position:sticky;top:0;z-index:100;background:var(--stage);border-bottom:1px solid var(--line)}
+.header-inner{max-width:1280px;margin:0 auto;padding:0 24px;height:72px;display:flex;align-items:center;justify-content:space-between;gap:14px}
+.brand-row{display:flex;align-items:center;gap:14px}
+.logo-a{height:48px;width:auto}
+.h-div{width:1px;height:22px;background:var(--line)}
+.h-sub{font-size:13.5px;font-weight:600;color:var(--muted)}
+.h-ctls{display:flex;align-items:center;gap:8px}
+.ctl-btn{border:1px solid var(--line);background:var(--paper);color:var(--graphite);padding:7px 12px;font-size:12.5px;font-weight:600}
+.ctl-btn:hover,.ctl-btn.on{border-color:var(--blue);color:var(--blue)}
+.ctl-btn.on{background:#EDF4FC}
+
+/* Main Shell */
+.wrap{max-width:1280px;margin:0 auto;padding:0 24px}
+.hub-band{background:var(--stage);padding:34px 0 48px;border-bottom:1px solid var(--line)}
+.hub-top{display:flex;justify-content:space-between;align-items:flex-end;gap:18px;flex-wrap:wrap;margin-bottom:22px}
+.hub-top h1{font-family:var(--font-display);font-size:clamp(24px,2.8vw,36px);line-height:1.16;letter-spacing:-.02em;margin:0 0 6px}
+.hub-lead{font-size:14.5px;color:var(--muted);max-width:74ch;margin:0;line-height:1.6}
+
+/* Progressive Layer Switcher (Default 2D | On-Demand 3D + Device | On-Demand Real Film) */
+.engine-bar{
+  display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;
+  background:var(--deep);color:#FFFFFF;padding:10px 14px;margin-bottom:20px;
+}
+.engine-tabs{display:flex;flex-wrap:wrap;gap:6px}
+.eng-tab{
+  border:1px solid rgba(255,255,255,.22);background:transparent;color:#D6DFEA;
+  padding:8px 14px;font-size:13px;font-weight:600;display:inline-flex;align-items:center;gap:8px;
+}
+.eng-tab:hover{border-color:var(--sky);color:#FFFFFF}
+.eng-tab.active{background:var(--blue);border-color:var(--blue);color:#FFFFFF}
+.eng-tag{font-family:var(--font-mono);font-size:10.5px;padding:2px 5px;background:rgba(255,255,255,.14);color:#FFFFFF}
+.eng-tab.active .eng-tag{background:rgba(20,24,29,.35)}
+.perf-pill{font-family:var(--font-mono);font-size:12px;color:var(--sky);white-space:nowrap}
+
+/* Unified Master Workbench: Left Pixel-Exact Real J14 + Right Progressive Stage */
+.hub-grid{display:grid;grid-template-columns:332px minmax(0,1fr);gap:22px;align-items:stretch}
+
+/* Left: Real J14 Hardware Rig */
+.hw-dock{
+  background:var(--paper);border:1px solid var(--line);padding:16px;
+  display:flex;flex-direction:column;justify-content:space-between;gap:12px;
+}
+.hw-top{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.hw-top strong{font-size:13.5px;font-family:var(--font-display)}
+.unit-grp{display:flex;gap:4px}
+.u-btn{border:1px solid var(--line);background:var(--stage);color:var(--graphite);padding:4px 8px;font-size:11.5px;font-weight:700;font-family:var(--font-mono)}
+.u-btn.active{background:var(--blue);border-color:var(--blue);color:#FFFFFF}
+
+.j14-rig{
+  position:relative;width:100%;max-width:290px;margin:0 auto;
+  background:#FFFFFF;border:1px solid var(--line);user-select:none;-webkit-user-select:none;
+}
+.j14-rig img{width:100%;height:auto;pointer-events:none}
+.emitter-beam{
+  position:absolute;left:50%;top:0;width:4px;height:0;transform:translateX(-50%);
+  background:linear-gradient(to top, rgba(255,43,43,.98), rgba(255,43,43,0));
+  box-shadow:0 0 14px 4px rgba(255,43,43,.9);
+  pointer-events:none;opacity:0;transition:opacity .12s,height .12s;
+}
+.j14-rig.firing .emitter-beam{opacity:1;height:28px;top:-22px}
+
+.j14-lcd-svg{position:absolute;left:35.92%;top:12.17%;width:28.25%;height:36.17%;pointer-events:none;overflow:hidden;transition:filter .18s}
+.j14-lcd-svg.bl-off{filter:brightness(.82) contrast(.88)}
+
+/* Pixel-Exact 4 Physical Keys (Verified 100% on 1200x1200 studio front photo) */
+.phys-key{position:absolute;background:transparent;border:none;padding:0;margin:0;outline:none;transition:transform .08s;-webkit-tap-highlight-color:transparent}
+.phys-key::after{content:"";position:absolute;inset:-2px;border:1.5px solid transparent;transition:border-color .14s,background .14s}
+.phys-key:hover::after,.phys-key:focus-visible::after{border-color:var(--orange);background:rgba(255,132,12,.16)}
+.phys-key.pressed{transform:scale(.93)}
+.phys-key.pressed::after{border-color:var(--orange);background:rgba(255,132,12,.30)}
+.k-dist{left:51.8%;top:61.6%;width:12.2%;height:12.2%;border-radius:50%!important}
+.k-dist::after{border-radius:50%!important}
+.k-clr{left:36.0%;top:58.5%;width:9.3%;height:8.6%;border-radius:50%!important}
+.k-clr::after{border-radius:50%!important}
+.k-mode{left:36.0%;top:68.4%;width:9.3%;height:7.9%}
+.k-unit{left:36.0%;top:76.4%;width:9.3%;height:7.9%}
+@keyframes keyPulse{0%,100%{box-shadow:0 0 0 0 rgba(255,132,12,.6)}50%{box-shadow:0 0 0 7px rgba(255,132,12,0)}}
+.phys-key.pulse{animation:keyPulse 1.5s infinite}
+
+.hw-status{background:var(--stage);border:1px solid var(--line);padding:10px 12px;font-size:12px;line-height:1.48;color:var(--muted)}
+.hw-status strong{display:block;color:var(--graphite);font-size:12.5px;margin-bottom:2px}
+.hw-combos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
+.q-btn{border:1px solid var(--line);background:var(--stage);color:var(--graphite);padding:7px 6px;font-size:11.5px;font-weight:600}
+.q-btn:hover{border-color:var(--blue);color:var(--blue)}
+.q-btn.active{background:var(--blue);border-color:var(--blue);color:#FFFFFF}
+
+/* Right: Progressive Stage Container */
+.stage-col{
+  background:var(--paper);border:1px solid var(--line);padding:16px;
+  display:flex;flex-direction:column;justify-content:space-between;gap:12px;min-width:0;
+}
+.mode-bar{display:flex;flex-wrap:wrap;gap:6px;align-items:center;justify-content:space-between}
+.mode-tabs{display:flex;flex-wrap:wrap;gap:6px}
+.m-tab{border:1px solid var(--line);background:var(--stage);color:var(--graphite);padding:7px 11px;font-size:12.5px;font-weight:600}
+.m-tab:hover{border-color:var(--blue);color:var(--blue)}
+.m-tab.active{background:var(--blue);border-color:var(--blue);color:#FFFFFF}
+.play-btn{border:1px solid var(--blue);background:var(--blue);color:#FFFFFF;padding:7px 13px;font-size:12.5px;font-weight:600}
+.play-btn:hover{background:var(--blue-dark)}
+
+/* VIEW 1: 2D PHOTOREAL + LAYERED SVG + PARTICLE CANVAS (DEFAULT INSTANT LOAD) */
+.stage-view{display:none}
+.stage-view.active{display:block}
+.room-viewport{
+  position:relative;border:1px solid var(--line);overflow:hidden;background:var(--deep);
+  touch-action:none;user-select:none;-webkit-user-select:none;aspect-ratio:16/9;
+}
+.room-bg-wrap{position:absolute;inset:0;overflow:hidden}
+.room-bg-wrap img{
+  width:104%;height:104%;max-width:none;margin:-2% 0 0 -2%;object-fit:cover;
+  filter:brightness(.86) contrast(1.06);transition:transform .16s ease-out;will-change:transform;
+}
+.particle-canvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.room-svg{position:absolute;inset:0;width:100%;height:100%;cursor:crosshair}
+.stage-chip{
+  position:absolute;top:12px;left:12px;padding:6px 10px;
+  background:rgba(20,24,29,.84);border:1px solid rgba(255,255,255,.22);
+  color:#FFFFFF;font-size:12px;font-weight:600;pointer-events:none;
+}
+@keyframes dotBreath{0%,100%{r:7;opacity:.92}50%{r:13;opacity:.35}}
+@keyframes scanSweep{0%{stroke-dashoffset:48}100%{stroke-dashoffset:0}}
+.dot-halo{animation:dotBreath 1.35s ease-in-out infinite}
+.scan-edge{stroke-dasharray:8 4;animation:scanSweep 1.1s linear infinite}
+
+/* VIEW 2: ON-DEMAND LIGHTWEIGHT 3D SPACE + 3D GUANGYAN J14 PRODUCT */
+.three-viewport{
+  position:relative;border:1px solid var(--line);overflow:hidden;background:#0C1016;
+  touch-action:none;user-select:none;-webkit-user-select:none;aspect-ratio:16/9;cursor:grab;
+}
+.three-viewport:active{cursor:grabbing}
+.three-viewport canvas{display:block;width:100%;height:100%}
+.cam-bar{
+  background:#0F141B;border:1px solid var(--line);border-top:none;padding:10px 12px;
+  display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;
+}
+.cam-btns{display:flex;flex-wrap:wrap;gap:6px}
+.cam-btn{
+  border:1px solid rgba(255,255,255,.24);background:rgba(255,255,255,.04);color:#E2E8F0;
+  padding:6px 10px;font-size:12px;font-weight:600;
+}
+.cam-btn:hover,.cam-btn.active{border-color:var(--orange);background:var(--blue);color:#FFFFFF}
+.cam-hud{
+  font-family:var(--font-mono);font-size:11.5px;color:var(--sky);
+  background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.16);padding:5px 9px;
+}
+
+/* VIEW 3: ON-DEMAND REAL J14 FILM FACADE (ZERO INITIAL VIDEO DOWNLOAD) */
+.film-viewport{
+  position:relative;border:1px solid var(--line);overflow:hidden;background:var(--deep);aspect-ratio:16/9;
+}
+.film-facade{
+  position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;
+  background:linear-gradient(to top, rgba(20,24,29,.82), rgba(20,24,29,.28));
+  cursor:pointer;
+}
+.film-facade img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0}
+.film-facade::before{content:"";position:absolute;inset:0;background:rgba(20,24,29,.34);z-index:1}
+.film-play-cta{
+  position:relative;z-index:2;border:1px solid #FFFFFF;background:rgba(34,96,171,.92);color:#FFFFFF;
+  padding:14px 26px;font-size:15px;font-weight:700;display:inline-flex;align-items:center;gap:10px;
+}
+.film-play-cta:hover{background:var(--blue-dark)}
+.film-sub{position:relative;z-index:2;margin-top:10px;font-size:12.5px;color:#E2E8F0;font-family:var(--font-mono)}
+.film-viewport video{position:relative;z-index:3;width:100%;height:100%;object-fit:cover;display:none}
+.film-viewport.playing .film-facade{display:none}
+.film-viewport.playing video{display:block}
+
+/* Bottom Step + Live Telemetry HUD */
+.step-bar{
+  display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;
+  background:var(--stage);border:1px solid var(--line);padding:10px 14px;font-size:13px;
+}
+.step-pills{display:flex;gap:6px;flex-wrap:wrap}
+.s-pill{font-family:var(--font-mono);font-size:11px;font-weight:700;padding:4px 8px;border:1px solid var(--line);background:var(--paper);color:var(--muted)}
+.s-pill.done{background:#EDF4FC;border-color:var(--blue);color:var(--blue)}
+.s-pill.next{background:var(--orange);border-color:var(--orange);color:#FFFFFF}
+
+.hud-row{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.hud-box{background:var(--stage);border:1px solid var(--line);padding:10px 12px}
+.hud-k{font-size:11px;color:var(--muted)}
+.hud-v{font-family:var(--font-mono);font-size:clamp(13.5px,1.2vw,16px);font-weight:700;color:var(--graphite);margin-top:3px;white-space:nowrap}
+.hud-v.blue{color:var(--blue)}
+.hud-v.laser{color:#B82012}
+
+/* Architecture Comparison Strip (Why Default 2D + On-Demand 3D & Video Wins) */
+.arch-band{background:var(--paper);padding:44px 0 56px}
+.arch-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:20px}
+.arch-card{background:var(--stage);border:1px solid var(--line);padding:20px}
+.arch-card.rec{border-top:2px solid var(--blue)}
+.arch-card h3{font-family:var(--font-display);font-size:17.5px;margin:0 0 6px}
+.arch-meta{font-family:var(--font-mono);font-size:12px;color:var(--blue);font-weight:700;margin-bottom:10px}
+.arch-card p{font-size:13.5px;color:var(--muted);line-height:1.62;margin:0}
+
+@media(max-width:1080px){
+  .hub-grid{grid-template-columns:minmax(0,1fr)}
+  .hw-dock{display:grid;grid-template-columns:245px minmax(0,1fr);align-items:center}
+  .arch-grid{grid-template-columns:minmax(0,1fr)}
+}
+@media(max-width:700px){
+  .wrap,.header-inner{padding-left:16px;padding-right:16px}
+  .h-div,.h-sub,.perf-pill{display:none}
+  .hw-dock{grid-template-columns:minmax(0,1fr)}
+  .j14-rig{max-width:248px}
+  .hud-row{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .room-viewport,.three-viewport,.film-viewport{aspect-ratio:4/3}
+}
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <div class="brand-row">
+      <img class="logo-a" src="../brand-v3/guangyan-stacked-primary.svg" width="84" height="73" alt="GUANGYAN Official Logo">
+      <span class="h-div" aria-hidden="true"></span>
+      <span class="h-sub" data-en="J14 Interactive Experience Hub" data-zh="J14 交互式产品体验中心">J14 Interactive Experience Hub</span>
+    </div>
+    <div class="h-ctls">
+      <button type="button" class="ctl-btn on" id="btn-sound" aria-pressed="true" data-en="Beep: ON" data-zh="按键音：开">Beep: ON</button>
+      <button type="button" class="ctl-btn" id="btn-lang">中文</button>
+    </div>
+  </div>
+</header>
+
+<section class="hub-band">
+  <div class="wrap">
+    <div class="hub-top">
+      <div>
+        <div class="orange-dash"></div>
+        <h1 data-en="Experience GUANGYAN J14 Live Before You Order" data-zh="下单前先亲手用一遍 J14：默认轻量 2D 实景 · 按需进 3D 空间与真机视频">Experience GUANGYAN J14 Live Before You Order</h1>
+        <p class="hub-lead" data-en="Default web load stays ultra-fast with real interior photography + glowing 635 nm laser photon particles + pixel-accurate J14 keypad &amp; 7-segment LCD. Switch on demand into the interactive 3D spatial room (with 3D J14 device &amp; camera angles) or watch real J14 footage." data-zh="网页默认加载超轻 2D 商业实景（真实室内 + 635 nm 激光粒子光束 + 像素级 J14 真机四键与 7 段码 LCD）；点击上方标签可按需启动「轻量 3D 房间 + 3D 真机联动」或播放你云盘里的「J14 实拍商业微视频」。">Default web load stays ultra-fast with real interior photography + glowing 635&nbsp;nm laser particles + pixel-accurate J14 keypad &amp; 7-segment LCD. Switch on demand into the <strong>3D Spatial Room + 3D J14</strong> or play the <strong>Real 10s Film</strong>.</p>
+      </div>
+    </div>
+
+    <!-- PROGRESSIVE ENGINE BAR -->
+    <div class="engine-bar">
+      <div class="engine-tabs" role="tablist">
+        <button type="button" class="eng-tab active" data-eng="2d">
+          <span data-en="2D Photoreal + Laser AR" data-zh="默认 · 实景 2D + 激光粒子">2D Photoreal + Laser AR</span>
+          <span class="eng-tag">DEFAULT</span>
+        </button>
+        <button type="button" class="eng-tab" data-eng="3d">
+          <span data-en="3D Room + 3D J14 Device" data-zh="按需 · 3D 空间 + 3D 真机">3D Room + 3D J14 Device</span>
+          <span class="eng-tag">LAZY 3D</span>
+        </button>
+        <button type="button" class="eng-tab" data-eng="film">
+          <span data-en="Real 10s Product Film" data-zh="按需 · 10 秒实景商业片">Real 10s Product Film</span>
+          <span class="eng-tag">ON-DEMAND</span>
+        </button>
+      </div>
+      <span class="perf-pill" id="perf-pill">Active: 2D Layered SVG + Particles · ~22 KB</span>
+    </div>
+
+    <!-- UNIFIED WORKBENCH -->
+    <div class="hub-grid">
+      <!-- LEFT: PIXEL-EXACT REAL J14 CONSOLE (ALWAYS SYNCED WITH BOTH 2D & 3D!) -->
+      <aside class="hw-dock" aria-label="Real GUANGYAN J14 4-key interactive console">
+        <div>
+          <div class="hw-top">
+            <strong data-en="Real J14 · Press Keys ↓" data-zh="J14 真机 · 直接按四键 ↓">Real J14 · Press Keys ↓</strong>
+            <div class="unit-grp">
+              <button type="button" class="u-btn active" data-u="m">m</button>
+              <button type="button" class="u-btn" data-u="ft">ft</button>
+              <button type="button" class="u-btn" data-u="in">in</button>
+            </div>
+          </div>
+
+          <div class="j14-rig" id="j14-rig" style="margin-top:10px">
+            <div class="emitter-beam" aria-hidden="true"></div>
+            <img src="./j14-studio-front-real.webp" width="1200" height="1200" alt="Official GUANGYAN J14 front unit with interactive 7-segment LCD and physical buttons">
+            <svg class="j14-lcd-svg" id="lcd-svg" viewBox="0 0 220 282" role="img" aria-label="Live GUANGYAN J14 7-segment LCD">
+              <defs>
+                <linearGradient id="lcdGlass" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0%" stop-color="#F6F8F5"/><stop offset="100%" stop-color="#EBEEE9"/>
+                </linearGradient>
+              </defs>
+              <rect x="0" y="0" width="220" height="282" rx="14" fill="url(#lcdGlass)"/>
+              <g>
+                <g id="ico-laser" stroke="#1A1D21" stroke-width="1.6" opacity="0.3">
+                  <line x1="22" y1="12" x2="22" y2="24"/><line x1="16" y1="18" x2="28" y2="18"/>
+                  <line x1="17.8" y1="13.8" x2="26.2" y2="22.2"/><line x1="26.2" y1="13.8" x2="17.8" y2="22.2"/>
+                </g>
+                <rect x="17" y="34" width="10" height="32" fill="#1A1D21"/>
+                <rect x="19.5" y="37" width="5" height="9" fill="#F2F4F0"/>
+                <line id="datum-arr" x1="34" y1="66" x2="34" y2="20" stroke="#1A1D21" stroke-width="2.2"/>
+                <polygon points="34,15 30,23 38,23" fill="#1A1D21"/>
+                <line id="datum-tick" x1="15" y1="66" x2="37" y2="66" stroke="#1A1D21" stroke-width="2"/>
+                <g id="ico-spk" transform="translate(56,15)">
+                  <polygon points="0,5 5,5 10,1 10,13 5,9 0,9" fill="#1A1D21"/>
+                  <path d="M13,4 Q16,7 13,10" fill="none" stroke="#1A1D21" stroke-width="1.7"/>
+                  <path d="M16,1.5 Q20.5,7 16,12.5" fill="none" stroke="#1A1D21" stroke-width="1.7"/>
+                </g>
+                <g transform="translate(84,15)">
+                  <rect x="0" y="1" width="26" height="12" fill="none" stroke="#1A1D21" stroke-width="1.6"/>
+                  <rect x="26" y="4" width="3" height="6" fill="#1A1D21"/>
+                  <rect x="3" y="3.5" width="5.5" height="7" fill="#1A1D21"/>
+                  <rect x="10.2" y="3.5" width="5.5" height="7" fill="#1A1D21"/>
+                  <rect x="17.5" y="3.5" width="5.5" height="7" fill="#1A1D21"/>
+                </g>
+                <text id="lcd-tilt" x="174" y="27" text-anchor="end" font-family="IBM Plex Mono,monospace" font-size="14" font-weight="700" fill="#1A1D21">0.0°</text>
+                <g id="ico-wifi" transform="translate(184,14)" opacity="0.14">
+                  <path d="M2,6 Q11,-1 20,6" fill="none" stroke="#1A1D21" stroke-width="2"/>
+                  <path d="M5,10 Q11,5 17,10" fill="none" stroke="#1A1D21" stroke-width="2"/>
+                  <circle cx="11" cy="14" r="2" fill="#1A1D21"/>
+                </g>
+              </g>
+              <g id="lcd-mode-ico" transform="translate(12,92)"></g>
+              <g id="seg-1"></g><g id="seg-2"></g><g id="seg-3"></g><g id="seg-main"></g>
+              <text id="u-1" x="208" y="88" text-anchor="end" font-family="IBM Plex Mono,monospace" font-size="12" font-weight="700" fill="#1A1D21">m</text>
+              <text id="u-2" x="208" y="134" text-anchor="end" font-family="IBM Plex Mono,monospace" font-size="12" font-weight="700" fill="#1A1D21">m</text>
+              <text id="u-3" x="208" y="180" text-anchor="end" font-family="IBM Plex Mono,monospace" font-size="12" font-weight="700" fill="#1A1D21">m</text>
+              <text id="u-m" x="210" y="252" text-anchor="end" font-family="IBM Plex Mono,monospace" font-size="16" font-weight="700" fill="#1A1D21">m</text>
+            </svg>
+
+            <button type="button" class="phys-key k-dist pulse" id="k-dist" aria-label="Press orange DIST button"></button>
+            <button type="button" class="phys-key k-clr" id="k-clr" aria-label="Press CLR/OFF button"></button>
+            <button type="button" class="phys-key k-mode" id="k-mode" aria-label="Press Mode button"></button>
+            <button type="button" class="phys-key k-unit" id="k-unit" aria-label="Press +/- UNIT button"></button>
+          </div>
+        </div>
+
+        <div>
+          <div class="hw-status">
+            <strong id="hw-title">Press DIST or drag glowing laser dot →</strong>
+            <span id="hw-desc">Real J14 keypad syncs live across both 2D Photoreal Room and 3D Spatial Room.</span>
+          </div>
+          <div class="hw-combos" style="margin-top:8px">
+            <button type="button" class="q-btn" id="q-datum" data-en="Hold Mode: Rear↔Front" data-zh="长按 Mode：前↔后基准">Hold Mode: Rear↔Front</button>
+            <button type="button" class="q-btn" id="q-wifi" data-en="CLR+Mode: Wi&#8209;Fi" data-zh="CLR+Mode：Wi&#8209;Fi">CLR+Mode: Wi&#8209;Fi</button>
+            <button type="button" class="q-btn" id="q-bl" data-en="Backlight: ON/OFF" data-zh="液晶背光：开/关">Backlight: ON/OFF</button>
+            <button type="button" class="q-btn" id="q-reset" data-en="Clear Shots" data-zh="清零重测">Clear Shots</button>
+          </div>
+        </div>
+      </aside>
+
+      <!-- RIGHT: PROGRESSIVE STAGE (2D DEFAULT | LAZY 3D + 3D DEVICE | REAL FILM) -->
+      <div class="stage-col">
+        <div class="mode-bar">
+          <div class="mode-tabs" role="tablist">
+            <button type="button" class="m-tab active" data-mode="area" data-en="1. Area (L×W)" data-zh="1. 面积铺展">1. Area (L×W)</button>
+            <button type="button" class="m-tab" data-mode="volume" data-en="2. 3D Volume (L×W×H)" data-zh="2. 立体体积">2. 3D Volume (L×W×H)</button>
+            <button type="button" class="m-tab" data-mode="live" data-en="3. Live Drag &amp; Tilt" data-zh="3. 自由指拖测距">3. Live Drag &amp; Tilt</button>
+            <button type="button" class="m-tab" data-mode="pyth" data-en="4. Pythagorean" data-zh="4. 墙角勾股">4. Pythagorean</button>
+            <button type="button" class="m-tab" data-mode="horiz" data-en="5. Over-Sofa Auto-Horiz" data-zh="5. 越障自动水平">5. Over-Sofa Auto-Horiz</button>
+          </div>
+          <button type="button" class="play-btn" id="btn-play" data-en="▶ Auto Shoot" data-zh="▶ 自动连续演示">▶ Auto Shoot</button>
+        </div>
+
+        <!-- VIEW 1: DEFAULT 2D PHOTOREAL + LAYERED SVG + LASER PHOTON PARTICLES -->
+        <div class="stage-view active" id="view-2d">
+          <div class="room-viewport" id="room-viewport">
+            <div class="room-bg-wrap">
+              <img id="room-bg" src="./j14-interior-scene-interactive.webp" width="1280" height="720" alt="Commercial sunlit interior room with glowing 635 nm laser rays and particle shimmer">
+            </div>
+            <canvas class="particle-canvas" id="p2d" width="1000" height="562"></canvas>
+            <svg class="room-svg" id="room-svg" viewBox="0 0 1000 562" role="img" aria-label="Photoreal layered laser geometry overlay">
+              <defs>
+                <filter id="redBloom" filterUnits="userSpaceOnUse" x="0" y="0" width="1000" height="562">
+                  <feGaussianBlur stdDeviation="4.8" result="b"/>
+                  <feMerge><feMergeNode in="b"/><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+                </filter>
+                <filter id="blueBloom" filterUnits="userSpaceOnUse" x="0" y="0" width="1000" height="562">
+                  <feGaussianBlur stdDeviation="3.2" result="b"/>
+                  <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+                </filter>
+                <linearGradient id="floorGrad" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0%" stop-color="#2260AB" stop-opacity="0.48"/><stop offset="100%" stop-color="#78A8D8" stop-opacity="0.18"/>
+                </linearGradient>
+                <linearGradient id="wallGrad" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0%" stop-color="#78A8D8" stop-opacity="0.26"/><stop offset="100%" stop-color="#2260AB" stop-opacity="0.08"/>
+                </linearGradient>
+                <linearGradient id="ceilGrad" x1="0" y1="0" x2="1" y2="0">
+                  <stop offset="0%" stop-color="#78A8D8" stop-opacity="0.22"/><stop offset="100%" stop-color="#2260AB" stop-opacity="0.10"/>
+                </linearGradient>
+              </defs>
+              <g id="ar-content"></g>
+            </svg>
+            <div class="stage-chip" id="stage-chip" data-en="Tap orange DIST on J14 or drag glowing red corner" data-zh="按左侧 J14 橙色 DIST 键，或直接拖动画面发光红点">Tap orange DIST on J14 or drag glowing red corner</div>
+          </div>
+        </div>
+
+        <!-- VIEW 2: ON-DEMAND LIGHTWEIGHT 3D SPACE + 3D GUANGYAN J14 DEVICE -->
+        <div class="stage-view" id="view-3d">
+          <div class="three-viewport" id="three-vp">
+            <canvas id="c3d" width="1000" height="562"></canvas>
+            <div class="stage-chip" data-en="Drag to Orbit · 3D GUANGYAN J14 + Live Laser Particles Inside Room" data-zh="单指拖拽 360° 旋转 · 3D 光衍 J14 实体与空间激光粒子实时联动">Drag to Orbit · 3D GUANGYAN J14 + Live Laser Particles Inside Room</div>
+          </div>
+          <div class="cam-bar">
+            <div class="cam-btns">
+              <button type="button" class="cam-btn active" data-cam="iso" data-en="Isometric Room" data-zh="工程等轴">Isometric Room</button>
+              <button type="button" class="cam-btn" data-cam="pov" data-en="POV Behind J14" data-zh="持机第一人称">POV Behind J14</button>
+              <button type="button" class="cam-btn" data-cam="top" data-en="Top Floor Plan" data-zh="俯视平面">Top Floor Plan</button>
+              <button type="button" class="cam-btn" data-cam="side" data-en="Side Elevation" data-zh="侧视倾角">Side Elevation</button>
+            </div>
+            <span class="cam-hud" id="cam-hud">ISO · YAW -34° · PITCH 21°</span>
+          </div>
+        </div>
+
+        <!-- VIEW 3: ON-DEMAND REAL DRIVE PRODUCT FILM (CLICK-TO-PLAY FACADE) -->
+        <div class="stage-view" id="view-film">
+          <div class="film-viewport" id="film-vp">
+            <div class="film-facade" id="film-facade" role="button" tabindex="0" aria-label="Play real 10-second GUANGYAN J14 film">
+              <img src="./j14-room-laser-action.webp" width="1344" height="756" alt="GUANGYAN J14 10-second carpentry precision film poster">
+              <span class="film-play-cta">▶ <span data-en="Load &amp; Play Real J14 10s Film" data-zh="点击按需播放 J14 10 秒实景片">Load &amp; Play Real J14 10s Film</span></span>
+              <span class="film-sub">Source: Drive J14-10s.mp4 (0 KB loaded until clicked · 0% deformation)</span>
+            </div>
+            <video id="real-video" controls playsinline loop preload="none" poster="./j14-room-laser-action.webp">
+              <source data-src="./j14-10s-demo.mp4" type="video/mp4">
+            </video>
+          </div>
+        </div>
+
+        <div class="step-bar">
+          <div id="step-msg"><strong>Click orange DIST on the J14</strong> to fire Shot 1 &amp; Shot 2, or switch to <strong>3D Room + 3D J14</strong> above!</div>
+          <div class="step-pills" id="step-pills"><span class="s-pill done">SHOT 1 · L</span><span class="s-pill done">SHOT 2 · W</span></div>
+        </div>
+
+        <div class="hud-row">
+          <div class="hud-box"><div class="hud-k" data-en="Mode" data-zh="当前模式">Mode</div><div class="hud-v blue" id="hud-mode">AREA (L×W)</div></div>
+          <div class="hud-box"><div class="hud-k" data-en="Live Output" data-zh="实时读数">Live Output</div><div class="hud-v laser" id="hud-val">20.80 m²</div></div>
+          <div class="hud-box"><div class="hud-k" id="hud-k3" data-en="Geometry" data-zh="空间尺寸">Geometry</div><div class="hud-v" id="hud-v3">5.20 × 4.00 m</div></div>
+          <div class="hud-box"><div class="hud-k" id="hud-k4" data-en="Engine Layer" data-zh="当前渲染层">Engine Layer</div><div class="hud-v blue" id="hud-v4">2D + Particles</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="arch-band">
+  <div class="wrap">
+    <div class="orange-dash"></div>
+    <h2 style="font-family:var(--font-display);font-size:clamp(20px,2.2vw,26px);margin:0 0 6px" data-en="How This Progressive Stack Keeps iguangyan.com Fast &amp; Unforgettable" data-zh="为什么这套「默认 2D + 按需 3D 与视频」架构既极速又酷炫">How This Progressive Stack Keeps iguangyan.com Fast &amp; Unforgettable</h2>
+    <div class="arch-grid">
+      <div class="arch-card rec">
+        <h3 data-en="Layer 1 (Default): Real Scene + SVG + Particles" data-zh="默认首屏：商业实景 + SVG + 激光粒子">Layer 1 (Default): Real Scene + SVG + Particles</h3>
+        <div class="arch-meta">~22 KB · 0 ms Blocking · SEO / GEO Friendly</div>
+        <p data-en="Visitors immediately press the real J14 keypad, see authentic 7-segment LCD feedback, and watch glowing 635 nm photon particles sweep across a real sunlit room." data-zh="访客打开网页秒进真实室内场景，亲手按 J14 物理四键、看 7 段码 LCD 实时反馈，体验发光红光粒子扫出面积与立体体积，零加载卡顿。">Visitors immediately press the real J14 keypad, see authentic 7-segment LCD feedback, and watch glowing 635&nbsp;nm photon particles sweep across a real sunlit room.</p>
+      </div>
+      <div class="arch-card">
+        <h3 data-en="Layer 2 (On-Demand): 3D Room + 3D J14" data-zh="按需启动：轻量 3D 房间 + 3D 真机一体">Layer 2 (On-Demand): 3D Room + 3D J14</h3>
+        <div class="arch-meta">~10 KB Pure 3D · 4 Camera Angles · Zero Three.js</div>
+        <p data-en="Only starts its 60 fps 3D loop when clicked. Includes a 3D machined GUANGYAN J14 that physically pivots inside the room, POV camera, top plan, and volumetric extrusion." data-zh="仅在用户点击进入 3D 时启动循环：包含会随激光方向实时转动的 3D 光衍 J14 实体、4 种工程视角一键切换、手势 360° 旋转与粒子激光体积挤出。">Only starts its 60&nbsp;fps 3D loop when clicked. Includes a 3D machined GUANGYAN J14 that pivots inside the room, POV camera, top plan, and volumetric extrusion.</p>
+      </div>
+      <div class="arch-card">
+        <h3 data-en="Layer 3 (On-Demand): Real Drive Films" data-zh="按需加载：云盘 0 变形商业实拍片">Layer 3 (On-Demand): Real Drive Films</h3>
+        <div class="arch-meta">0 KB Initial · J14-10s.mp4 &amp; J14-Reach15-EN.mp4</div>
+        <p data-en="Reuses your vetted zero-deformation J14 commercial clips behind a lightweight WebP poster facade—video bytes stream only when a buyer taps Play." data-zh="直接复用谷歌云盘里已审核的 0 变形 J14 商业片（J14-10s.mp4 / J14-Reach15-EN.mp4），通过 WebP 封面门面点击才拉流，不拖累网页评分。">Reuses your vetted zero-deformation J14 commercial clips behind a lightweight WebP poster facade—video bytes stream only when a buyer taps Play.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<script>
+(function(){
+  /* =========================================================
+     SHARED: LANG + WEB AUDIO PIEZO BEEP
+     ========================================================= */
+  let lang = 'en', soundOn = true, audioCtx = null;
+  function beep(freq = 2400, dur = 0.045){
+    if (!soundOn) return;
+    try {
+      if (!audioCtx) audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+      const o = audioCtx.createOscillator(), g = audioCtx.createGain();
+      o.type = 'square'; o.frequency.setValueAtTime(freq, audioCtx.currentTime);
+      g.gain.setValueAtTime(0.032, audioCtx.currentTime);
+      g.gain.exponentialRampToValueAtTime(0.0008, audioCtx.currentTime + dur);
+      o.connect(g); g.connect(audioCtx.destination);
+      o.start(); o.stop(audioCtx.currentTime + dur);
+    } catch(e){}
+  }
+
+  const btnSound = document.getElementById('btn-sound');
+  btnSound.addEventListener('click', () => {
+    soundOn = !soundOn;
+    btnSound.classList.toggle('on', soundOn);
+    btnSound.setAttribute('aria-pressed', soundOn ? 'true' : 'false');
+    document.getElementById('ico-spk').setAttribute('opacity', soundOn ? '1' : '0.14');
+    btnSound.textContent = lang === 'en' ? (soundOn ? 'Beep: ON' : 'Beep: OFF') : (soundOn ? '按键音：开' : '按键音：关');
+    if (soundOn) beep(2600, 0.05);
+  });
+  const btnLang = document.getElementById('btn-lang');
+  btnLang.addEventListener('click', () => {
+    lang = lang === 'en' ? 'zh' : 'en';
+    document.documentElement.lang = lang === 'en' ? 'en' : 'zh-CN';
+    document.querySelectorAll('[data-en]').forEach(el => { el.textContent = el.getAttribute(lang === 'en' ? 'data-en' : 'data-zh'); });
+    btnLang.textContent = lang === 'en' ? '中文' : 'EN';
+    btnSound.textContent = lang === 'en' ? (soundOn ? 'Beep: ON' : 'Beep: OFF') : (soundOn ? '按键音：开' : '按键音：关');
+    render2DAndLCD();
+  });
+
+  /* =========================================================
+     TRUE 7-SEGMENT LCD ENGINE
+     ========================================================= */
+  const SEG_MAP = {'0':'abcdef','1':'bc','2':'abged','3':'abgcd','4':'fgbc','5':'afgcd','6':'afedcg','7':'abc','8':'abcdefg','9':'abfgcd','-':'g',' ':''};
+  const SEG_POLY = {
+    a:'3,1 19,1 16,4.5 6,4.5', b:'20,2.5 20,18.5 16.5,16 16.5,5.5', c:'20,21.5 20,37.5 16.5,34.5 16.5,24',
+    d:'3,39 19,39 16,35.5 6,35.5', e:'2,21.5 5.5,24 5.5,34.5 2,37.5', f:'2,2.5 5.5,5.5 5.5,16 2,18.5',
+    g:'3.5,20 6,17.8 16,17.8 18.5,20 16,22.2 6,22.2'
+  };
+  function draw7Seg(gid, str, xRight, yTop, scale){
+    const g = document.getElementById(gid);
+    const tokens = [];
+    for (let i = 0; i < str.length; i++) {
+      if (str[i] === '.' && tokens.length) tokens[tokens.length - 1].dot = true;
+      else tokens.push({ch: str[i], dot: false});
+    }
+    const step = 26 * scale, startX = xRight - tokens.length * step;
+    let html = '';
+    tokens.forEach((tk, idx) => {
+      const lit = SEG_MAP[tk.ch] || '';
+      html += `<g transform="translate(${(startX + idx*step).toFixed(1)},${yTop}) scale(${scale})">`;
+      for (const k of ['a','b','c','d','e','f','g']) html += `<polygon points="${SEG_POLY[k]}" fill="#171A1E" opacity="${lit.includes(k)?0.94:0.065}"/>`;
+      if (tk.dot) html += `<rect x="21.5" y="34.5" width="3.8" height="4.2" fill="#171A1E" opacity="0.95"/>`;
+      html += `</g>`;
+    });
+    g.innerHTML = html;
+  }
+
+  /* =========================================================
+     MASTER SHARED STATE (DRIVES LCD + 2D PARTICLES + LAZY 3D)
+     ========================================================= */
+  let activeEng = '2d'; // 2d | 3d | film
+  let unit = 'm', datum = 'REAR', wifiOn = false, blOn = true;
+  let mode = 'area';    // area | volume | live | pyth | horiz
+  let step = 2;         // start Area fully mapped so user immediately sees glowing realism!
+  let demoTimer = null;
+
+  let aimX = 770, aimY = 186;
+  let lockedHist = [4.820, 5.140, 6.000];
+  let areaWFrac = 0.78;
+  let volHFrac = 0.80;
+  let pythTopY = 118;
+  let activeBeams2D = []; // [[x1,y1,x2,y2], ...] for animated photon particles!
+  let liveDisplayStr = '20.80 m²';
+
+  function fmt(v, pow){
+    if (pow === 2) return unit === 'm' ? {n:v.toFixed(2), u:'m²'} : {n:(v*10.7639).toFixed(1), u:'ft²'};
+    if (pow === 3) return unit === 'm' ? {n:v.toFixed(2), u:'m³'} : {n:(v*35.3147).toFixed(0), u:'ft³'};
+    if (unit === 'm') return {n:v.toFixed(3), u:'m'};
+    if (unit === 'ft') return {n:(v*3.28084).toFixed(2), u:'ft'};
+    return {n:(v*39.3701).toFixed(1), u:'in'};
+  }
+
+  function perspGrid(p1, p2, p3, p4, nx, nz){
+    let s = '';
+    const L = (a,b,t)=>[a[0]+(b[0]-a[0])*t, a[1]+(b[1]-a[1])*t];
+    for (let i=1;i<nx;i++){ const a=L(p1,p2,i/nx), b=L(p4,p3,i/nx); s+=`<line x1="${a[0].toFixed(1)}" y1="${a[1].toFixed(1)}" x2="${b[0].toFixed(1)}" y2="${b[1].toFixed(1)}" stroke="rgba(120,168,216,0.52)" stroke-width="1"/>`; }
+    for (let j=1;j<nz;j++){ const a=L(p1,p4,j/nz), b=L(p2,p3,j/nz); s+=`<line x1="${a[0].toFixed(1)}" y1="${a[1].toFixed(1)}" x2="${b[0].toFixed(1)}" y2="${b[1].toFixed(1)}" stroke="rgba(120,168,216,0.52)" stroke-width="1"/>`; }
+    return s;
+  }
+
+  function render2DAndLCD(){
+    document.getElementById('datum-arr').setAttribute('y1', datum==='REAR'?'66':'34');
+    document.getElementById('datum-tick').setAttribute('y1', datum==='REAR'?'66':'34');
+    document.getElementById('datum-tick').setAttribute('y2', datum==='REAR'?'66':'34');
+    document.getElementById('ico-wifi').setAttribute('opacity', wifiOn?'1':'0.14');
+    document.getElementById('lcd-svg').classList.toggle('bl-off', !blOn);
+
+    const ar = document.getElementById('ar-content');
+    activeBeams2D = [];
+    const dot = (x, y, drag=false) =>
+      `<g style="${drag?'cursor:grab':''}">
+        <circle cx="${x}" cy="${y}" r="18" fill="${drag?'rgba(255,43,43,0.18)':'transparent'}"/>
+        <circle cx="${x}" cy="${y}" r="9" fill="rgba(255,43,43,0.50)" class="dot-halo"/>
+        <circle cx="${x}" cy="${y}" r="5.5" fill="#FF2B2B" stroke="#FFFFFF" stroke-width="1.8" filter="url(#redBloom)"/>
+      </g>`;
+    const pill = (x, y, txt, bg='#14181D') => {
+      const w = Math.max(150, txt.length*8.4 + 22);
+      const cx = Math.max(w/2+10, Math.min(1000-w/2-10, x));
+      const cy = Math.max(24, Math.min(538, y));
+      return `<g transform="translate(${cx.toFixed(1)},${cy.toFixed(1)})"><rect x="${(-w/2).toFixed(1)}" y="-14" width="${w.toFixed(1)}" height="27" fill="${bg}" stroke="#78A8D8" stroke-width="1"/><text x="0" y="4" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="12.5" font-weight="700" fill="#FFFFFF">${txt}</text></g>`;
+    };
+
+    const u1 = fmt(1,1).u;
+    let r1='----', r2='----', r3='----', mainNum='0.000', mainU=u1, tiltStr='0.0°', icoSvg='', svg='';
+
+    if (mode === 'area') {
+      const L = 5.200, W = +(2.4 + areaWFrac*2.6).toFixed(3), A = L*W;
+      const depthY = Math.round(458 - areaWFrac*104), inset = Math.round(areaWFrac*140);
+      const p1=[198,458], p2=[802,458], p3=[802-inset,depthY], p4=[198+inset,depthY];
+      icoSvg = `<polygon points="8,46 36,46 44,24 16,24" fill="${step>=2?'rgba(34,96,171,0.32)':'none'}" stroke="#1A1D21" stroke-width="1.8"/>`+
+        (step===0?`<line x1="8" y1="46" x2="36" y2="46" stroke="#FF840C" stroke-width="3.2"/>`:step===1?`<line x1="36" y1="46" x2="44" y2="24" stroke="#FF840C" stroke-width="3.2"/>`:'');
+      if (step >= 2) {
+        svg += `<polygon points="${p1} ${p2} ${p3} ${p4}" fill="url(#floorGrad)"/>${perspGrid(p1,p2,p3,p4,6,4)}<polygon points="${p1} ${p2} ${p3} ${p4}" fill="none" stroke="#78A8D8" stroke-width="2" filter="url(#blueBloom)"/>`;
+      }
+      if (step === 0) {
+        svg += `<line x1="${p1[0]}" y1="${p1[1]}" x2="${p2[0]}" y2="${p2[1]}" stroke="rgba(255,132,12,0.85)" stroke-width="2.5" class="scan-edge"/>`;
+        svg += pill(500, 496, lang==='en'?'Tap DIST · Shot 1: Length L':'按 DIST · 第 1 枪测长度 L');
+      }
+      if (step >= 1) {
+        r1 = fmt(L,1).n; mainNum = r1;
+        activeBeams2D.push([p1[0],p1[1],p2[0],p2[1]]);
+        svg += `<line x1="${p1[0]}" y1="${p1[1]}" x2="${p2[0]}" y2="${p2[1]}" stroke="#FF2B2B" stroke-width="3.8" filter="url(#redBloom)"/>${dot(p2[0],p2[1])}${pill(500,496,`1·L = ${r1} ${u1}`)}`;
+      }
+      if (step >= 2) {
+        const fA = fmt(A,2); r2 = fmt(W,1).n; mainNum = fA.n; mainU = fA.u;
+        activeBeams2D.push([p2[0],p2[1],p3[0],p3[1]]);
+        svg += `<line x1="${p2[0]}" y1="${p2[1]}" x2="${p3[0]}" y2="${p3[1]}" stroke="#FF2B2B" stroke-width="3.8" filter="url(#redBloom)"/>${dot(p3[0],p3[1],true)}${pill(p3[0]+66,p3[1]-12,`↕ 2·W = ${r2} ${u1}`)}${pill(500,(458+depthY)/2,`AREA = ${fA.n} ${fA.u}`,'#2260AB')}`;
+      }
+      document.getElementById('step-msg').innerHTML = step < 2
+        ? (lang==='en'?`<strong>Shot ${step+1}/2:</strong> Tap orange <strong>DIST</strong> on the J14.`:`<strong>第 ${step+1}/2 步：</strong> 按左侧 J14 橙色 <strong>DIST</strong>。`)
+        : (lang==='en'?`<strong>Floor Area Locked (${mainNum} ${mainU})!</strong> Drag the far-right red dot ↕ to resize live, or switch to <strong>3D Room</strong>!`:`<strong>地面面积已铺展（${mainNum} ${mainU}）！</strong> 可拖动右后角红点实时改宽，或点击上方进入 <strong>3D 空间</strong>。`);
+      document.getElementById('step-pills').innerHTML = ['SHOT 1 · L','SHOT 2 · W'].map((t,i)=>`<span class="s-pill ${i<step?'done':(i===step?'next':'')}">${t}</span>`).join('');
+      document.getElementById('hud-mode').textContent = lang==='en'?'AREA (L×W)':'实景面积';
+      document.getElementById('hud-v3').textContent = `${fmt(L,1).n} × ${fmt(W,1).n} ${u1}`;
+      document.getElementById('k-dist').classList.toggle('pulse', step < 2);
+    } else if (mode === 'volume') {
+      const L=5.200, W=4.000, H=+(2.0 + volHFrac*1.6).toFixed(3), V=L*W*H;
+      const b1=[198,462], b2=[802,462], b3=[678,380], b4=[322,380];
+      const tFY = Math.round(462 - volHFrac*370), tBY = Math.round(380 - volHFrac*244);
+      const t1=[198,tFY], t2=[802,tFY], t3=[678,tBY], t4=[322,tBY];
+      icoSvg = `<rect x="8" y="24" width="24" height="24" fill="${step>=3?'rgba(34,96,171,0.3)':'none'}" stroke="#1A1D21" stroke-width="1.6"/><polygon points="8,24 18,14 42,14 32,24" fill="none" stroke="#1A1D21" stroke-width="1.4"/><line x1="42" y1="14" x2="42" y2="38" stroke="#1A1D21" stroke-width="1.4"/><line x1="32" y1="48" x2="42" y2="38" stroke="#1A1D21" stroke-width="1.4"/>`+
+        (step===0?`<line x1="8" y1="48" x2="32" y2="48" stroke="#FF840C" stroke-width="3.2"/>`:step===1?`<line x1="32" y1="48" x2="42" y2="38" stroke="#FF840C" stroke-width="3.2"/>`:step===2?`<line x1="8" y1="24" x2="8" y2="48" stroke="#FF840C" stroke-width="3.2"/>`:'');
+      if (step === 0) svg += `<line x1="${b1[0]}" y1="${b1[1]}" x2="${b2[0]}" y2="${b2[1]}" stroke="rgba(255,132,12,0.85)" stroke-width="2.5" class="scan-edge"/>${pill(500,500,lang==='en'?'Shot 1/3 · Tap DIST for L':'第 1/3 枪 · 按 DIST 测长 L')}`;
+      if (step >= 2) svg += `<polygon points="${b1} ${b2} ${b3} ${b4}" fill="url(#floorGrad)"/>${perspGrid(b1,b2,b3,b4,6,4)}`;
+      if (step >= 3) {
+        svg += `<polygon points="${b4} ${b3} ${t3} ${t4}" fill="url(#wallGrad)" stroke="rgba(120,168,216,0.55)" stroke-width="1.4"/>`;
+        svg += `<polygon points="${b1} ${b4} ${t4} ${t1}" fill="rgba(34,96,171,0.14)" stroke="rgba(120,168,216,0.45)" stroke-width="1.3"/>`;
+        svg += `<polygon points="${b2} ${b3} ${t3} ${t2}" fill="rgba(34,96,171,0.14)" stroke="rgba(120,168,216,0.45)" stroke-width="1.3"/>`;
+        svg += `<polygon points="${t1} ${t2} ${t3} ${t4}" fill="url(#ceilGrad)" stroke="#78A8D8" stroke-width="1.8" class="scan-edge"/>`;
+        svg += `<line x1="${b2[0]}" y1="${b2[1]}" x2="${t2[0]}" y2="${t2[1]}" stroke="#78A8D8" stroke-width="1.8"/>`;
+      }
+      if (step >= 1) { r1=fmt(L,1).n; mainNum=r1; activeBeams2D.push([b1[0],b1[1],b2[0],b2[1]]); svg += `<line x1="${b1[0]}" y1="${b1[1]}" x2="${b2[0]}" y2="${b2[1]}" stroke="#FF2B2B" stroke-width="3.6" filter="url(#redBloom)"/>${dot(b2[0],b2[1])}`; }
+      if (step >= 2) { r2=fmt(W,1).n; mainNum=r2; activeBeams2D.push([b2[0],b2[1],b3[0],b3[1]]); svg += `<line x1="${b2[0]}" y1="${b2[1]}" x2="${b3[0]}" y2="${b3[1]}" stroke="#FF2B2B" stroke-width="3.6" filter="url(#redBloom)"/>${dot(b3[0],b3[1])}`; }
+      if (step >= 3) {
+        const fV = fmt(V,3); r3=fmt(H,1).n; mainNum=fV.n; mainU=fV.u;
+        activeBeams2D.push([b1[0],b1[1],t1[0],t1[1]]);
+        svg += `<line x1="${b1[0]}" y1="${b1[1]}" x2="${t1[0]}" y2="${t1[1]}" stroke="#FF2B2B" stroke-width="3.8" filter="url(#redBloom)"/>${dot(t1[0],t1[1],true)}${pill(t1[0]+78,(b1[1]+t1[1])/2,`↕ 3·H = ${r3} ${u1}`)}${pill(500,(b3[1]+t3[1])/2,`3D VOLUME = ${fV.n} ${fV.u}`,'#2260AB')}`;
+      }
+      document.getElementById('step-msg').innerHTML = step < 3
+        ? (lang==='en'?`<strong>Shot ${step+1}/3:</strong> Tap orange <strong>DIST</strong> on J14.`:`<strong>第 ${step+1}/3 步：</strong> 按左侧 J14 橙色 <strong>DIST</strong>。`)
+        : (lang==='en'?`<strong>3D Volume Extruded (${mainNum} ${mainU})!</strong> Drag top-left red dot ↕ or open <strong>3D Room</strong> to orbit!`:`<strong>立体体积已挤出（${mainNum} ${mainU}）！</strong> 拖动左上角红点改层高，或切到 <strong>3D 空间</strong> 360° 旋转查看。`);
+      document.getElementById('step-pills').innerHTML = ['SHOT 1 · L','SHOT 2 · W','SHOT 3 · H'].map((t,i)=>`<span class="s-pill ${i<step?'done':(i===step?'next':'')}">${t}</span>`).join('');
+      document.getElementById('hud-mode').textContent = lang==='en'?'3D VOLUME':'立体体积';
+      document.getElementById('hud-v3').textContent = `${fmt(L,1).n}×${fmt(W,1).n}×${fmt(H,1).n}`;
+      document.getElementById('k-dist').classList.toggle('pulse', step < 3);
+    } else if (mode === 'live') {
+      const ox=108, oy=326, dx=Math.max(120, aimX-ox), dy=oy-aimY;
+      const horizM = (dx/760)*6.8 + (datum==='REAR'?0.115:0), rad = Math.atan2(dy, dx), deg = rad*180/Math.PI;
+      const slantM = horizM/Math.cos(rad), errMm = (slantM-horizM)*1000;
+      tiltStr = `${deg>=0?'+':''}${deg.toFixed(1)}°`;
+      icoSvg = `<line x1="6" y1="44" x2="40" y2="18" stroke="#FF840C" stroke-width="2.6"/><line x1="6" y1="44" x2="40" y2="44" stroke="#2260AB" stroke-width="2.6" stroke-dasharray="3 2"/>`;
+      r1=fmt(lockedHist[0],1).n; r2=fmt(lockedHist[1],1).n; r3=fmt(lockedHist[2],1).n;
+      const fS=fmt(slantM,1), fH=fmt(horizM,1); mainNum=fS.n; mainU=fS.u;
+      activeBeams2D.push([ox,oy,aimX,aimY]);
+      svg += `<polygon points="${ox},${oy} ${aimX},${oy} ${aimX},${aimY}" fill="rgba(34,96,171,0.22)"/>`;
+      svg += `<line x1="${ox}" y1="${oy}" x2="${aimX}" y2="${oy}" stroke="#78A8D8" stroke-width="2.8" stroke-dasharray="8 5" filter="url(#blueBloom)"/>`;
+      svg += `<line x1="${aimX}" y1="${oy}" x2="${aimX}" y2="${aimY}" stroke="#78A8D8" stroke-width="2"/>`;
+      svg += `<line x1="${ox}" y1="${oy}" x2="${aimX}" y2="${aimY}" stroke="#FF2B2B" stroke-width="3.6" filter="url(#redBloom)"/>`;
+      svg += `<circle cx="${ox}" cy="${oy}" r="6" fill="#FF840C" stroke="#FFFFFF" stroke-width="2"/>${dot(aimX,aimY,true)}`;
+      svg += pill((ox+aimX)/2, (oy+aimY)/2-22, `Slant ${fS.n} ${fS.u} (${tiltStr})`) + pill((ox+aimX)/2, oy+24, `Auto-Horiz ${fH.n} ${fH.u}`, '#2260AB');
+      document.getElementById('step-msg').innerHTML = lang==='en'?'<strong>Live Drag:</strong> Move the glowing red dot anywhere across the room photo; tap <strong>DIST</strong> to lock into LCD history.':'<strong>实景直拖：</strong> 拖动发光红点在房间内自由瞄准，按 <strong>DIST</strong> 锁定至左侧历史行。';
+      document.getElementById('step-pills').innerHTML = `<span class="s-pill next">DRAG RED DOT</span><span class="s-pill done">TAP DIST TO LOCK</span>`;
+      document.getElementById('hud-mode').textContent = lang==='en'?'LIVE DRAG':'自由指拖';
+      document.getElementById('hud-v3').textContent = `${tiltStr} · +${errMm.toFixed(0)} mm`;
+      document.getElementById('k-dist').classList.remove('pulse');
+    } else if (mode === 'pyth') {
+      const b=4.000, h=+(1.6+(424-pythTopY)/306*2.2).toFixed(3), c=Math.hypot(b,h);
+      tiltStr = `+${(Math.atan2(h,b)*180/Math.PI).toFixed(1)}°`;
+      icoSvg = `<polygon points="8,48 40,48 40,14" fill="none" stroke="#1A1D21" stroke-width="1.6"/>`+(step===0?`<line x1="8" y1="48" x2="40" y2="14" stroke="#FF840C" stroke-width="3.2"/>`:step===1?`<line x1="8" y1="48" x2="40" y2="48" stroke="#FF840C" stroke-width="3.2"/>`:`<line x1="40" y1="14" x2="40" y2="48" stroke="#2260AB" stroke-width="3.4"/>`);
+      if (step >= 2) svg += `<polygon points="156,424 776,424 776,${pythTopY}" fill="rgba(34,96,171,0.24)"/><rect x="756" y="404" width="20" height="20" fill="none" stroke="#FFFFFF" stroke-width="1.8"/>`;
+      if (step === 0) svg += `<line x1="156" y1="424" x2="776" y2="${pythTopY}" stroke="rgba(255,132,12,0.85)" stroke-width="2.5" class="scan-edge"/>${pill(466,250,lang==='en'?'Shot 1/2 · Shoot Slant c':'第 1/2 枪 · 测斜边 c')}`;
+      if (step >= 1) { r1=fmt(c,1).n; mainNum=r1; activeBeams2D.push([156,424,776,pythTopY]); svg += `<line x1="156" y1="424" x2="776" y2="${pythTopY}" stroke="#FF2B2B" stroke-width="3.8" filter="url(#redBloom)"/>${dot(776,pythTopY,true)}${pill(430,(424+pythTopY)/2-22,`1·c = ${r1} ${u1}`)}`; }
+      if (step >= 2) { r2=fmt(b,1).n; mainNum=fmt(h,1).n; activeBeams2D.push([156,424,776,424]); svg += `<line x1="156" y1="424" x2="776" y2="424" stroke="#FF2B2B" stroke-width="3.6" filter="url(#redBloom)"/><line x1="776" y1="${pythTopY}" x2="776" y2="424" stroke="#78A8D8" stroke-width="4" filter="url(#blueBloom)"/>${dot(776,424)}${pill(466,460,`2·b = ${r2} ${u1}`)}${pill(776,(424+pythTopY)/2,`↕ h = ${mainNum} ${u1}`,'#2260AB')}`; }
+      document.getElementById('step-msg').innerHTML = step<2?(lang==='en'?`<strong>Shot ${step+1}/2:</strong> Press DIST on J14.`:`<strong>第 ${step+1}/2 步：</strong> 按 DIST。`):(lang==='en'?`<strong>Vertical Height Solved (${mainNum} ${u1})!</strong> Drag top-right red dot ↕.`:`<strong>垂高已解算（${mainNum} ${u1}）！</strong> 可拖动右上角红点改高度。`);
+      document.getElementById('step-pills').innerHTML = ['SHOT 1 · c','SHOT 2 · b'].map((t,i)=>`<span class="s-pill ${i<step?'done':(i===step?'next':'')}">${t}</span>`).join('');
+      document.getElementById('hud-mode').textContent = lang==='en'?'PYTHAGOREAN':'墙角勾股';
+      document.getElementById('hud-v3').textContent = `c=${fmt(c,1).n} b=${fmt(b,1).n}`;
+      document.getElementById('k-dist').classList.toggle('pulse', step < 2);
+    } else if (mode === 'horiz') {
+      const slant=8.500, deg=22.0, horiz=slant*Math.cos(deg*Math.PI/180); tiltStr='+22.0°';
+      icoSvg = `<line x1="8" y1="46" x2="40" y2="16" stroke="#FF840C" stroke-width="2.6"/><line x1="8" y1="46" x2="40" y2="46" stroke="#2260AB" stroke-width="3" stroke-dasharray="3 2"/>`;
+      if (step === 0) svg += `<line x1="120" y1="364" x2="862" y2="148" stroke="rgba(255,132,12,0.85)" stroke-width="2.5" class="scan-edge"/>${pill(490,224,lang==='en'?'1 Shot Over Sofa · Tap DIST':'1 枪越过沙发 · 按 DIST')}`;
+      else {
+        r1=fmt(slant,1).n; mainNum=fmt(horiz,1).n; activeBeams2D.push([120,364,862,148]);
+        svg += `<polygon points="120,364 862,364 862,148" fill="rgba(34,96,171,0.22)"/><line x1="120" y1="364" x2="862" y2="364" stroke="#78A8D8" stroke-width="3.8" stroke-dasharray="10 5" filter="url(#blueBloom)"/><line x1="120" y1="364" x2="862" y2="148" stroke="#FF2B2B" stroke-width="3.8" filter="url(#redBloom)"/>${dot(862,148)}${pill(490,212,`Slant ${r1} ${u1} @ +22°`)}${pill(490,404,`Auto-Horiz = ${mainNum} ${u1}`,'#2260AB')}`;
+      }
+      document.getElementById('step-msg').innerHTML = step===0?(lang==='en'?'<strong>1 Shot Over Sofa:</strong> Press orange <strong>DIST</strong>.':'<strong>1 枪越过沙发：</strong> 按橙色 <strong>DIST</strong>。'):(lang==='en'?`<strong>True Horizontal Locked (${mainNum} ${u1})!</strong> Electronic tilt removed +619 mm slope excess.`:`<strong>真水平已锁定（${mainNum} ${u1}）！</strong> 电子倾角自动扣除斜边余量。`);
+      document.getElementById('step-pills').innerHTML = `<span class="s-pill ${step?'done':'next'}">1 SHOT · OVER SOFA</span>`;
+      document.getElementById('hud-mode').textContent = lang==='en'?'AUTO-HORIZ':'自动水平';
+      document.getElementById('hud-v3').textContent = `${fmt(slant,1).n} ${u1} @ 22°`;
+      document.getElementById('k-dist').classList.toggle('pulse', step === 0);
+    }
+
+    liveDisplayStr = `${mainNum} ${mainU}`;
+    document.getElementById('hud-val').textContent = liveDisplayStr;
+    document.getElementById('lcd-tilt').textContent = tiltStr;
+    document.getElementById('lcd-mode-ico').innerHTML = icoSvg;
+    document.getElementById('u-1').textContent = r1==='----'?'':u1;
+    document.getElementById('u-2').textContent = r2==='----'?'':u1;
+    document.getElementById('u-3').textContent = r3==='----'?'':u1;
+    document.getElementById('u-m').textContent = mainU;
+    draw7Seg('seg-1', r1, 192, 56, 0.78);
+    draw7Seg('seg-2', r2, 192, 102, 0.78);
+    draw7Seg('seg-3', r3, 192, 148, 0.78);
+    draw7Seg('seg-main', mainNum, 190, 200, 1.32);
+    ar.innerHTML = svg;
+  }
+
+  /* =========================================================
+     2D PHOTON LASER PARTICLE SHIMMER (ULTRA-LIGHT 60 FPS)
+     ========================================================= */
+  const p2d = document.getElementById('p2d'), pctx = p2d.getContext('2d');
+  const motes = Array.from({length: 36}, (_, i) => ({ t: i / 36, spd: 0.006 + (i % 5) * 0.002, off: (i % 7 - 3) * 1.6, sz: 1.4 + (i % 3) * 0.7 }));
+  function tickParticles2D(){
+    if (activeEng === '2d') {
+      pctx.clearRect(0, 0, 1000, 562);
+      if (activeBeams2D.length) {
+        motes.forEach((m, idx) => {
+          m.t = (m.t + m.spd) % 1;
+          const b = activeBeams2D[idx % activeBeams2D.length];
+          const x = b[0] + (b[2] - b[0]) * m.t;
+          const y = b[1] + (b[3] - b[1]) * m.t + Math.sin(m.t * 14 + idx) * m.off;
+          pctx.save();
+          pctx.fillStyle = idx % 4 === 0 ? 'rgba(255,255,255,0.92)' : 'rgba(255,70,50,0.85)';
+          pctx.shadowColor = '#FF2B2B'; pctx.shadowBlur = 8;
+          pctx.beginPath(); pctx.arc(x, y, m.sz, 0, Math.PI * 2); pctx.fill();
+          pctx.restore();
+        });
+      }
+    }
+    requestAnimationFrame(tickParticles2D);
+  }
+  requestAnimationFrame(tickParticles2D);
+
+  /* =========================================================
+     DIRECT TOUCH DRAGGING + PARALLAX IN 2D STAGE
+     ========================================================= */
+  const roomSvg = document.getElementById('room-svg'), roomBg = document.getElementById('room-bg');
+  let dragging2D = false;
+  function toSvg(e){
+    const r = roomSvg.getBoundingClientRect();
+    return { x: Math.max(20, Math.min(980, ((e.clientX-r.left)/r.width)*1000)), y: Math.max(20, Math.min(542, ((e.clientY-r.top)/r.height)*562)), nx: ((e.clientX-r.left)/r.width-0.5)*2, ny: ((e.clientY-r.top)/r.height-0.5)*2 };
+  }
+  function applyDrag2D(pt){
+    roomBg.style.transform = `translate(${(-pt.nx*9).toFixed(1)}px,${(-pt.ny*5).toFixed(1)}px) scale(1.015)`;
+    if (mode === 'live') { aimX = Math.max(230, Math.min(920, pt.x)); aimY = Math.max(58, Math.min(480, pt.y)); render2DAndLCD(); }
+    else if (mode === 'area' && step >= 2) { areaWFrac = Math.max(0.32, Math.min(1.0, (458-pt.y)/104)); render2DAndLCD(); }
+    else if (mode === 'volume' && step >= 3) { volHFrac = Math.max(0.38, Math.min(1.0, (462-pt.y)/370)); render2DAndLCD(); }
+    else if (mode === 'pyth' && step >= 1) { pythTopY = Math.max(72, Math.min(270, pt.y)); render2DAndLCD(); }
+  }
+  roomSvg.addEventListener('pointerdown', e => {
+    dragging2D = true; roomSvg.setPointerCapture(e.pointerId);
+    if (mode==='area' && step<2) step=2; if (mode==='volume' && step<3) step=3; if (mode==='pyth' && step<2) step=2;
+    applyDrag2D(toSvg(e));
+  });
+  roomSvg.addEventListener('pointermove', e => {
+    const pt = toSvg(e);
+    if (dragging2D) applyDrag2D(pt);
+    else roomBg.style.transform = `translate(${(-pt.nx*5).toFixed(1)}px,${(-pt.ny*3).toFixed(1)}px)`;
+  });
+  roomSvg.addEventListener('pointerup', () => { dragging2D = false; });
+  roomSvg.addEventListener('pointercancel', () => { dragging2D = false; });
+
+  /* =========================================================
+     LAYER 2 (ON-DEMAND): LIGHTWEIGHT 3D ROOM + 3D GUANGYAN J14
+     Zero Three.js Bloat · Starts ONLY when user clicks 3D Tab!
+     ========================================================= */
+  let engine3DStarted = false;
+  const c3d = document.getElementById('c3d'), g3 = c3d.getContext('2d');
+  let yaw = -0.58, pitch = 0.36, targetYaw = -0.58, targetPitch = 0.36, camDist = 9.0, targetDist = 9.0;
+  let camLabel = 'ISO', drag3D = false, lx3 = 0, ly3 = 0, scanT = 0;
+  const p3Motes = Array.from({length: 28}, (_, i) => ({t: i/28, s: 0.008 + (i%4)*0.002}));
+
+  function proj3(x, y, z){
+    const cy = Math.cos(yaw), sy = Math.sin(yaw), cp = Math.cos(pitch), sp = Math.sin(pitch);
+    const rx = x*cy - z*sy, rz = x*sy + z*cy;
+    const ry = y*cp - rz*sp, fz = Math.max(1.2, y*sp + rz*cp + camDist);
+    const fov = Math.min(c3d.width, c3d.height) * 1.15;
+    return [c3d.width*0.5 + (rx/fz)*fov, c3d.height*0.56 - (ry/fz)*fov, fz];
+  }
+  function poly3(pts, fill, stroke, w=1.4){
+    const ps = pts.map(p => proj3(...p));
+    g3.save(); g3.beginPath();
+    ps.forEach((p,i)=> i?g3.lineTo(p[0],p[1]):g3.moveTo(p[0],p[1]));
+    g3.closePath();
+    if (fill){ g3.fillStyle=fill; g3.fill(); }
+    if (stroke){ g3.strokeStyle=stroke; g3.lineWidth=w; g3.stroke(); }
+    g3.restore();
+  }
+  function line3(a, b, col, w=1.5, dash=[]){
+    const p1=proj3(...a), p2=proj3(...b);
+    g3.save(); g3.strokeStyle=col; g3.lineWidth=w; g3.setLineDash(dash);
+    g3.beginPath(); g3.moveTo(p1[0],p1[1]); g3.lineTo(p2[0],p2[1]); g3.stroke(); g3.restore();
+  }
+  function laser3WithParticles(a, b, lbl){
+    const p1=proj3(...a), p2=proj3(...b);
+    g3.save();
+    g3.shadowColor='#FF2B2B'; g3.shadowBlur=16; g3.strokeStyle='#FF3636'; g3.lineWidth=3.2;
+    g3.beginPath(); g3.moveTo(p1[0],p1[1]); g3.lineTo(p2[0],p2[1]); g3.stroke();
+    // Target impact halo
+    g3.fillStyle='#FFFFFF'; g3.beginPath(); g3.arc(p2[0],p2[1],4.2,0,Math.PI*2); g3.fill();
+    g3.restore();
+    // Traveling glowing photons along 3D laser beam
+    p3Motes.forEach((m, i) => {
+      if (i % 3 !== 0) return;
+      const t = (m.t + scanT * 1.5) % 1;
+      const mx = a[0]+(b[0]-a[0])*t, my = a[1]+(b[1]-a[1])*t, mz = a[2]+(b[2]-a[2])*t;
+      const mp = proj3(mx, my, mz);
+      g3.save(); g3.fillStyle='#FFFFFF'; g3.shadowColor='#FF2B2B'; g3.shadowBlur=8;
+      g3.beginPath(); g3.arc(mp[0], mp[1], 2.2, 0, Math.PI*2); g3.fill(); g3.restore();
+    });
+    if (lbl) {
+      const mx=(p1[0]+p2[0])/2, my=(p1[1]+p2[1])/2 - 14;
+      g3.save(); g3.font='700 12px IBM Plex Mono,monospace';
+      const tw = g3.measureText(lbl).width + 16;
+      g3.fillStyle='rgba(20,24,29,0.9)'; g3.fillRect(mx-tw/2, my-11, tw, 22);
+      g3.strokeStyle='#78A8D8'; g3.lineWidth=1; g3.strokeRect(mx-tw/2, my-11, tw, 22);
+      g3.fillStyle='#FFFFFF'; g3.textAlign='center'; g3.textBaseline='middle'; g3.fillText(lbl, mx, my);
+      g3.restore();
+    }
+  }
+
+  // Draw a true 3D Machined GUANGYAN J14 Instrument inside the 3D Room!
+  function draw3DJ14(pos, aimTarget){
+    const dx = aimTarget[0]-pos[0], dy = aimTarget[1]-pos[1], dz = aimTarget[2]-pos[2];
+    const hLen = Math.hypot(dx, dz) || 1;
+    const rotY = Math.atan2(dz, dx);
+    const tiltZ = Math.atan2(dy, hLen);
+    // Transform local J14 coordinates (length along +X: 0..0.72, width along Z: -0.17..0.17, thickness Y: 0..0.11)
+    const xf = (lx, ly, lz) => {
+      // Tilt around Z first
+      const tx = lx*Math.cos(tiltZ) - ly*Math.sin(tiltZ);
+      const ty = lx*Math.sin(tiltZ) + ly*Math.cos(tiltZ);
+      // Rotate yaw around Y
+      const wx = tx*Math.cos(rotY) - lz*Math.sin(rotY);
+      const wz = tx*Math.sin(rotY) + lz*Math.cos(rotY);
+      return [pos[0]+wx, pos[1]+ty, pos[2]+wz];
+    };
+    const L=0.78, W=0.19, T=0.12;
+    const v = [
+      xf(0,0,-W), xf(L,0,-W), xf(L,0,W), xf(0,0,W),
+      xf(0,T,-W), xf(L,T,-W), xf(L,T,W), xf(0,T,W)
+    ];
+    // Metallic brushed silver body sides
+    poly3([v[0],v[1],v[5],v[4]], '#8E949E', '#D8DEE6', 1.1);
+    poly3([v[3],v[2],v[6],v[7]], '#767C86', '#C8D0DC', 1.1);
+    poly3([v[1],v[2],v[6],v[5]], '#3C414A', '#9BA3AF', 1.1); // top lens face
+    poly3([v[4],v[5],v[6],v[7]], '#C6CBD2', '#FFFFFF', 1.3); // top aluminum deck
+    // Black glass bezel + glowing white LCD on top face!
+    poly3([xf(0.30,T+0.005,-W*0.82), xf(0.73,T+0.005,-W*0.82), xf(0.73,T+0.005,W*0.82), xf(0.30,T+0.005,W*0.82)], '#14181D', null);
+    poly3([xf(0.34,T+0.01,-W*0.68), xf(0.69,T+0.01,-W*0.68), xf(0.69,T+0.01,W*0.68), xf(0.34,T+0.01,W*0.68)], '#F4F7F3', '#78A8D8', 0.8);
+    // Glowing orange circular DIST button on lower panel!
+    const distPt = proj3(...xf(0.18, T+0.01, 0.05));
+    g3.save(); g3.fillStyle='#FF840C'; g3.strokeStyle='#14181D'; g3.lineWidth=1.5;
+    g3.beginPath(); g3.arc(distPt[0], distPt[1], 5.5, 0, Math.PI*2); g3.fill(); g3.stroke(); g3.restore();
+    // Red laser emitter point at tip of 3D J14
+    return xf(L, T*0.5, 0);
+  }
+
+  function render3DFrame(){
+    if (activeEng === '3d') {
+      const dpr = window.devicePixelRatio || 1;
+      const r = c3d.getBoundingClientRect();
+      if (r.width > 0 && (c3d.width !== Math.round(r.width*dpr) || c3d.height !== Math.round(r.height*dpr))) {
+        c3d.width = Math.round(r.width*dpr); c3d.height = Math.round(r.height*dpr);
+      }
+      yaw += (targetYaw - yaw) * 0.12;
+      pitch += (targetPitch - pitch) * 0.12;
+      camDist += (targetDist - camDist) * 0.12;
+      if (!drag3D && camLabel === 'ISO') targetYaw += 0.0018;
+      scanT = (scanT + 0.012) % 1;
+
+      const bg = g3.createRadialGradient(c3d.width*0.5, c3d.height*0.5, 40, c3d.width*0.5, c3d.height*0.5, c3d.width*0.7);
+      bg.addColorStop(0, '#1B2330'); bg.addColorStop(1, '#0A0D12');
+      g3.fillStyle = bg; g3.fillRect(0, 0, c3d.width, c3d.height);
+
+      const L=2.6, W=2.0, H=2.6, y0=-1.15, y1=y0+H;
+      // Architectural floor grid
+      for (let gx=-L; gx<=L+0.01; gx+=0.65) line3([gx,y0,-W],[gx,y0,W],'rgba(120,168,216,0.14)',1);
+      for (let gz=-W; gz<=W+0.01; gz+=0.666) line3([-L,y0,gz],[L,y0,gz],'rgba(120,168,216,0.14)',1);
+
+      // Room walls wireframe + sunlit window frame on back wall
+      const c = [[-L,y0,-W],[L,y0,-W],[L,y0,W],[-L,y0,W],[-L,y1,-W],[L,y1,-W],[L,y1,W],[-L,y1,W]];
+      [[0,1],[1,2],[2,3],[3,0],[4,5],[5,6],[6,7],[7,4],[0,4],[1,5],[2,6],[3,7]].forEach(([i,j])=>line3(c[i],c[j],'rgba(255,255,255,0.22)',1.2));
+      poly3([[-1.5,y0+0.4,-W],[1.5,y0+0.4,-W],[1.5,y1-0.3,-W],[-1.5,y1-0.3,-W]], 'rgba(120,168,216,0.08)', 'rgba(120,168,216,0.38)', 1.1);
+
+      // Sofa obstacle in middle of 3D room
+      poly3([[-0.7,y0,-0.6],[0.7,y0,-0.6],[0.7,y0+0.65,-0.6],[-0.7,y0+0.65,-0.6]], 'rgba(255,255,255,0.09)', 'rgba(255,255,255,0.28)', 1);
+      poly3([[-0.7,y0+0.65,-0.6],[0.7,y0+0.65,-0.6],[0.7,y0+0.65,0.5],[-0.7,y0+0.65,0.5]], 'rgba(255,255,255,0.12)', 'rgba(255,255,255,0.28)', 1);
+
+      // Synced 3D Measurement + Pivoting 3D GUANGYAN J14!
+      if (mode === 'area') {
+        const wEnd = -W + (2*W)*areaWFrac;
+        poly3([[-L,y0,-W],[L,y0,-W],[L,y0,wEnd],[-L,y0,wEnd]], 'rgba(34,96,171,0.36)', '#78A8D8', 1.8);
+        const tip = draw3DJ14([-L, y0, -W], [L, y0, -W]);
+        laser3WithParticles(tip, [L, y0, -W], `L = 5.20 m`);
+        laser3WithParticles([L, y0, -W], [L, y0, wEnd], `AREA ${liveDisplayStr}`);
+      } else if (mode === 'volume') {
+        const curY = y0 + H * volHFrac;
+        poly3([[-L,y0,-W],[L,y0,-W],[L,y0,W],[-L,y0,W]], 'rgba(34,96,171,0.34)', '#78A8D8', 1.6);
+        poly3([[-L,y0,-W],[L,y0,-W],[L,curY,-W],[-L,curY,-W]], 'rgba(120,168,216,0.13)', 'rgba(120,168,216,0.45)', 1.2);
+        poly3([[L,y0,-W],[L,y0,W],[L,curY,W],[L,curY,-W]], 'rgba(34,96,171,0.16)', 'rgba(120,168,216,0.45)', 1.2);
+        poly3([[-L,curY,-W],[L,curY,-W],[L,curY,W],[-L,curY,W]], 'rgba(120,168,216,0.18)', '#78A8D8', 1.6);
+        const tip = draw3DJ14([-L, y0, W], [-L, curY, W]);
+        laser3WithParticles([-L,y0,-W], [L,y0,-W], 'L = 5.20 m');
+        laser3WithParticles([L,y0,-W], [L,y0,W], 'W = 4.00 m');
+        laser3WithParticles(tip, [-L,curY,W], '');
+        const vpTop = proj3(0, curY + 0.12, 0);
+        g3.save(); g3.font='700 13px IBM Plex Mono,monospace';
+        const vt = `VOL ${liveDisplayStr}`, vw = g3.measureText(vt).width + 20;
+        g3.fillStyle='#2260AB'; g3.fillRect(vpTop[0]-vw/2, vpTop[1]-13, vw, 26);
+        g3.strokeStyle='#78A8D8'; g3.lineWidth=1.2; g3.strokeRect(vpTop[0]-vw/2, vpTop[1]-13, vw, 26);
+        g3.fillStyle='#FFFFFF'; g3.textAlign='center'; g3.textBaseline='middle'; g3.fillText(vt, vpTop[0], vpTop[1]);
+        g3.restore();
+      } else if (mode === 'pyth') {
+        poly3([[-L,y0,0],[L,y0,0],[L,y1,0]], 'rgba(34,96,171,0.30)', '#78A8D8', 1.5);
+        const tip = draw3DJ14([-L, y0, 0], [L, y1, 0]);
+        laser3WithParticles(tip, [L, y1, 0], '1·c = 5.00 m');
+        laser3WithParticles([-L, y0, 0], [L, y0, 0], '2·b = 4.00 m');
+        line3([L, y0, 0], [L, y1, 0], '#FF840C', 3.4);
+      } else {
+        const tgtY = mode === 'live' ? (y0 + (480 - aimY)/420 * H) : (y0 + 1.85);
+        poly3([[-L,y0,0],[L,y0,0],[L,tgtY,0]], 'rgba(34,96,171,0.26)', '#78A8D8', 1.4);
+        const tip = draw3DJ14([-L, y0, 0], [L, tgtY, 0]);
+        laser3WithParticles(tip, [L, tgtY, 0], liveDisplayStr);
+        line3([-L, y0, 0], [L, y0, 0], '#FF840C', 3, [8, 5]);
+      }
+      document.getElementById('cam-hud').textContent = `${camLabel} · YAW ${Math.round(yaw*57.3)}° · PITCH ${Math.round(pitch*57.3)}°`;
+    }
+    requestAnimationFrame(render3DFrame);
+  }
+
+  const vp3d = document.getElementById('three-vp');
+  vp3d.addEventListener('pointerdown', e => { drag3D=true; camLabel='FREE'; lx3=e.clientX; ly3=e.clientY; vp3d.setPointerCapture(e.pointerId); });
+  vp3d.addEventListener('pointermove', e => {
+    if (!drag3D) return;
+    targetYaw += (e.clientX - lx3) * 0.008;
+    targetPitch = Math.max(0.05, Math.min(1.42, targetPitch + (e.clientY - ly3) * 0.006));
+    lx3 = e.clientX; ly3 = e.clientY;
+  });
+  vp3d.addEventListener('pointerup', () => { drag3D=false; });
+  vp3d.addEventListener('pointercancel', () => { drag3D=false; });
+
+  const camPresets = {
+    iso:  { y: -0.58, p: 0.36, d: 9.0, lbl: 'ISO' },
+    pov:  { y: -1.32, p: 0.14, d: 6.8, lbl: 'POV' },
+    top:  { y:  0.00, p: 1.38, d: 9.8, lbl: 'TOP' },
+    side: { y:  0.00, p: 0.08, d: 9.2, lbl: 'SIDE' }
+  };
+  document.querySelectorAll('[data-cam]').forEach(b => b.addEventListener('click', () => {
+    beep(2300, 0.035);
+    const k = b.getAttribute('data-cam'), p = camPresets[k];
+    targetYaw = p.y; targetPitch = p.p; targetDist = p.d; camLabel = p.lbl;
+    document.querySelectorAll('[data-cam]').forEach(x => x.classList.toggle('active', x === b));
+  }));
+
+  /* =========================================================
+     LAYER 3 (ON-DEMAND): REAL FILM FACADE PLAYBACK
+     ========================================================= */
+  const filmVp = document.getElementById('film-vp'), filmFacade = document.getElementById('film-facade'), realVid = document.getElementById('real-video');
+  function startRealFilm(){
+    const srcEl = realVid.querySelector('source');
+    if (srcEl && srcEl.getAttribute('data-src') && !srcEl.getAttribute('src')) {
+      srcEl.setAttribute('src', srcEl.getAttribute('data-src'));
+      realVid.load();
+    }
+    filmVp.classList.add('playing');
+    realVid.play().catch(()=>{});
+  }
+  filmFacade.addEventListener('click', startRealFilm);
+  filmFacade.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); startRealFilm(); } });
+
+  /* =========================================================
+     PROGRESSIVE ENGINE SWITCHING + PHYSICAL KEY HANDLERS
+     ========================================================= */
+  document.querySelectorAll('[data-eng]').forEach(b => b.addEventListener('click', () => {
+    beep(2500, 0.04);
+    activeEng = b.getAttribute('data-eng');
+    document.querySelectorAll('[data-eng]').forEach(x => x.classList.toggle('active', x === b));
+    document.querySelectorAll('.stage-view').forEach(v => v.classList.remove('active'));
+    document.getElementById('view-' + activeEng).classList.add('active');
+    if (activeEng === '3d' && !engine3DStarted) { engine3DStarted = true; requestAnimationFrame(render3DFrame); }
+    const perfMap = {
+      '2d': 'Active: 2D Photoreal + SVG + Particles · ~22 KB',
+      '3d': 'Active: Lazy 3D Room + 3D J14 Device · ~10 KB',
+      'film': 'Active: On-Demand Real J14 10s Film · Click to Stream'
+    };
+    document.getElementById('perf-pill').textContent = perfMap[activeEng];
+    document.getElementById('hud-v4').textContent = activeEng === '2d' ? '2D + Particles' : (activeEng === '3d' ? '3D + J14 Model' : 'Real 10s Film');
+  }));
+
+  function flashKey(el){ el.classList.add('pressed'); setTimeout(()=>el.classList.remove('pressed'), 130); }
+  function fireBeam(){
+    const rig = document.getElementById('j14-rig'); rig.classList.add('firing');
+    document.getElementById('ico-laser').setAttribute('opacity','1');
+    setTimeout(()=>{ rig.classList.remove('firing'); document.getElementById('ico-laser').setAttribute('opacity','0.35'); }, 280);
+  }
+
+  const maxS = { area:2, volume:3, live:1, pyth:2, horiz:1 };
+  document.getElementById('k-dist').addEventListener('click', function(){
+    flashKey(this); fireBeam();
+    if (mode === 'live') {
+      const dx=Math.max(120,aimX-108), dy=326-aimY, hM=(dx/760)*6.8+(datum==='REAR'?0.115:0), sM=hM/Math.cos(Math.atan2(dy,dx));
+      lockedHist = [lockedHist[1], lockedHist[2], +sM.toFixed(3)]; beep(3000,0.06);
+    } else {
+      const lim = maxS[mode]; step = step >= lim ? 1 : step + 1;
+      beep(step >= lim ? 3100 : 2400, step >= lim ? 0.08 : 0.045);
+    }
+    document.getElementById('hw-title').textContent = `DIST · ${liveDisplayStr}`;
+    render2DAndLCD();
+  });
+  document.getElementById('k-clr').addEventListener('click', function(){ flashKey(this); beep(1600,0.05); step=Math.max(0,step-1); render2DAndLCD(); });
+  const mSeq = ['area','volume','live','pyth','horiz'];
+  function setMode(m){
+    clearInterval(demoTimer); mode=m; step = (m==='live') ? 1 : maxS[m];
+    document.querySelectorAll('[data-mode]').forEach(b=>b.classList.toggle('active', b.getAttribute('data-mode')===m));
+    render2DAndLCD();
+  }
+  document.getElementById('k-mode').addEventListener('click', function(){ flashKey(this); beep(2100,0.04); setMode(mSeq[(mSeq.indexOf(mode)+1)%mSeq.length]); });
+  document.querySelectorAll('[data-mode]').forEach(b=>b.addEventListener('click', ()=>{ beep(2100,0.03); setMode(b.getAttribute('data-mode')); }));
+  const uSeq = ['m','ft','in'];
+  function setUnit(u){ unit=u; document.querySelectorAll('[data-u]').forEach(b=>b.classList.toggle('active', b.getAttribute('data-u')===u)); render2DAndLCD(); }
+  document.getElementById('k-unit').addEventListener('click', function(){ flashKey(this); beep(2100,0.04); setUnit(uSeq[(uSeq.indexOf(unit)+1)%3]); });
+  document.querySelectorAll('[data-u]').forEach(b=>b.addEventListener('click', ()=>{ beep(2100,0.03); setUnit(b.getAttribute('data-u')); }));
+
+  document.getElementById('q-datum').addEventListener('click', function(){ beep(1900,0.05); datum=datum==='REAR'?'FRONT':'REAR'; this.classList.toggle('active',datum==='FRONT'); render2DAndLCD(); });
+  document.getElementById('q-wifi').addEventListener('click', function(){ beep(2800,0.06); wifiOn=!wifiOn; this.classList.toggle('active',wifiOn); render2DAndLCD(); });
+  document.getElementById('q-bl').addEventListener('click', function(){ beep(2000,0.03); blOn=!blOn; this.classList.toggle('active',!blOn); render2DAndLCD(); });
+  document.getElementById('q-reset').addEventListener('click', ()=>{ beep(1500,0.04); step=0; render2DAndLCD(); });
+  document.getElementById('btn-play').addEventListener('click', ()=>{
+    clearInterval(demoTimer);
+    if (mode === 'live') setMode('volume');
+    step = 0; render2DAndLCD();
+    const lim = maxS[mode];
+    demoTimer = setInterval(()=>{
+      if (step < lim) { fireBeam(); step++; beep(step>=lim?3100:2400,0.055); render2DAndLCD(); }
+      else clearInterval(demoTimer);
+    }, 640);
+  });
+
+  render2DAndLCD();
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,1527 @@
+/* ==========================================================================
+   GUANGYAN Official Product Page Master Stylesheet V2 — Brand Guidelines V3.0
+   Design DNA: DJI Enterprise × Leica DISTO De-Boxed Editorial Narrative
+   - Zero box-in-box borders: separation by surface tone, scale & hairlines
+   - Full-bleed negative-space photography with deterministic HTML typography
+   - Tokens: #2260AB (Brand Blue), #FF840C (Engineering Orange <=5%),
+             #F7F7F5 (Limestone), #FFFFFF (Stage White), #14181D (Deep Space)
+   - Strict 0px architectural corners, 12-col 1280px grid, overflow-x: clip
+   ========================================================================== */
+
+:root {
+  --gy-blue: #2260AB;
+  --gy-blue-hover: #1A4E8E;
+  --gy-blue-tint: #EEF4FA;
+  --gy-sky: #78A8D8;
+  --gy-orange: #FF840C;
+  --gy-paper: #F7F7F5;
+  --gy-hero-stone: #EAE8E3;
+  --gy-stage: #FFFFFF;
+  --gy-white: #FFFFFF;
+  --gy-dark: #14181D;
+  --gy-dark-surface: #1A2028;
+  --gy-dark-panel: #1C222A;
+  --gy-dark-line: #2C3540;
+  --gy-ink: #1E1E1E;
+  --gy-muted: #55595E;
+  --gy-line: #E2E0DA;
+  --gy-line-strong: #C9C6BE;
+  --gy-laser: #D92020;
+  --font-sans: "Inter", "Noto Sans SC", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-mono: "JetBrains Mono", "SFMono-Regular", ui-monospace, Menlo, Consolas, monospace;
+  --container: 1280px;
+}
+
+section[id] {
+  scroll-margin-top: 72px;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  border-radius: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  overflow-x: clip;
+  background: var(--gy-paper);
+  color: var(--gy-ink);
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  font-size: 16px;
+  line-height: 1.6;
+  color: var(--gy-ink);
+  background: var(--gy-stage);
+  -webkit-font-smoothing: antialiased;
+  overflow-x: clip;
+}
+
+img, svg {
+  display: block;
+  max-width: 100%;
+}
+
+a {
+  color: var(--gy-blue);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+button, input, select, textarea {
+  font-family: inherit;
+  border-radius: 0;
+}
+
+:focus-visible {
+  outline: 2px solid var(--gy-blue);
+  outline-offset: 2px;
+}
+
+.mono {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.container {
+  width: 100%;
+  max-width: var(--container);
+  margin: 0 auto;
+  padding: 0 32px;
+}
+
+/* ── Global Sticky Header (DJI Enterprise Clean Sub-Bar Style) ────────── */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 60;
+  background: rgba(255, 255, 255, 0.96);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--gy-line);
+}
+
+.header-inner {
+  max-width: var(--container);
+  margin: 0 auto;
+  padding: 0 32px;
+  height: 64px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.brand-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  text-decoration: none;
+  flex-shrink: 0;
+}
+
+.brand-link:hover {
+  text-decoration: none;
+}
+
+.brand-logo {
+  height: 32px;
+  width: auto;
+}
+
+.brand-divider {
+  width: 1px;
+  height: 18px;
+  background: var(--gy-line-strong);
+}
+
+.brand-model {
+  font-family: var(--font-mono);
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--gy-ink);
+}
+
+.header-nav {
+  display: flex;
+  align-items: center;
+  gap: 26px;
+}
+
+.header-nav a {
+  font-size: 13.5px;
+  font-weight: 500;
+  color: var(--gy-muted);
+  white-space: nowrap;
+  transition: color 0.15s ease;
+}
+
+.header-nav a:hover {
+  color: var(--gy-ink);
+  text-decoration: none;
+}
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+.btn-lang {
+  height: 34px;
+  padding: 0 11px;
+  background: transparent;
+  border: 1px solid var(--gy-line-strong);
+  color: var(--gy-ink);
+  font-size: 12.5px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.btn-lang:hover {
+  border-color: var(--gy-blue);
+  color: var(--gy-blue);
+}
+
+.btn-header-rfq {
+  height: 34px;
+  padding: 0 15px;
+  display: inline-flex;
+  align-items: center;
+  background: var(--gy-dark);
+  color: #FFFFFF;
+  font-size: 12.5px;
+  font-weight: 600;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.btn-header-rfq:hover {
+  background: var(--gy-blue);
+  text-decoration: none;
+}
+
+/* ── ACT 1 · FULL-BLEED LIMESTONE HERO (ZERO NESTED BOXES!) ───────────── */
+.hero-stage {
+  position: relative;
+  background: var(--gy-hero-stone);
+  overflow: hidden;
+}
+
+/* Desktop: height-locked natural aspect ratio anchored right inside max-1680px stage so 1440px/1920px/4K NEVER crops top/bottom of J14 */
+.hero-canvas-media {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  justify-content: flex-end;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.hero-canvas-media img {
+  height: 100%;
+  width: auto;
+  max-width: none;
+  object-fit: contain;
+}
+
+/* Feather ONLY the left seam of the studio image into #EAE8E3 — zero haze on right-hand J14 */
+.hero-canvas-media::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    90deg,
+    #EAE8E3 0%,
+    #EAE8E3 36%,
+    rgba(234, 232, 227, 0.92) 45%,
+    rgba(234, 232, 227, 0.22) 55%,
+    rgba(234, 232, 227, 0) 63%
+  );
+}
+
+.hero-inner {
+  position: relative;
+  z-index: 2;
+  min-height: clamp(580px, 74vh, 720px);
+  padding-top: 28px;
+  padding-bottom: 56px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.breadcrumb-list {
+  list-style: none;
+  margin: 0 0 28px;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  font-size: 12.5px;
+  color: var(--gy-muted);
+}
+
+.breadcrumb-list a {
+  color: var(--gy-muted);
+}
+
+.breadcrumb-list a:hover {
+  color: var(--gy-ink);
+}
+
+.hero-copy {
+  max-width: 560px;
+}
+
+.hero-h1 {
+  margin: 0 0 14px;
+  font-size: clamp(36px, 3.8vw, 52px);
+  font-weight: 700;
+  line-height: 1.08;
+  letter-spacing: -0.028em;
+  color: var(--gy-ink);
+}
+
+.hero-answer {
+  margin: 0 0 22px;
+  font-size: 15.5px;
+  line-height: 1.62;
+  color: #2B2E33;
+}
+
+/* Frameless Hairline Metric Strip (Zero Box!) */
+.hero-metrics {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px 28px;
+  padding: 14px 0;
+  border-top: 1px solid rgba(30, 30, 30, 0.14);
+  border-bottom: 1px solid rgba(30, 30, 30, 0.14);
+  margin-bottom: 22px;
+}
+
+.hero-metric-val {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--gy-ink);
+  line-height: 1.25;
+}
+
+.hero-metric-lbl {
+  margin-top: 2px;
+  font-size: 12px;
+  color: var(--gy-muted);
+}
+
+/* Frameless Architectural SKU Configurator (Zero Nested White Box!) */
+.sku-panel {
+  margin-bottom: 24px;
+}
+
+.sku-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.sku-row-lbl {
+  width: 64px;
+  flex-shrink: 0;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--gy-muted);
+}
+
+.sku-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.sku-opt {
+  padding: 7px 12px;
+  background: rgba(255, 255, 255, 0.56);
+  border: none;
+  border-bottom: 2px solid rgba(30, 30, 30, 0.15);
+  color: var(--gy-ink);
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: baseline;
+  gap: 6px;
+  transition: background 0.14s ease, border-color 0.14s ease;
+}
+
+.sku-opt:hover {
+  background: rgba(255, 255, 255, 0.92);
+  border-bottom-color: var(--gy-ink);
+}
+
+.sku-opt.active {
+  background: #FFFFFF;
+  border-bottom-color: var(--gy-orange);
+  color: var(--gy-blue);
+}
+
+.sku-opt-sub {
+  font-size: 11px;
+  font-weight: 500;
+  color: var(--gy-muted);
+}
+
+.sku-opt.active .sku-opt-sub {
+  color: var(--gy-ink);
+}
+
+.sku-summary-line {
+  margin-top: 12px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 6px 14px;
+}
+
+.sku-code {
+  font-family: var(--font-mono);
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--gy-ink);
+}
+
+.sku-code-dot {
+  display: inline-block;
+  width: 7px;
+  height: 7px;
+  background: var(--gy-orange);
+  margin-right: 7px;
+  vertical-align: middle;
+}
+
+.sku-summary-desc {
+  font-size: 13px;
+  color: var(--gy-muted);
+}
+
+.hero-cta-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 18px;
+}
+
+/* Single Primary CTA per screen (#2260AB) */
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  height: 46px;
+  padding: 0 26px;
+  background: var(--gy-blue);
+  color: #FFFFFF;
+  border: 1px solid var(--gy-blue);
+  font-size: 14.5px;
+  font-weight: 600;
+  cursor: pointer;
+  text-decoration: none;
+  transition: background 0.15s ease;
+}
+
+.btn-primary:hover {
+  background: var(--gy-blue-hover);
+  border-color: var(--gy-blue-hover);
+  text-decoration: none;
+}
+
+.hero-text-link {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--gy-ink);
+  border-bottom: 1px solid var(--gy-ink);
+  padding-bottom: 2px;
+  text-decoration: none;
+}
+
+.hero-text-link:hover {
+  color: var(--gy-blue);
+  border-bottom-color: var(--gy-blue);
+  text-decoration: none;
+}
+
+/* ── ACT 2 · CINEMATIC 3-BEAT EDITORIAL NARRATIVE (TEXT INSIDE PHOTOS!) ─ */
+.story-band {
+  background: var(--gy-stage);
+}
+
+/* Full-bleed photographic editorial spreads where typography sits in the photo's quiet space */
+.story-spread {
+  position: relative;
+  min-height: 540px;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  background: #F2F0EC;
+}
+
+.story-spread:nth-of-type(2) {
+  background: #EFECE6;
+}
+
+.story-spread + .story-spread {
+  border-top: 1px solid rgba(30, 30, 30, 0.08);
+}
+
+.story-spread-bg {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  justify-content: flex-end;
+  z-index: 1;
+}
+
+.story-spread-bg img {
+  height: 100%;
+  width: auto;
+  max-width: none;
+  object-fit: contain;
+}
+
+/* Smooth tone scrim strictly over the left negative-space seam — zero clipping or haze on J14 */
+.story-spread-bg.scrim-light::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    90deg,
+    #F2F0EC 0%,
+    #F2F0EC 36%,
+    rgba(242, 240, 236, 0.88) 46%,
+    rgba(242, 240, 236, 0.22) 56%,
+    rgba(242, 240, 236, 0) 64%
+  );
+}
+
+.story-spread-bg.scrim-warm::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    90deg,
+    #EFECE6 0%,
+    #EFECE6 35%,
+    rgba(239, 236, 230, 0.90) 45%,
+    rgba(239, 236, 230, 0.20) 55%,
+    rgba(239, 236, 230, 0) 63%
+  );
+}
+
+.story-spread-inner {
+  position: relative;
+  z-index: 2;
+  padding-top: 64px;
+  padding-bottom: 64px;
+}
+
+.story-copy {
+  max-width: 470px;
+}
+
+.story-stat {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--gy-blue);
+  margin-bottom: 12px;
+}
+
+.story-copy h2 {
+  margin: 0 0 14px;
+  font-size: clamp(28px, 2.8vw, 38px);
+  font-weight: 700;
+  line-height: 1.14;
+  letter-spacing: -0.022em;
+  color: var(--gy-ink);
+}
+
+.story-copy p {
+  margin: 0 0 20px;
+  font-size: 15.5px;
+  line-height: 1.64;
+  color: #2D3136;
+}
+
+.story-specs-inline {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 22px;
+  padding-top: 14px;
+  border-top: 1px solid rgba(30, 30, 30, 0.16);
+  font-family: var(--font-mono);
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--gy-ink);
+}
+
+/* Beat 2C: Frameless 3-Column Editorial Triptych (ZERO Card Borders!) */
+.triptych-section {
+  padding: 72px 0;
+  background: var(--gy-stage);
+}
+
+.triptych-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 28px;
+}
+
+.triptych-item {
+  display: flex;
+  flex-direction: column;
+}
+
+.triptych-media {
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  background: var(--gy-paper);
+  margin-bottom: 18px;
+}
+
+.triptych-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.triptych-meta {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--gy-blue);
+  margin-bottom: 6px;
+}
+
+.triptych-item h3 {
+  margin: 0 0 8px;
+  font-size: 19px;
+  font-weight: 700;
+  line-height: 1.28;
+  color: var(--gy-ink);
+}
+
+.triptych-item p {
+  margin: 0;
+  font-size: 14.5px;
+  line-height: 1.6;
+  color: var(--gy-muted);
+}
+
+/* ── Shared Section Spacing (Tight, Confident Rhythm) ─────────────────── */
+.section {
+  padding: 76px 0;
+}
+
+.section-paper {
+  background: var(--gy-paper);
+}
+
+.section-stage {
+  background: var(--gy-stage);
+}
+
+.section-dark {
+  background: var(--gy-dark);
+  color: #F2F4F7;
+}
+
+.section-head {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 24px;
+  margin-bottom: 34px;
+}
+
+.section-h2 {
+  margin: 0;
+  font-size: clamp(28px, 2.7vw, 36px);
+  font-weight: 700;
+  line-height: 1.16;
+  letter-spacing: -0.02em;
+  color: var(--gy-ink);
+  max-width: 720px;
+}
+
+.section-dark .section-h2 {
+  color: #FFFFFF;
+}
+
+.section-lead {
+  margin: 10px 0 0;
+  font-size: 15.5px;
+  line-height: 1.62;
+  color: var(--gy-muted);
+  max-width: 660px;
+}
+
+.section-dark .section-lead {
+  color: #B4BDC9;
+}
+
+/* ── ACT 3 · EMBEDDED FUSION V3 WORKBENCH TOOLBAR ─────────────────────── */
+.fusion-toolbar {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+.tool-btn {
+  height: 36px;
+  padding: 0 12px;
+  background: var(--gy-stage);
+  border: 1px solid var(--gy-line-strong);
+  color: var(--gy-ink);
+  font-size: 12.5px;
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+}
+
+.tool-btn:hover, .tool-btn.active {
+  border-color: var(--gy-blue);
+  color: var(--gy-blue);
+}
+
+.tool-btn.active {
+  background: var(--gy-blue-tint);
+}
+
+.tool-btn svg {
+  width: 15px;
+  height: 15px;
+  flex-shrink: 0;
+}
+
+/* ── ACT 4 · 20% DEEP SPACE CRAFT & OEM (FULL-BLEED, ZERO BOX BORDERS!) ─ */
+.oem-fullbleed {
+  position: relative;
+  min-height: 490px;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  background: #0E1217;
+}
+
+.oem-fullbleed-bg {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+}
+
+.oem-fullbleed-bg img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 68% 58%;
+}
+
+.oem-fullbleed-bg::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    90deg,
+    #0E1217 0%,
+    #0E1217 30%,
+    rgba(14, 18, 23, 0.88) 44%,
+    rgba(14, 18, 23, 0.20) 58%,
+    rgba(14, 18, 23, 0) 68%
+  );
+}
+
+.oem-fullbleed-inner {
+  position: relative;
+  z-index: 2;
+  padding-top: 64px;
+  padding-bottom: 64px;
+}
+
+.oem-copy {
+  max-width: 500px;
+}
+
+.oem-copy h2 {
+  margin: 0 0 14px;
+  font-size: clamp(28px, 2.8vw, 38px);
+  font-weight: 700;
+  line-height: 1.15;
+  color: #FFFFFF;
+}
+
+.oem-copy p {
+  margin: 0 0 26px;
+  font-size: 15.5px;
+  line-height: 1.64;
+  color: #C4CCD6;
+}
+
+/* Hairline dark metrics (zero boxes!) */
+.oem-metrics {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px 32px;
+  padding-top: 18px;
+  border-top: 1px solid rgba(255, 255, 255, 0.16);
+}
+
+.oem-metric-v {
+  font-family: var(--font-mono);
+  font-size: 17px;
+  font-weight: 700;
+  color: #FFFFFF;
+}
+
+.oem-metric-k {
+  margin-top: 2px;
+  font-size: 12px;
+  color: #9AA5B4;
+}
+
+.dark-macro-strip {
+  padding: 56px 0 72px;
+  background: var(--gy-dark);
+}
+
+.dark-macro-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 32px;
+}
+
+.dark-macro-item {
+  display: flex;
+  flex-direction: column;
+}
+
+.dark-macro-img {
+  aspect-ratio: 3 / 2;
+  overflow: hidden;
+  background: #0F1318;
+  margin-bottom: 18px;
+}
+
+.dark-macro-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.dark-macro-item h3 {
+  margin: 0 0 6px;
+  font-size: 20px;
+  font-weight: 700;
+  color: #FFFFFF;
+}
+
+.dark-macro-item p {
+  margin: 0;
+  font-size: 14.5px;
+  line-height: 1.62;
+  color: #B4BDC9;
+}
+
+/* ── ACT 5 · BOUNDARY + PDF DOWNLOADS + SPECS (HAIRLINES ONLY!) ───────── */
+.boundary-strip {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 40px;
+  padding: 28px 0;
+  border-top: 1px solid var(--gy-ink);
+  border-bottom: 1px solid var(--gy-line);
+  margin-bottom: 48px;
+}
+
+.boundary-item h3 {
+  margin: 0 0 8px;
+  font-size: 17px;
+  font-weight: 700;
+  color: var(--gy-ink);
+}
+
+.boundary-item p {
+  margin: 0 0 10px;
+  font-size: 14.5px;
+  line-height: 1.6;
+  color: var(--gy-muted);
+}
+
+.boundary-item a {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--gy-blue);
+}
+
+/* Bosch / Hilti / DJI-Style Technical Downloads Bar */
+.downloads-bar {
+  background: var(--gy-paper);
+  padding: 24px 28px;
+  margin-bottom: 44px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  border-top: 2px solid var(--gy-blue);
+}
+
+.downloads-title strong {
+  display: block;
+  font-size: 16px;
+  color: var(--gy-ink);
+}
+
+.downloads-title span {
+  font-size: 13.5px;
+  color: var(--gy-muted);
+}
+
+.downloads-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.dl-link {
+  height: 40px;
+  padding: 0 16px;
+  background: var(--gy-stage);
+  border: 1px solid var(--gy-line-strong);
+  color: var(--gy-ink);
+  font-size: 13px;
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  text-decoration: none;
+  transition: border-color 0.14s ease, color 0.14s ease;
+}
+
+.dl-link:hover {
+  border-color: var(--gy-blue);
+  color: var(--gy-blue);
+  text-decoration: none;
+}
+
+.dl-link.primary-dl {
+  background: var(--gy-dark);
+  border-color: var(--gy-dark);
+  color: #FFFFFF;
+}
+
+.dl-link.primary-dl:hover {
+  background: var(--gy-blue);
+  border-color: var(--gy-blue);
+  color: #FFFFFF;
+}
+
+.dl-badge {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  opacity: 0.75;
+}
+
+/* Frameless Hairline Engineering Tables (Zero Outer Box!) */
+.table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  margin-bottom: 44px;
+}
+
+.data-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 660px;
+  font-size: 14.5px;
+}
+
+.data-table th {
+  text-align: left;
+  padding: 12px 14px;
+  border-top: 2px solid var(--gy-ink);
+  border-bottom: 1px solid var(--gy-line-strong);
+  font-size: 12.5px;
+  font-weight: 700;
+  color: var(--gy-ink);
+}
+
+.data-table td {
+  padding: 13px 14px;
+  border-bottom: 1px solid var(--gy-line);
+  color: var(--gy-ink);
+  vertical-align: top;
+}
+
+.sku-table tbody tr {
+  cursor: pointer;
+  transition: background 0.12s ease;
+}
+
+.sku-table tbody tr:hover {
+  background: #F4F7FB;
+}
+
+.sku-table tbody tr.active-row {
+  background: #EDF3FA;
+}
+
+.sku-table tbody tr.active-row td:first-child {
+  box-shadow: inset 3px 0 0 var(--gy-blue);
+}
+
+.spec-key {
+  width: 28%;
+  font-weight: 600;
+  color: var(--gy-ink);
+}
+
+.spec-val {
+  width: 34%;
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+  font-weight: 600;
+  color: var(--gy-ink);
+}
+
+.spec-note {
+  color: var(--gy-muted);
+  font-size: 14px;
+}
+
+/* Frameless 2-Column Compliance & In-Box Separation */
+.compliance-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 48px;
+  padding-top: 28px;
+  border-top: 1px solid var(--gy-line-strong);
+}
+
+.compliance-col h3 {
+  margin: 0 0 12px;
+  font-size: 17px;
+  font-weight: 700;
+  color: var(--gy-ink);
+}
+
+.compliance-list {
+  margin: 0;
+  padding-left: 18px;
+  font-size: 14.5px;
+  line-height: 1.72;
+  color: var(--gy-muted);
+}
+
+.compliance-list strong {
+  color: var(--gy-ink);
+}
+
+.compliance-disclaimer {
+  margin: 14px 0 0;
+  font-size: 13px;
+  line-height: 1.55;
+  color: var(--gy-muted);
+}
+
+/* ── ACT 6 · OPEN FACTORY RFQ + HAIRLINE FAQ + DARK FOOTER ────────────── */
+.rfq-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  gap: 56px;
+  align-items: start;
+  margin-bottom: 64px;
+}
+
+/* Left: Open Typographic Factory Terms (ZERO Nested Boxes!) */
+.factory-open h3 {
+  margin: 0 0 12px;
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--gy-ink);
+}
+
+.factory-open > p {
+  margin: 0 0 28px;
+  font-size: 15px;
+  line-height: 1.62;
+  color: var(--gy-muted);
+}
+
+.terms-hairline {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px 28px;
+  padding: 20px 0;
+  border-top: 1px solid var(--gy-ink);
+  border-bottom: 1px solid var(--gy-line-strong);
+  margin-bottom: 24px;
+}
+
+.term-v {
+  font-family: var(--font-mono);
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--gy-ink);
+}
+
+.term-k {
+  margin-top: 2px;
+  font-size: 13px;
+  color: var(--gy-muted);
+}
+
+.direct-contacts {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  font-size: 14px;
+}
+
+.direct-contacts div {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--gy-line);
+}
+
+.direct-contacts span {
+  color: var(--gy-muted);
+}
+
+.direct-contacts a {
+  font-family: var(--font-mono);
+  font-weight: 600;
+}
+
+/* Right: Single Clean White Form Surface (No Box-in-Box!) */
+.rfq-surface {
+  background: var(--gy-stage);
+  padding: 36px 36px 32px;
+  border-top: 2px solid var(--gy-blue);
+}
+
+.rfq-selected-line {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px 16px;
+  padding-bottom: 16px;
+  margin-bottom: 22px;
+  border-bottom: 1px solid var(--gy-line);
+}
+
+.rfq-selected-sku {
+  font-family: var(--font-mono);
+  font-size: 17px;
+  font-weight: 700;
+  color: var(--gy-ink);
+}
+
+.rfq-selected-spec {
+  font-size: 13px;
+  color: var(--gy-muted);
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px 20px;
+  margin-bottom: 22px;
+}
+
+.form-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.form-field.full {
+  grid-column: 1 / -1;
+}
+
+.form-field label {
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--gy-muted);
+}
+
+.form-field input,
+.form-field select,
+.form-field textarea {
+  width: 100%;
+  padding: 10px 0;
+  border: none;
+  border-bottom: 1px solid var(--gy-line-strong);
+  background: transparent;
+  color: var(--gy-ink);
+  font-size: 14.5px;
+  transition: border-color 0.14s ease;
+}
+
+.form-field input:focus,
+.form-field select:focus,
+.form-field textarea:focus {
+  outline: none;
+  border-bottom-color: var(--gy-blue);
+}
+
+.form-field textarea {
+  min-height: 70px;
+  resize: vertical;
+}
+
+.rfq-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 18px;
+}
+
+.rfq-output {
+  margin-top: 20px;
+  padding: 16px;
+  background: var(--gy-blue-tint);
+  border-left: 2px solid var(--gy-blue);
+  display: none;
+}
+
+.rfq-output.show {
+  display: block;
+}
+
+.rfq-output pre {
+  margin: 0 0 12px;
+  white-space: pre-wrap;
+  font-family: var(--font-mono);
+  font-size: 12.5px;
+  line-height: 1.55;
+  color: var(--gy-ink);
+}
+
+.rfq-output-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.rfq-mini-btn {
+  height: 34px;
+  padding: 0 14px;
+  display: inline-flex;
+  align-items: center;
+  background: var(--gy-stage);
+  border: 1px solid var(--gy-ink);
+  color: var(--gy-ink);
+  font-size: 12.5px;
+  font-weight: 600;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.rfq-mini-btn:hover {
+  background: var(--gy-ink);
+  color: #FFFFFF;
+  text-decoration: none;
+}
+
+/* Open Hairline FAQ & Related Guides (ZERO Card Cages!) */
+.faq-guides-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+  gap: 56px;
+  align-items: start;
+  padding-top: 48px;
+  border-top: 1px solid var(--gy-line-strong);
+}
+
+.faq-list {
+  border-top: 1px solid var(--gy-ink);
+}
+
+.faq-item {
+  border-bottom: 1px solid var(--gy-line-strong);
+}
+
+.faq-item summary {
+  list-style: none;
+  padding: 16px 0;
+  font-size: 15.5px;
+  font-weight: 600;
+  color: var(--gy-ink);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.faq-item summary::-webkit-details-marker {
+  display: none;
+}
+
+.faq-item summary::after {
+  content: "+";
+  font-family: var(--font-mono);
+  font-size: 18px;
+  color: var(--gy-blue);
+  flex-shrink: 0;
+}
+
+.faq-item[open] summary::after {
+  content: "−";
+}
+
+.faq-ans {
+  padding: 0 0 18px;
+  font-size: 14.5px;
+  line-height: 1.65;
+  color: var(--gy-muted);
+}
+
+.guides-open h3 {
+  margin: 0 0 14px;
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--gy-ink);
+}
+
+.guides-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  border-top: 1px solid var(--gy-ink);
+}
+
+.guides-list li {
+  border-bottom: 1px solid var(--gy-line-strong);
+}
+
+.guides-list a {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 0;
+  font-size: 14.5px;
+  font-weight: 600;
+  color: var(--gy-ink);
+}
+
+.guides-list a:hover {
+  color: var(--gy-blue);
+  text-decoration: none;
+}
+
+.guides-list span {
+  font-family: var(--font-mono);
+  color: var(--gy-blue);
+}
+
+/* Official Brand V3.0 Deep Space Footer */
+.site-footer {
+  background: var(--gy-dark);
+  color: #C4CCD6;
+  padding: 48px 0 36px;
+}
+
+.footer-top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding-bottom: 24px;
+  border-bottom: 1px solid var(--gy-dark-line);
+}
+
+.footer-logo-wrap {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.footer-logo {
+  height: 34px;
+  width: auto;
+}
+
+.footer-tagline {
+  font-size: 14px;
+  font-weight: 600;
+  color: #FFFFFF;
+}
+
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  font-size: 13.5px;
+}
+
+.footer-links a {
+  color: #C4CCD6;
+}
+
+.footer-links a:hover {
+  color: #FFFFFF;
+}
+
+.footer-bottom {
+  padding-top: 20px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 12px;
+  font-size: 12.5px;
+  color: #8D98A6;
+}
+
+/* ── Responsive Breakpoints (1024 / 768 / 390) ────────────────────────── */
+@media (max-width: 1024px) {
+  .container, .header-inner {
+    padding-left: 24px;
+    padding-right: 24px;
+  }
+
+  .header-nav {
+    display: none;
+  }
+
+  /* Stack Hero & Full-bleed Story Spreads cleanly below crisp unclipped photos */
+  .hero-canvas-media,
+  .story-spread-bg,
+  .oem-fullbleed-bg {
+    position: relative;
+    height: 360px;
+    width: 100%;
+    max-width: none;
+    display: block;
+  }
+
+  .hero-canvas-media img,
+  .story-spread-bg img,
+  .oem-fullbleed-bg img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .hero-canvas-media img {
+    object-position: 68% 42%;
+  }
+
+  .hero-canvas-media::after,
+  .story-spread-bg::after,
+  .oem-fullbleed-bg::after {
+    display: none;
+  }
+
+  .hero-inner {
+    min-height: auto;
+    padding-top: 24px;
+    padding-bottom: 40px;
+  }
+
+  .hero-copy,
+  .story-copy,
+  .oem-copy {
+    max-width: 100%;
+  }
+
+  .story-spread,
+  .oem-fullbleed {
+    min-height: auto;
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .story-spread-inner,
+  .oem-fullbleed-inner {
+    padding-top: 32px;
+    padding-bottom: 44px;
+  }
+
+  .triptych-grid,
+  .rfq-layout,
+  .faq-guides-grid {
+    grid-template-columns: 1fr;
+    gap: 36px;
+  }
+}
+
+@media (max-width: 768px) {
+  .section, .triptych-section {
+    padding: 52px 0;
+  }
+
+  .section-head {
+    flex-direction: column;
+    align-items: flex-start;
+    margin-bottom: 24px;
+  }
+
+  .dark-macro-grid,
+  .boundary-strip,
+  .compliance-grid {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+}
+
+@media (max-width: 540px) {
+  .container, .header-inner {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+
+  .brand-divider, .brand-model, .btn-header-rfq {
+    display: none;
+  }
+
+  .hero-canvas-media,
+  .story-spread-bg,
+  .oem-fullbleed-bg {
+    height: 250px;
+  }
+
+  .sku-row {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+  }
+
+  .form-grid,
+  .terms-hairline {
+    grid-template-columns: 1fr;
+  }
+
+  .rfq-surface,
+  .downloads-bar {
+    padding: 24px 18px;
+  }
+}
