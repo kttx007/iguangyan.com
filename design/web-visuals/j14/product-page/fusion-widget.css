@@ -1,0 +1,1087 @@
+/* Extracted from verified J14 Fusion V3 */
+/* ── Side-by-Side Workbench (Stays Side-by-Side down to 680px!) ───── */
+.workbench {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 304px;
+  gap: 18px;
+  align-items: start;
+}
+
+.stage-col, .device-col {
+  background: var(--gy-white);
+  border: 1px solid var(--gy-line);
+  min-width: 0;
+}
+
+.panel-bar {
+  padding: 9px 14px;
+  border-bottom: 1px solid var(--gy-line);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  background: var(--gy-white);
+}
+
+.panel-title {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--gy-ink);
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  min-width: 0;
+}
+
+.panel-num {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--gy-blue);
+}
+
+/* 2D Interior / 3D Cutaway Switch */
+.seg-switch {
+  display: inline-flex;
+  border: 1px solid var(--gy-line);
+  background: var(--gy-paper);
+  flex-shrink: 0;
+}
+
+.seg-btn {
+  height: 28px;
+  padding: 0 11px;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--gy-muted);
+  border-right: 1px solid var(--gy-line);
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  transition: background 0.14s, color 0.14s;
+  white-space: nowrap;
+}
+
+.seg-btn:last-child {
+  border-right: none;
+}
+
+.seg-btn:hover {
+  color: var(--gy-ink);
+  background: var(--gy-white);
+}
+
+.seg-btn.active {
+  background: var(--gy-dark);
+  color: var(--gy-white);
+}
+
+.seg-code {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  opacity: 0.72;
+}
+
+/* ── Spatial Viewport (True 920 × 565 Blender Matrix Perspective) ─── */
+.stage-vp {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 920 / 565;
+  background: #ECEAE4;
+  overflow: hidden;
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: none;
+}
+
+.stage-layer {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.room-photo {
+  width: 100%;
+  height: 100%;
+  object-fit: fill;
+  filter: contrast(1.04) saturate(1.03);
+  pointer-events: none;
+}
+
+.svg-layer {
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.svg-layer.interactive {
+  pointer-events: auto;
+}
+
+.vp-tag-tl {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  z-index: 6;
+  background: rgba(255, 255, 255, 0.92);
+  border: 1px solid #D3D8DE;
+  padding: 3px 9px;
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  font-weight: 600;
+  color: var(--gy-ink);
+  pointer-events: none;
+}
+
+.vp-tag-tr {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  z-index: 6;
+  background: rgba(20, 24, 29, 0.86);
+  color: var(--gy-white);
+  padding: 3px 9px;
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  font-weight: 600;
+  pointer-events: none;
+}
+
+.vp-note-br {
+  position: absolute;
+  bottom: 8px;
+  right: 10px;
+  z-index: 6;
+  background: rgba(255, 255, 255, 0.88);
+  border: 1px solid rgba(200, 206, 214, 0.85);
+  padding: 2px 7px;
+  font-family: var(--font-mono);
+  font-size: 9.5px;
+  color: #4D555E;
+  pointer-events: none;
+}
+
+.lazy-mask {
+  position: absolute;
+  inset: 0;
+  background: rgba(247, 247, 245, 0.94);
+  display: none;
+  align-items: center;
+  justify-content: center;
+  z-index: 12;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--gy-ink);
+}
+
+.lazy-mask.show {
+  display: flex;
+}
+
+/* 3D Camera Preset Strip (Strictly outside drag surface!) */
+.cam-strip {
+  display: none;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 7px 14px;
+  background: var(--gy-paper);
+  border-top: 1px solid var(--gy-line);
+  flex-wrap: wrap;
+}
+
+.cam-strip.show {
+  display: flex;
+}
+
+.cam-btns {
+  display: flex;
+  gap: 5px;
+  flex-wrap: wrap;
+}
+
+.cam-btn {
+  padding: 4px 9px;
+  border: 1px solid var(--gy-line);
+  background: var(--gy-white);
+  color: var(--gy-ink);
+  font-size: 11.5px;
+  font-weight: 600;
+  transition: border-color 0.14s, background 0.14s, color 0.14s;
+}
+
+.cam-btn:hover {
+  border-color: var(--gy-blue);
+  color: var(--gy-blue);
+}
+
+.cam-btn.active {
+  background: var(--gy-dark);
+  border-color: var(--gy-dark);
+  color: var(--gy-white);
+}
+
+.cam-info {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--gy-muted);
+}
+
+/* ── 8-Mode Architectural Grid (2 × 4) ────────────────────────────── */
+.mode-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  border-top: 1px solid var(--gy-line);
+  border-bottom: 1px solid var(--gy-line);
+  background: var(--gy-paper);
+}
+
+.mode-item {
+  padding: 9px 10px;
+  border-right: 1px solid var(--gy-line);
+  border-bottom: 1px solid var(--gy-line);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--gy-muted);
+  background: var(--gy-white);
+  text-align: left;
+  position: relative;
+  transition: background 0.14s, color 0.14s;
+  min-width: 0;
+}
+
+.mode-item:nth-child(4n) {
+  border-right: none;
+}
+
+.mode-item:nth-last-child(-n+4) {
+  border-bottom: none;
+}
+
+.mode-item:hover {
+  background: var(--gy-paper);
+  color: var(--gy-ink);
+}
+
+.mode-item.active {
+  background: var(--gy-blue-tint);
+  color: var(--gy-blue);
+}
+
+.mode-item.active::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 2px;
+  background: var(--gy-orange);
+}
+
+.mode-item svg {
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+}
+
+.mode-item span {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* ── Readout & Step Console ───────────────────────────────────────── */
+.readout-box {
+  padding: 14px 16px;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  border-bottom: 1px solid var(--gy-line);
+}
+
+.readout-info {
+  min-width: 0;
+  flex: 1;
+}
+
+.readout-status {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--gy-blue);
+  margin-bottom: 3px;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.readout-title {
+  margin: 0 0 3px;
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--gy-ink);
+  line-height: 1.25;
+}
+
+.readout-desc {
+  margin: 0 0 8px;
+  font-size: 13px;
+  color: var(--gy-muted);
+}
+
+.step-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  margin-bottom: 7px;
+}
+
+.step-chip {
+  padding: 3px 7px;
+  border: 1px solid var(--gy-line);
+  background: var(--gy-paper);
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--gy-muted);
+}
+
+.step-chip.done {
+  border-color: #B4CBE5;
+  background: var(--gy-blue-tint);
+  color: var(--gy-blue);
+  font-weight: 600;
+}
+
+.step-chip.current {
+  border-color: var(--gy-orange);
+  background: #FFF7EE;
+  color: #B35500;
+  font-weight: 600;
+}
+
+.readout-formula {
+  font-family: var(--font-mono);
+  font-size: 11.5px;
+  color: var(--gy-ink);
+}
+
+.readout-result {
+  text-align: right;
+  padding-left: 16px;
+  border-left: 1px solid var(--gy-line);
+  flex-shrink: 0;
+  min-width: 138px;
+}
+
+.result-k {
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  color: var(--gy-muted);
+  margin-bottom: 2px;
+}
+
+.result-v {
+  font-family: var(--font-mono);
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--gy-blue);
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+}
+
+.result-u {
+  font-family: var(--font-mono);
+  font-size: 11.5px;
+  color: var(--gy-muted);
+  margin-top: 2px;
+}
+
+/* Action & Move-Start Strip */
+.action-bar {
+  padding: 10px 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  background: var(--gy-paper);
+}
+
+.action-btns {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  flex-wrap: wrap;
+}
+
+/* Strictly 1 Primary Brand Blue CTA */
+#fusionWidget .btn-primary {
+  height: 34px;
+  padding: 0 16px;
+  background: var(--gy-blue);
+  color: var(--gy-white);
+  font-size: 12.5px;
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  transition: background 0.14s;
+  white-space: nowrap;
+}
+
+#fusionWidget .btn-primary:hover {
+  background: var(--gy-blue-hover);
+}
+
+#fusionWidget .btn-secondary {
+  height: 34px;
+  padding: 0 11px;
+  border: 1px solid var(--gy-line);
+  background: var(--gy-white);
+  color: var(--gy-ink);
+  font-size: 12px;
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  transition: border-color 0.14s, color 0.14s;
+  white-space: nowrap;
+}
+
+#fusionWidget .btn-secondary:hover {
+  border-color: var(--gy-blue);
+  color: var(--gy-blue);
+}
+
+#fusionWidget .btn-secondary.running {
+  border-color: var(--gy-orange);
+  color: #C76100;
+}
+
+.move-start-ctrl {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex: 1 1 190px;
+  max-width: 280px;
+  font-size: 12px;
+  color: var(--gy-muted);
+  transition: opacity 0.15s;
+}
+
+.move-start-ctrl.disabled {
+  opacity: 0.42;
+}
+
+.move-start-ctrl input[type="range"] {
+  flex: 1;
+  accent-color: var(--gy-blue);
+  cursor: pointer;
+  min-width: 72px;
+}
+
+.move-start-ctrl.disabled input[type="range"] {
+  cursor: not-allowed;
+}
+
+/* ── Right Column: Virtual J14 Real Hardware Dock (face.webp) ─────── */
+.device-col {
+  display: flex;
+  flex-direction: column;
+  position: sticky;
+  top: 58px;
+}
+
+.device-well {
+  background: linear-gradient(180deg, #F1F4F7 0%, #E5EBF1 100%);
+  padding: 16px 14px 12px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  border-bottom: 1px solid var(--gy-line);
+}
+
+.device-svg {
+  width: 196px;
+  max-width: 100%;
+  height: auto;
+  filter: drop-shadow(0 10px 20px rgba(20, 24, 29, 0.22));
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+.hw-hit {
+  fill: transparent;
+  cursor: pointer;
+  transition: fill 0.12s, stroke 0.12s;
+}
+
+.hw-hit:hover {
+  fill: rgba(34, 96, 171, 0.13);
+  stroke: rgba(34, 96, 171, 0.52);
+  stroke-width: 4;
+}
+
+.hw-hit.pressed {
+  fill: rgba(255, 132, 12, 0.28);
+  stroke: #FF840C;
+  stroke-width: 5;
+}
+
+@keyframes distCue {
+  0%, 100% { stroke-opacity: 0.15; }
+  50% { stroke-opacity: 0.72; }
+}
+
+.hw-hit.cue {
+  stroke: #FF840C;
+  stroke-width: 5;
+  animation: distCue 1.8s infinite;
+}
+
+.device-caption {
+  margin-top: 10px;
+  text-align: center;
+  font-size: 11.5px;
+  color: var(--gy-muted);
+  line-height: 1.38;
+}
+
+.device-caption strong {
+  color: var(--gy-ink);
+  font-weight: 600;
+}
+
+.key-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.key-row {
+  padding: 8px 12px;
+  border-bottom: 1px solid var(--gy-line);
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  font-size: 11.5px;
+  color: var(--gy-muted);
+  line-height: 1.32;
+}
+
+.key-row:last-child {
+  border-bottom: none;
+}
+
+.key-trigger {
+  min-width: 68px;
+  height: 26px;
+  padding: 0 7px;
+  border: 1px solid var(--gy-line);
+  background: var(--gy-paper);
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  font-weight: 700;
+  color: var(--gy-ink);
+  flex-shrink: 0;
+  transition: border-color 0.14s, background 0.14s, color 0.14s;
+}
+
+.key-trigger:hover {
+  border-color: var(--gy-blue);
+  color: var(--gy-blue);
+}
+
+.key-trigger.dist-accent {
+  border-color: var(--gy-orange);
+  background: #FFF6EB;
+  color: #B35500;
+}
+
+.key-trigger.dist-accent:hover {
+  background: var(--gy-orange);
+  color: var(--gy-white);
+}
+
+/* ── Deep Space Cinema Bar + Centered Dialog Modal (Zero Scroll Jump) ─ */
+.cinema-band {
+  margin-top: 18px;
+  background: var(--gy-dark);
+  color: var(--gy-white);
+  border: 1px solid var(--gy-dark-line);
+  padding: 16px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+
+.cinema-copy {
+  min-width: 0;
+  flex: 1 1 300px;
+}
+
+.cinema-h2 {
+  margin: 0 0 3px;
+  font-size: 17px;
+  font-weight: 700;
+  color: var(--gy-white);
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+
+.cinema-dash {
+  width: 12px;
+  height: 2px;
+  background: var(--gy-orange);
+  display: inline-block;
+  flex-shrink: 0;
+}
+
+.cinema-sub {
+  margin: 0;
+  font-size: 13px;
+  color: #B6C0CC;
+}
+
+.cinema-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.btn-cinema-open {
+  height: 38px;
+  padding: 0 16px;
+  background: var(--gy-white);
+  color: var(--gy-dark);
+  border: 1px solid var(--gy-white);
+  font-size: 12.5px;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  transition: background 0.14s, color 0.14s;
+}
+
+.btn-cinema-open:hover {
+  background: var(--gy-blue-tint);
+  color: var(--gy-blue);
+}
+
+.btn-cinema-clip {
+  height: 38px;
+  padding: 0 14px;
+  background: transparent;
+  border: 1px solid #4F5D6E;
+  color: #E8EEF5;
+  font-size: 12.5px;
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  cursor: pointer;
+  transition: border-color 0.14s, color 0.14s;
+}
+
+.btn-cinema-clip:hover {
+  border-color: var(--gy-sky);
+  color: var(--gy-white);
+}
+
+/* Native Centered Video Modal */
+dialog.video-modal {
+  padding: 0;
+  border: 1px solid var(--gy-dark-line);
+  background: #0D1015;
+  color: var(--gy-white);
+  width: min(860px, 94vw);
+  max-height: 90vh;
+  overflow: hidden;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55);
+}
+
+dialog.video-modal::backdrop {
+  background: rgba(14, 18, 24, 0.76);
+  backdrop-filter: blur(3px);
+}
+
+.modal-bar {
+  padding: 12px 16px;
+  background: var(--gy-dark);
+  border-bottom: 1px solid var(--gy-dark-line);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.modal-tabs {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.modal-tab {
+  padding: 6px 11px;
+  background: transparent;
+  border: 1px solid #3A4654;
+  color: #C7D1DC;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.modal-tab.active {
+  border-color: var(--gy-orange);
+  background: var(--gy-dark-panel);
+  color: var(--gy-white);
+}
+
+.modal-close {
+  width: 30px;
+  height: 30px;
+  background: transparent;
+  border: 1px solid #3A4654;
+  color: var(--gy-white);
+  font-size: 18px;
+  line-height: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.modal-close:hover {
+  border-color: var(--gy-white);
+}
+
+.modal-video {
+  width: 100%;
+  max-height: 70vh;
+  background: #000000;
+  object-fit: contain;
+}
+
+.modal-meta {
+  padding: 9px 16px;
+  background: var(--gy-dark);
+  border-top: 1px solid var(--gy-dark-line);
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: #9AA7B6;
+}
+
+/* ── Legend, Specs & Footer ───────────────────────────────────────── */
+.legend-strip {
+  margin-top: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  flex-wrap: wrap;
+  font-size: 12px;
+  color: var(--gy-muted);
+}
+
+.legend-items {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.legend-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.lg-line {
+  width: 18px;
+  height: 2px;
+  display: inline-block;
+}
+
+.lg-fill {
+  width: 14px;
+  height: 10px;
+  background: rgba(34, 96, 171, 0.22);
+  border: 1px solid var(--gy-blue);
+  display: inline-block;
+}
+
+
+
+
+
+.spec-cell:last-child {
+  border-right: none;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@keyframes lcdPulse {
+  0%, 48% { opacity: 1; }
+  50%, 100% { opacity: 0.16; }
+}
+
+.lcd-blink {
+  animation: lcdPulse 0.9s infinite;
+}
+
+/* ── Tablet & Compact Desktop (681px – 1060px): STILL SIDE-BY-SIDE! ─ */
+@media (max-width: 1060px) {
+  .gy-main {
+    padding: 14px 16px 32px;
+  }
+  
+  .workbench {
+    grid-template-columns: minmax(0, 1fr) 248px;
+    gap: 12px;
+  }
+  .device-svg {
+    width: 162px;
+  }
+  .device-well {
+    padding: 12px 10px 8px;
+  }
+  .key-row {
+    padding: 7px 10px;
+    font-size: 11px;
+  }
+  .key-trigger {
+    min-width: 58px;
+    font-size: 10px;
+  }
+  .mode-item {
+    padding: 8px 6px;
+    font-size: 11px;
+    gap: 5px;
+  }
+  
+  .spec-cell:nth-child(2n) {
+    border-right: none;
+  }
+  .spec-cell:nth-child(-n+2) {
+    border-bottom: 1px solid var(--gy-line);
+  }
+}
+
+/* ── Portrait Mobile (<= 680px): Room Top + Side-by-Side J14 & Controls! ─ */
+@media (max-width: 680px) {
+  .gy-header-inner {
+    padding: 8px 12px;
+    gap: 8px;
+  }
+  .brand-logo {
+    height: 22px;
+  }
+  .brand-sep, .brand-context {
+    display: none;
+  }
+  .tool-btn {
+    height: 28px;
+    padding: 0 7px;
+    font-size: 11px;
+  }
+  .gy-main {
+    padding: 12px 10px 26px;
+  }
+  
+  
+  
+  /* Flatten stage-col so Room & Modes span full width, while J14 & Readout sit SIDE-BY-SIDE below! */
+  .workbench {
+    display: grid;
+    grid-template-columns: 44% minmax(0, 1fr);
+    gap: 8px;
+  }
+  .stage-col {
+    display: contents;
+  }
+  .stage-top-wrap {
+    grid-column: 1 / -1;
+    grid-row: 1;
+    background: var(--gy-white);
+    border: 1px solid var(--gy-line);
+  }
+  .mode-grid {
+    grid-column: 1 / -1;
+    grid-row: 2;
+    border: 1px solid var(--gy-line);
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+  .mode-item {
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 3px;
+    padding: 7px 3px;
+    font-size: 10px;
+    text-align: center;
+  }
+  .device-col {
+    grid-column: 1;
+    grid-row: 3 / 5;
+    position: static;
+    align-self: stretch;
+  }
+  .device-col .panel-bar {
+    padding: 6px 8px;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 2px;
+  }
+  .device-well {
+    padding: 10px 8px 8px;
+    flex: 1;
+    justify-content: center;
+    border-bottom: none;
+  }
+  .device-svg {
+    width: 126px;
+  }
+  .device-caption {
+    font-size: 9.5px;
+    margin-top: 6px;
+  }
+  .key-list {
+    display: none;
+  }
+  .readout-box {
+    grid-column: 2;
+    grid-row: 3;
+    background: var(--gy-white);
+    border: 1px solid var(--gy-line);
+    flex-direction: column;
+    padding: 10px;
+    gap: 8px;
+  }
+  .readout-title {
+    font-size: 14.5px;
+  }
+  .readout-desc {
+    font-size: 11px;
+    margin-bottom: 6px;
+  }
+  .step-chip {
+    font-size: 9.5px;
+    padding: 2px 5px;
+  }
+  .readout-formula {
+    font-size: 10px;
+  }
+  .readout-result {
+    width: 100%;
+    border-left: none;
+    border-top: 1px solid var(--gy-line);
+    padding: 7px 0 0;
+    text-align: left;
+  }
+  .result-v {
+    font-size: 24px;
+  }
+  .action-bar {
+    grid-column: 2;
+    grid-row: 4;
+    background: var(--gy-white);
+    border: 1px solid var(--gy-line);
+    padding: 8px;
+    gap: 8px;
+    align-content: start;
+  }
+  .action-btns {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 5px;
+  }
+  .btn-primary {
+    grid-column: 1 / -1;
+    justify-content: center;
+    padding: 0 8px;
+    font-size: 12px;
+  }
+  .btn-secondary {
+    justify-content: center;
+    padding: 0 6px;
+    font-size: 11px;
+    height: 30px;
+  }
+  .move-start-ctrl {
+    width: 100%;
+    max-width: none;
+    flex-wrap: wrap;
+    font-size: 10.5px;
+    gap: 4px;
+  }
+  .vp-tag-tl, .vp-tag-tr {
+    top: 6px;
+    font-size: 9px;
+    padding: 2px 6px;
+  }
+  .vp-tag-tl { left: 6px; }
+  .vp-tag-tr { right: 6px; }
+  .vp-note-br {
+    bottom: 5px;
+    right: 6px;
+    font-size: 8px;
+    padding: 2px 5px;
+  }
+  .cam-strip {
+    padding: 6px 8px;
+  }
+  .cam-btns {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 4px;
+  }
+  .cam-btn {
+    padding: 5px 2px;
+    font-size: 10px;
+    text-align: center;
+  }
+  .cam-info {
+    width: 100%;
+    text-align: center;
+    font-size: 10px;
+  }
+  .cinema-band {
+    padding: 12px;
+  }
+  .cinema-actions {
+    width: 100%;
+  }
+  .btn-cinema-open, .btn-cinema-clip {
+    flex: 1 1 auto;
+    justify-content: center;
+    padding: 0 10px;
+    font-size: 11.5px;
+  }
+  
+  
+  .spec-cell:last-child {
+    border-bottom: none;
+  }
+}

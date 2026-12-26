@@ -12,7 +12,7 @@
 | 制造主体 | `Shenzhen Kaiteng Communication Co., Ltd.` |
 | 成立年份 | `2013` |
 | 所在地 | `Shenzhen, China` |
-| 品牌标语 | `Innovating Communications, Deriving For Fiber` |
+| 品牌标语 | `Made for light.` / `创享通讯，为光衍生。`（Brand V3.0 正式口径；停用旧版 `Deriving For Fiber`） |
 | 官网 | `https://www.iguangyan.com` |
 | 邮箱 | `liaoanping8@gmail.com` |
 | WhatsApp | `+86-18922841050` |
@@ -33,7 +33,7 @@
 
 > 若某型号未标注具体认证或参数，不得把公司级认证推断为该型号已通过。
 
-## 3. 品类与产品清单（13 品类 / 45 型号）
+## 3. 品类与产品清单（13 品类 / 46 型号，含 J14 旗舰上新）
 
 | 品类 | 品类页 | 站点摘要 | 型号数 |
 |---|---|---|---|
@@ -48,7 +48,7 @@
 | Optical Fiber Identifiers | `/products/fiber-identifier` | live-fiber identification with direction & frequency detection | 1 |
 | Fiber Optic Transceivers | `/products/transceiver` | RJ45 copper ↔ SC fiber, up to 1000Mbps | 1 |
 | Network Testers | `/products/network-tester` | cable tracing, wire-map & PoE live testing | 2 |
-| Laser Range Finders | `/products/laser-rangefinder` | handheld ±2mm laser distance meters | 4 |
+| Laser Range Finders | `/products/laser-rangefinder` | handheld ±2mm laser distance meters (incl. J14 60–120m flagship) | 5 |
 | Rangefinder Telescopes | `/products/rangefinder-telescope` | 6X HD rangefinder monoculars, IP65, up to 2000m | 2 |
 
 ### 型号 slug 清单（URL 命名口径）
@@ -64,7 +64,7 @@
 - **fiber-identifier**：`optical-fiber-identifier-s2`
 - **transceiver**：`fiber-optic-transceiver-sfq`
 - **network-tester**：`x1`, `x2`（各 `-network-tester`）
-- **laser-rangefinder**：`j1`, `j12`, `j1s`, `j13`（各 `-laser-range-finder`）
+- **laser-rangefinder**：`j1`, `j12`, `j1s`, `j13`（各 `-laser-range-finder`），以及旗舰新品 `j14-laser-rangefinder`（`/products/laser-rangefinder/j14-laser-rangefinder`）
 - **rangefinder-telescope**：`c01`, `c02`（各 `-rangefinder-telescope`）
 
 具体型号参数以对应产品页规格表为准；撰写内容时逐页核对，不跨型号套用。
