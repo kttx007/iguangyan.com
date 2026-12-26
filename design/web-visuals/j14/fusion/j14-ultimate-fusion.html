@@ -2793,6 +2793,17 @@ async function toggleReplay() {
 /* ── 12. True Lazy 3D Loader & View Switcher ──────────────────────── */
 function ensure3DLoaded(cb) {
   if (window.J143D) { state.threeLoaded = true; cb(); return; }
+  if (typeof window.__LOAD_J14_3D__ === 'function') {
+    window.__LOAD_J14_3D__();
+    if (window.J143D) {
+      state.threeLoaded = true;
+      payloadStatus.textContent = state.lang === 'zh'
+        ? '已按需启动 3D 剖面引擎 (+12 KB) · 视频仍未加载'
+        : '3D CUTAWAY INITIALIZED ON DEMAND (+12 KB) · VIDEO STILL DEFERRED';
+      cb();
+      return;
+    }
+  }
   if (state.threeLoading) return;
   state.threeLoading = true;
   lazyMask.classList.add('show');
